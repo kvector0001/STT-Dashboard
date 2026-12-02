@@ -10308,5 +10308,49 @@
     "pat_cagr": 0,
     "rev_cagr": 0,
     "mcap_3y": null
+  },
+  {
+    "ticker": "BANCOINDIA",
+    "name": "Banco Products (India) Limited",
+    "sector": "Consumer Cyclical",
+    "nse_symbol": "BANCOINDIA",
+    "buy_avg": 699.8965,
+    "moat_type": "Pending",
+    "moat_class": "pending",
+    "conviction": 0,
+    "moat": "Analysis pending — add manually or re-run Claude.ai analysis",
+    "leadership": "Pending",
+    "non_rep": "Pending",
+    "tailwinds": [
+      "Pending analysis"
+    ],
+    "risks": [
+      "Pending analysis"
+    ],
+    "track": [
+      "Add tracking KPIs"
+    ]
+  },
+  {
+    "ticker": "TALBROAUTO",
+    "name": "Talbros Automotive Components Limited",
+    "sector": "Consumer Cyclical",
+    "nse_symbol": "TALBROAUTO",
+    "buy_avg": 421.8417,
+    "moat_type": "Pending",
+    "moat_class": "pending",
+    "conviction": 0,
+    "moat": "Analysis pending — add manually or re-run Claude.ai analysis",
+    "leadership": "Pending",
+    "non_rep": "Pending",
+    "tailwinds": [
+      "Pending analysis"
+    ],
+    "risks": [
+      "Pending analysis"
+    ],
+    "track": [
+      "Add tracking KPIs"
+    ]
   }
 ]
