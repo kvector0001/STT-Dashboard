@@ -10407,5 +10407,27 @@
     "pat_cagr": 112.9,
     "rev_cagr": 63.6,
     "mcap_3y": 13.18
+  },
+  {
+    "ticker": "KLBRENG",
+    "name": "auto",
+    "sector": "Pending",
+    "nse_symbol": "KLBRENG",
+    "buy_avg": 413.0643,
+    "moat_type": "Pending",
+    "moat_class": "pending",
+    "conviction": 0,
+    "moat": "Analysis pending — add manually or re-run Claude.ai analysis",
+    "leadership": "Pending",
+    "non_rep": "Pending",
+    "tailwinds": [
+      "Pending analysis"
+    ],
+    "risks": [
+      "Pending analysis"
+    ],
+    "track": [
+      "Add tracking KPIs"
+    ]
   }
 ]
