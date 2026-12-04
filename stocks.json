@@ -10374,5 +10374,27 @@
     "pat_cagr": 42.8,
     "rev_cagr": 23.5,
     "mcap_3y": 75.62
+  },
+  {
+    "ticker": "MAZDA",
+    "name": "Mazda Limited",
+    "sector": "Industrials",
+    "nse_symbol": "MAZDA",
+    "buy_avg": 290.2168,
+    "moat_type": "Pending",
+    "moat_class": "pending",
+    "conviction": 0,
+    "moat": "Analysis pending — add manually or re-run Claude.ai analysis",
+    "leadership": "Pending",
+    "non_rep": "Pending",
+    "tailwinds": [
+      "Pending analysis"
+    ],
+    "risks": [
+      "Pending analysis"
+    ],
+    "track": [
+      "Add tracking KPIs"
+    ]
   }
 ]
