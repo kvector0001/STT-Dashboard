@@ -1423,11 +1423,11 @@
           <th onclick="sortAnalysis('mcap_3y')" title="Market cap proxy: 3-year price return (%)">MCap Growth 3Y <span id="sort-mcap_3y" class="sort-indicator"></span></th>
           <th onclick="sortAnalysis('debt_to_equity')" title="Total Debt / Equity ratio">Debt/Equity <span id="sort-debt_to_equity" class="sort-indicator"></span></th>
           <th onclick="sortAnalysis('eps')" title="Trailing twelve-month Earnings Per Share (₹)">EPS <span id="sort-eps" class="sort-indicator"></span></th>
-          <th onclick="sortAnalysis('div_yield')" title="Dividend Yield (%)">Div Yield % <span id="sort-div_yield" class="sort-indicator"></span></th>
-          <th onclick="sortAnalysis('gross_margin')" title="Gross Margin = (Revenue − COGS) ÷ Revenue × 100 (%)">Gross Margin% <span id="sort-gross_margin" class="sort-indicator"></span></th>
-          <th onclick="sortAnalysis('operating_margin')" title="Operating Margin = Operating Income ÷ Revenue × 100 (%)">Op Margin% <span id="sort-operating_margin" class="sort-indicator"></span></th>
-          <th onclick="sortAnalysis('ebitda_margin')" title="EBITDA Margin = EBITDA ÷ Revenue × 100 (%)">EBITDA Margin% <span id="sort-ebitda_margin" class="sort-indicator"></span></th>
-          <th onclick="sortAnalysis('profit_margin')" title="Net Profit Margin = Net Income ÷ Revenue × 100 (%)">Profit Margin% <span id="sort-profit_margin" class="sort-indicator"></span></th>
+          <th onclick="sortAnalysis('div_yield')" title="Forward annual dividend yield (1Y estimate) = indicated annual dividend per share ÷ Yahoo's reference share price × 100. Source: Yahoo Finance dividendYield, not trailing dividends actually paid over the last 12 months. Exact dividend/reference-price dates are not stored.">Div Yield % <span id="sort-div_yield" class="sort-indicator"></span></th>
+          <th onclick="sortAnalysis('gross_margin')" title="Gross Margin (TTM / last 12 months) = (Revenue − COGS) ÷ Revenue × 100 (%). Source: Yahoo Finance grossMargins, latest available financials; exact reporting end date is not stored.">Gross Margin% <span id="sort-gross_margin" class="sort-indicator"></span></th>
+          <th onclick="sortAnalysis('operating_margin')" title="Operating Margin (TTM / last 12 months) = Operating Income ÷ Revenue × 100 (%). Source: Yahoo Finance operatingMargins, latest available financials; exact reporting end date is not stored.">Op Margin% <span id="sort-operating_margin" class="sort-indicator"></span></th>
+          <th onclick="sortAnalysis('ebitda_margin')" title="EBITDA Margin (TTM / last 12 months) = EBITDA ÷ Revenue × 100 (%). Source: Yahoo Finance ebitdaMargins, latest available financials; exact reporting end date is not stored.">EBITDA Margin% <span id="sort-ebitda_margin" class="sort-indicator"></span></th>
+          <th onclick="sortAnalysis('profit_margin')" title="Net Profit Margin (TTM / last 12 months) = Net Income ÷ Revenue × 100 (%). Source: Yahoo Finance profitMargins, latest available financials; exact reporting end date is not stored.">Profit Margin% <span id="sort-profit_margin" class="sort-indicator"></span></th>
           <th onclick="sortAnalysis('qtrly_earn_growth')" title="Quarterly Earnings Growth YoY (%)">Qtrly Earn Growth <span id="sort-qtrly_earn_growth" class="sort-indicator"></span></th>
           <th onclick="sortAnalysis('insider_pct')" title="Insider / Promoter holding percentage (%)">Insider% <span id="sort-insider_pct" class="sort-indicator"></span></th>
           <th onclick="sortAnalysis('mb_status')" title="Must-Buy status from the MB sheet (column E): ★ MUSTBUY · ▲ Bullish · — Others">MB <span class="col-filter-icon" data-col="mb_status" title="Filter" onclick="event.stopPropagation();openColFilter('mb_status',this)"><svg viewBox="0 0 24 24" width="11" height="11"><path d="M3 5h18l-7 8v5l-4 2v-7z" fill="currentColor"/></svg></span> <span id="sort-mb_status" class="sort-indicator"></span></th>
@@ -4186,6 +4186,9 @@ function iaFreeHtml() {
 }
 function renderCallsHistory() {
   const root = document.getElementById('calls-history-root'); if (!root) return;
+  const oldScroll = document.getElementById('calls-table-scroll');
+  const scrollLeft = oldScroll ? oldScroll.scrollLeft : 0;
+  const scrollTop = oldScroll ? oldScroll.scrollTop : 0;
   const summaryEl = document.getElementById('calls-summary');
   if (!document.getElementById('ia-calls-style')) { const st = document.createElement('style'); st.id = 'ia-calls-style'; st.textContent = '.ia-calls-table{font-size:0.82rem;} .ia-calls-table thead th{color:var(--text2);font-weight:700;padding:8px 7px;background:var(--bg3);vertical-align:middle;white-space:nowrap;position:sticky;top:0;z-index:10;box-shadow:inset 0 -2px 0 var(--border);} .ia-calls-table tbody td{padding:7px 6px;} .ia-calls-table th:nth-child(3),.ia-calls-table td:nth-child(3){min-width:290px;max-width:340px;} .ia-calls-table th:nth-child(1),.ia-calls-table td:nth-child(1){position:sticky !important;left:0;z-index:6;background:var(--bg);width:28px;min-width:28px;max-width:28px;text-align:center;} .ia-calls-table th:nth-child(2),.ia-calls-table td:nth-child(2){position:sticky !important;left:28px;z-index:6;background:var(--bg);box-shadow:inset -1px 0 0 var(--border);} .ia-calls-table thead th:nth-child(1),.ia-calls-table thead th:nth-child(2){z-index:14;background:var(--bg3);} .ia-calls-table tr.ia-open td:nth-child(1),.ia-calls-table tr.ia-open td:nth-child(2),.ia-calls-table tr.ia-exp td:nth-child(1),.ia-calls-table tr.ia-exp td:nth-child(2){background:var(--bg2);} .ia-calls-table .ia-sort{cursor:pointer;padding:7px 3px;display:inline-block;} .ia-calls-table .ia-cf{cursor:pointer;margin-left:3px;padding:6px;display:inline-flex;vertical-align:middle;color:var(--text3);opacity:0.7;} .ia-calls-table .ia-cf:hover{color:var(--blue-text);opacity:1;} .ia-calls-table .ia-cf.on{color:var(--blue);opacity:1;}'; document.head.appendChild(st); }
   if (!IA_LOADED && !Object.keys(IA_CALLS).length) { root.innerHTML = `<div style="padding:24px;color:var(--text2)">${IA_ERROR ? ('⚠️ Could not load IA data: ' + esc(IA_ERROR) + ' ') : 'Loading IA calls…'}<button onclick="loadIAData()" style="margin-left:8px;padding:4px 10px;">Retry</button></div>`; if (summaryEl) summaryEl.textContent = ''; return; }
@@ -4253,7 +4256,7 @@ function renderCallsHistory() {
     <div style="display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px;">
       ${ccAll} <button onclick="iaToggleShortlist()" title="Shortlist: latest call is BUY · Must buy or Bullish · CMP at/below or up to 20% above the last call · Low held or Not held. Click again to clear." style="padding:3px 11px;border-radius:13px;border:1px solid var(--green);cursor:pointer;font-size:0.7rem;font-weight:700;background:${iaShortlistOn() ? 'var(--green)' : 'var(--bg2)'};color:${iaShortlistOn() ? '#fff' : 'var(--green)'}">▲ Shortlist</button> ${cc('🟢 Buy call', 'status', 'BUY')} ${cc('🔴 Sell call', 'status', 'SELL')} ${cc('� Sell for funds', 'status', 'SELL_F')} ${cc('�👁 Watch', 'status', 'WATCH')} ${ccGrp('⭐ Must buy / Bullish', 'mustbuy', ['MUSTBUY', 'BULLISH'])} ${cc('🟢 At/below call', 'vsLast', 'disc')} ${cc('🟡 Low premium', 'vsLast', 'b20')} ${cc('Held', 'alloc', 'held')} ${cc('Low held', 'alloc', 'low')} ${cc('Not held', 'alloc', 'not')}
     </div>
-    <div style="overflow:auto;max-height:calc(100vh - 190px);"><table class="ia-calls-table" style="width:100%;border-collapse:collapse;">
+    <div id="calls-table-scroll" style="overflow:auto;max-height:calc(100vh - 190px);"><table class="ia-calls-table" style="width:100%;border-collapse:collapse;">
       <thead><tr>
         <th></th>${th('ticker', 'Ticker (' + items.length + ')', true)}${th('company', 'Company', true)}${th('status', 'IA Call status', true, 'status')}${th('mustbuy', 'Signal', true, 'mustbuy')}${th('alloc', 'Alloc', true, 'alloc')}${th('value', 'Value (L)')}${th('last', 'Last call ₹')}${th('max', 'Max call ₹')}${th('cmp', 'CMP')}${th('vsLast', 'vs Last call', false, 'vsLast')}${th('vsMax', 'vs Max call', false, 'vsMax')}${th('cagr', 'CAGR', false, 'cagr')}${th('age', 'Call age', false, 'age')}${th('date', 'Date', true)}<th>Blog</th>
       </tr></thead><tbody>`;
@@ -4297,7 +4300,10 @@ function renderCallsHistory() {
   html += `</tbody></table></div>`;
   if (!items.length && q) html += `<div style="padding:16px;color:var(--text2);">No stock matches “${esc(callsSearch)}”. <span onclick="iaFreeOpen(callsSearch)" style="cursor:pointer;color:var(--purple-text);font-weight:700;text-decoration:underline;">💬 Search all IA messages for “${esc(callsSearch)}” →</span></div>`;
   root.innerHTML = html;
-  if (window._csFocus) { const i = document.getElementById('calls-search'); if (i) { i.focus(); i.setSelectionRange(i.value.length, i.value.length); } }
+  if (window._csFocus) { const i = document.getElementById('calls-search'); if (i) { i.focus({ preventScroll: true }); i.setSelectionRange(i.value.length, i.value.length); } }
+  const newScroll = document.getElementById('calls-table-scroll');
+  newScroll.scrollLeft = scrollLeft;
+  newScroll.scrollTop = scrollTop;
 }
 // Kick off IA data load once the page script is ready.
 loadIAData();

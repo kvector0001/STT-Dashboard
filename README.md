@@ -8,6 +8,14 @@ A self-hosted Indian stock portfolio fundamental analysis dashboard deployed on 
 - 📱 Mobile-first PWA — works as a bookmarked app on your phone
 - 🔍 Filter by moat type, conviction, profit/loss; search by ticker or name
 - 🌙 Dark mode dashboard
+- News/filings: headline-based positive (green), neutral (yellow), and negative
+  (light red) estimates, with a sentiment filter alongside the existing filters.
+  Mixed headlines with adverse cues are marked negative; these are rule-based
+  estimates, not verified business impact or investment recommendations.
+- Call-history sorting preserves horizontal and vertical table scroll.
+- Dividend-yield and margin column tooltips explain formulas, source fields, and
+  annual/TTM periods. The feed does not store exact financial reporting end dates;
+  dividend yield is Yahoo's forward annual estimate, not trailing dividends paid.
 
 ## Setup
 

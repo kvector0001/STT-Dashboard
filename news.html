@@ -6,9 +6,9 @@
 <title>Portfolio News &amp; Filings</title>
 <style>
   :root { --bg:#0f1117; --bg2:#171a23; --bg3:#222634; --border:#2c3142; --text:#e6e8ef; --text2:#aab0c0; --text3:#7a8196;
-          --blue:#60a5fa; --green:#34d399; --amber:#fbbf24; }
+          --blue:#60a5fa; --green:#34d399; --amber:#fbbf24; --news-negative:#fca5a5; }
   :root.light { --bg:#f5f6fa; --bg2:#ffffff; --bg3:#eef0f6; --border:#dde1ea; --text:#1b1f2a; --text2:#4b5263; --text3:#7a8196;
-                --blue:#2563eb; --green:#059669; --amber:#b45309; }
+                --blue:#2563eb; --green:#059669; --amber:#b45309; --news-negative:#b91c1c; }
   * { box-sizing: border-box; }
   body { margin:0; font-family:-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); font-size:14px; }
   header { position:sticky; top:0; z-index:5; background:var(--bg2); border-bottom:1px solid var(--border); padding:12px 16px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
@@ -51,6 +51,11 @@
   .tk { cursor:pointer; } .tk:hover { text-decoration:underline; }
   .more { font-size:0.74rem; color:var(--blue); cursor:pointer; padding:4px 0 0; }
   mark { background:#facc15; color:#000; border-radius:2px; padding:0 1px; }
+  .headline.positive { color:var(--green); }
+  .headline.neutral { color:var(--amber); }
+  .headline.negative { color:var(--news-negative); }
+  .sentiment-label { font-size:0.68rem; white-space:nowrap; }
+  .sentiment-note { width:100%; color:var(--text3); font-size:0.72rem; }
 </style>
 </head>
 <body>
@@ -70,6 +75,13 @@
   </div>
   <label class="tog"><input type="checkbox" id="onlyFilings"> Filings only</label>
   <label class="tog" title="Only business-changing news: orders, deals, results, sales/volumes, legal &amp; regulatory, capacity, management changes. Hides routine filings and market chatter."><input type="checkbox" id="onlyKey"> ⭐ Key news only</label>
+  <select id="sentiment" aria-label="Headline sentiment">
+    <option value="all">All sentiment</option>
+    <option value="negative">- Negative</option>
+    <option value="positive">+ Positive</option>
+    <option value="neutral">Neutral</option>
+  </select>
+  <div class="sentiment-note">Headline estimate: green = positive, yellow = neutral, light red = negative. Mixed headlines with adverse signals are marked negative; verify the article.</div>
   <div class="chips" id="chips">
     <span class="chip on" data-f="all">All</span>
     <span class="chip" data-f="movers" title="Volume + price movers, today or yesterday: moved 5%+ on 1.5×+ normal volume, or 3%+ on 3×+ volume (same list as Telegram)">📈 Volume + Price Movers</span>
@@ -110,6 +122,19 @@ const EXPANDED = new Set();  // tickers whose full list is open
 let FOCUS = null;            // company deep-dive (ticker clicked)
 
 const active = m => m && m !== 'No' && m !== '—';
+function classifyNewsHeadline(headline) {
+  const text = String(headline || '').toLowerCase()
+    .replace(/\b(?:no|denies?|denied|without)\s+(?:any\s+)?(?:fraud|default|penalt(?:y|ies)|wrongdoing|violations?|warning letters?)\b/g, '');
+  const improvement = /\b(?:loss(?:es)?|debt|costs?|expenses?)\s+(?:(?:\w+|[\d.%]+)\s+){0,3}(?:narrow\w*|shrink\w*|reduc\w*|declin\w*|falls?|fell|drops?|dropped)\b|\b(?:releases?|released|revokes?|revoked)\s+(?:\w+\s+){0,3}pledge\b|\b(?:penalt(?:y|ies)|ban|warning letter)\s+(?:\w+\s+){0,3}(?:lifted|quashed|withdrawn|revoked)\b/g;
+  const improved = improvement.test(text);
+  improvement.lastIndex = 0;
+  const adverseText = text.replace(improvement, '');
+  const negative = /\b(?:fraud|scam|default(?:s|ed)?|insolven\w*|bankrupt\w*|penalt(?:y|ies)|fined|raids?|probes?|investigat\w*|warning letter|form 483|tax demand|lawsuit|downgrad\w*|resign\w*|shutdown|fire|accident|recall|cyberattack|data breach)\b|\b(?:ban(?:ned)?|suspend(?:s|ed)?|revok(?:e[sd]?|ed))\b|\b(?:pledges?|pledged)\b|\b(?:reports?|posts?|widens?|widened|swings?|slips?|turns?)\s+(?:\w+\s+){0,3}loss(?:es)?\b|\bloss(?:es)?\s+(?:\w+\s+){0,2}(?:widen\w*|grow\w*|grew|ris\w*|rose|surg\w*)\b|\b(?:profit|earnings|revenue|sales|margins?|shares?|stock|share price)\s+(?:(?:[\w.%+-]+)\s+){0,4}(?:falls?|fell|drops?|dropped|declin\w*|slips?|slipped|plung\w*|slump\w*|tanks?|tanked|contract\w*)\b|\b(?:cuts?|lowers?|slashes?)\s+(?:\w+\s+){0,2}guidance\b/;
+  if (negative.test(adverseText)) return 'negative';
+  const positive = /\b(?:bags?|secures?|wins?|won|awarded)\s+(?:\S+\s+){0,5}(?:orders?|contracts?|deals?|tenders?)\b|\b(?:profit|earnings|revenue|sales|margins?|shares?|stock|share price)\s+(?:(?:[\w.%+-]+)\s+){0,4}(?:ris(?:e[sn]?|ing)|rose|grow\w*|grew|jumps?|jumped|surg\w*|gain\w*|rall\w*|expand\w*|soar\w*|doubles?|triples?)\b|\b(?:receives?|gets?|wins?|secures?)\s+(?:\w+\s+){0,4}approvals?\b|\b(?:rating|outlook)\s+(?:\w+\s+){0,2}upgrad\w*\b|\bupgrad\w*\s+(?:\w+\s+){0,2}rating\b|\b(?:beats?|exceeds?)\s+(?:\w+\s+){0,2}(?:estimates?|expectations?)\b/;
+  return improved || positive.test(text) ? 'positive' : 'neutral';
+}
+
 function chipSet() {
   const held = Object.entries(PRICES).filter(([k, p]) => !k.startsWith('_') && p && (p.quantity || 0) > 0);
   const byRet = held.filter(([, p]) => typeof p.ret_1d === 'number');
@@ -130,6 +155,8 @@ function render() {
   const hl = s => re ? String(s || '').split(re).map((p, i) => i % 2 ? `<mark>${esc(p)}</mark>` : esc(p)).join('') : esc(s);
   const onlyF = document.getElementById('onlyFilings').checked;
   const onlyK = document.getElementById('onlyKey').checked;
+  const sentiment = document.getElementById('sentiment').value;
+  const matchesSentiment = text => sentiment === 'all' || classifyNewsHeadline(text) === sentiment;
   const cutoff = Date.now() - PERIOD * 864e5;
   const inWin = x => x.dt && !x.dup && new Date(x.dt).getTime() >= cutoff && (!onlyK || x.key !== false);
   const set = chipSet();
@@ -145,12 +172,20 @@ function render() {
     if (tq && !(it.ticker.toLowerCase().includes(tq) || String(it.name || '').toLowerCase().includes(tq))) return '';
     if (!FOCUS && !tq && useHandoff && !HANDOFF.has(it.ticker)) return '';
     if (!FOCUS && !tq && set && !set.has(it.ticker)) return '';
-    const filings = it.filings.filter(f => inWin(f) && hit(f.text));
-    const news = onlyF ? [] : it.news.filter(n => inWin(n) && hit(n.title + ' ' + n.source));
+    const filings = it.filings.filter(f => inWin(f) && hit(f.text) && matchesSentiment(f.text));
+    const news = onlyF ? [] : it.news.filter(n => inWin(n) && hit(n.title + ' ' + n.source) && matchesSentiment(n.title));
     if (!filings.length && !news.length) return '';
     nCards++; nF += filings.length; nN += news.length;
     const full = FOCUS || EXPANDED.has(it.ticker);
-    const link = (url, txt) => safeUrl(url) ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${hl(txt)}</a>` : hl(txt);
+    const link = (url, txt) => {
+      const tone = classifyNewsHeadline(txt);
+      const label = { positive: '+ Positive', negative: '- Negative', neutral: 'Neutral' }[tone];
+      const title = `${label} headline estimate; verify the article`;
+      const body = safeUrl(url)
+        ? `<a class="headline ${tone}" title="${title}" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${hl(txt)}</a>`
+        : `<span class="headline ${tone}" title="${title}">${hl(txt)}</span>`;
+      return `${body} <span class="sentiment-label">[${label}]</span>`;
+    };
     const rows = filings.map(f => ({ dt: f.dt, body: link(f.url, f.text), tag: '<b class="nse">NSE</b>', sum: f.summary || '' }))
       .concat(news.map(n => ({ dt: n.dt, body: link(n.url, n.title), tag: esc(n.source) })))
       .sort((a, b) => String(b.dt).localeCompare(String(a.dt)));
@@ -171,7 +206,7 @@ function render() {
   const per = document.querySelector('#periods .chip.on')?.textContent || '';
   const searching = q || tq;
   const tips = [PERIOD < 183 ? '<b>6M</b>' : '', onlyK ? 'untick <b>Key news only</b>' : ''].filter(Boolean).join(' or ');
-  document.getElementById('list').innerHTML = html || `<div class="empty">No ${searching ? 'matching ' : ''}filings or news in the last ${esc(per)}${onlyK ? ' (⭐ Key news only)' : ''}.${searching && tips ? '<br>Try ' + tips + '.' : ''}</div>`;
+  document.getElementById('list').innerHTML = html || `<div class="empty">No ${searching ? 'matching ' : ''}${sentiment === 'all' ? '' : esc(sentiment) + ' '}filings or news in the last ${esc(per)}${onlyK ? ' (⭐ Key news only)' : ''}.${searching && tips ? '<br>Try ' + tips + '.' : ''}</div>`;
   document.getElementById('meta').textContent = `Last ${per} · ${nCards} holdings · ${nF} filings · ${nN} headlines · updated ${fmtDt(DATA.generated)} · largest holding first`;
 }
 
@@ -197,6 +232,7 @@ function render() {
 document.getElementById('q').addEventListener('input', render);
 document.getElementById('tkq').addEventListener('input', () => { FOCUS = null; render(); });
 document.getElementById('onlyFilings').addEventListener('change', render);
+document.getElementById('sentiment').addEventListener('change', render);
 document.getElementById('chips').addEventListener('click', e => {
   const c = e.target.closest('.chip'); if (!c) return;
   CHIP = c.dataset.f;
