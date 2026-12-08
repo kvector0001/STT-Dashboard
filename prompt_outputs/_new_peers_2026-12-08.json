@@ -1,0 +1,944 @@
+{
+  "quality": {
+    "ACE": {
+      "q": 6.9,
+      "tier": "Above-average",
+      "conf": "High",
+      "moat_class": "narrow",
+      "comp": {
+        "moat": 7.5,
+        "mgmt": 6.5,
+        "capital": 7.5,
+        "pricing": 6.5,
+        "growth": 6.5
+      },
+      "durability": "Stable",
+      "moat_txt": "63% mobile-crane and 60-65% tower-crane share with ROCE of 32-42% (FY24-26), built on dealer reach and cost in a relatively simple product.",
+      "bull": "Pricing power (7-8% hikes), defence (₹500 Cr+) and KATO heavy cranes can drive ~17-20% revenue CAGR to FY28 on a net-cash balance sheet (ICICI FY28E EPS ₹50.5).",
+      "bear": "A steel-led margin squeeze or capex slowdown at ~31x TTM earnings, after FY26 already showed a revenue decline and ROE drifting down.",
+      "tailwind": "Infra/defence capex, mechanisation, price hikes",
+      "risk": "Steel costs, cyclicality, valuation"
+    },
+    "BANCOINDIA": {
+      "q": 6.5,
+      "tier": "Above-average",
+      "conf": "Moderate",
+      "moat_class": "narrow",
+      "comp": {
+        "moat": 6.5,
+        "mgmt": 6.5,
+        "capital": 7.5,
+        "pricing": 6,
+        "growth": 7
+      },
+      "durability": "Stable",
+      "moat_txt": "Domestic radiator leader (~21.8% share) with OEM approvals and NRF's European aftermarket reach, but commodity pass-through lags limit pricing power.",
+      "bull": "A 31%-ROCE, 3%+ yield market leader at ~20x earnings can compound if NRF aftermarket growth and 19-20%+ margins hold.",
+      "bear": "Margins are commodity/FX-driven (14.5%-24.7% range) and the ~68% payout leaves little buffer if Europe or aluminium turns.",
+      "tailwind": "Off-highway/CV demand and NRF range expansion",
+      "risk": "Aluminium and EUR volatility on ~78% overseas sales"
+    },
+    "EMUDHRA": {
+      "q": 5.2,
+      "tier": "Average",
+      "conf": "Moderate",
+      "moat_class": "narrow",
+      "comp": {
+        "moat": 6.0,
+        "mgmt": 5.5,
+        "capital": 6.0,
+        "pricing": 5.0,
+        "growth": 5.5
+      },
+      "durability": "Stable",
+      "moat_txt": "CCA-licensed CA plus five owned PKI/eSign platforms give regulatory and integration stickiness, but the Oct-2026 key failure exposes control weakness at the trust layer.",
+      "bull": "Enterprise Solutions (+36% YoY, 66% of revenue) and Cryptas cross-sell compound once the ~1%-of-revenue TLS drag is excised; management targets doubling PAT by FY29.",
+      "bear": "MeitY/KPMG findings could widen into audit or licensing consequences while implied H2 growth stalls (~3%) and the stock trades ~32x FY27E PAT.",
+      "tailwind": "Post-quantum and machine-identity compliance mandates; international enterprise PKI demand",
+      "risk": "Regulatory and trust fallout from the weak-key incident"
+    },
+    "ENNATURE": {
+      "q": 4.4,
+      "tier": "Below-average",
+      "conf": "Low",
+      "moat_class": "none",
+      "comp": {
+        "moat": 4.0,
+        "mgmt": 5.5,
+        "capital": 5.0,
+        "pricing": 4.0,
+        "growth": 6.5
+      },
+      "durability": "Stable",
+      "moat_txt": "Certified plants and a few patents/DMFs exist, but segment EBIT of 3.5% in FY26 and Q2 operating margin of 8.4% show no pricing power yet.",
+      "bull": "A debt-free carve-out trading near book value (₹526 Cr mcap vs ₹527.5 Cr net worth) with H1 revenue +50% as branded nutraceuticals scale.",
+      "bear": "Sub-scale, thin-margin and unproven standalone, with a ₹150–275 post-listing range and a promoter stake that is almost entirely free to sell.",
+      "tailwind": "Branded nutraceutical ingredients and nicotine NRT demand",
+      "risk": "Thin margins, new-listing volatility and promoter overhang"
+    },
+    "FINCABLES": {
+      "q": 5.7,
+      "tier": "Average",
+      "conf": "Moderate",
+      "moat_class": "narrow",
+      "comp": {
+        "moat": 6,
+        "mgmt": 5.5,
+        "capital": 6,
+        "pricing": 5.5,
+        "growth": 7
+      },
+      "durability": "Stable",
+      "moat_txt": "Strong brand and distribution with copper/preform integration, but commodity pass-through and new entrants cap returns at ROCE ~16%.",
+      "bull": "A net-cash AA+ balance sheet at ~20x earnings with fibre capacity doubling and a possible resolution of the family dispute can re-rate toward peer multiples of 28-35x.",
+      "bear": "Q2 profit was flattered by copper pass-through and temporary ~30% OFC margins while the control dispute, UltraTech's entry and negative operating cash flow cap rerating.",
+      "tailwind": "Fibre and solar-cable capacity expansion",
+      "risk": "Control dispute and competitive pricing"
+    },
+    "HEGAM": {
+      "q": 5.1,
+      "tier": "Average",
+      "conf": "Low",
+      "moat_class": "narrow",
+      "comp": {
+        "moat": 5.0,
+        "mgmt": 6.5,
+        "capital": 5.0,
+        "pricing": 4.5,
+        "growth": 6.5
+      },
+      "durability": "Stable",
+      "moat_txt": "Scarce debt-free hydro, 50 years of graphitisation know-how and ECMS-backed anode capacity are real assets, but anode and BESS returns are unproven and exposed to Chinese scale.",
+      "bull": "If Dewas anode (COD Jun 2027, 44,000 MT by Mar 2029) wins >100,000 MT of MOUs and BESS hits ₹2,000 Cr revenue with 8-10% EBITDA, mix shifts to higher-return battery materials funded by hydro cash flow.",
+      "bear": "A ₹5,500 Cr debt-funded build on a 0.8x-turnover, 35%-utilisation anode plant, with BESS at breakeven and a stock re-rated ~+25% in a week, leaves little margin for slippage.",
+      "tailwind": "ECMS support and non-China battery-materials localisation",
+      "risk": "Capex execution and funding vs unproven returns"
+    },
+    "INTELLECT": {
+      "q": 5.8,
+      "tier": "Average",
+      "conf": "Moderate",
+      "moat_class": "narrow",
+      "comp": {
+        "moat": 6.5,
+        "mgmt": 6.0,
+        "capital": 6.0,
+        "pricing": 5.5,
+        "growth": 6.5
+      },
+      "durability": "Stable",
+      "moat_txt": "Embedded core-banking and GTB platforms with 500+ clients and a rising platform/subscription mix, but mid-sized against Oracle FSS and global core-banking vendors.",
+      "bull": "MSOCK delivery savings (management: ₹200-300 Cr by FY28) and >₹900 Cr/quarter revenue could lift margins toward 25%+ on a ₹1,216 Cr net-cash base at ~23x P/E.",
+      "bear": "Revenue has plateaued at ~₹845 Cr/quarter with ~8% ex-JV organic growth and ~20% margins, while AI pressures software vendor multiples.",
+      "tailwind": "AI-led platform deals and subscription mix",
+      "risk": "Flat sequential revenue and margin delivery"
+    },
+    "KLBRENG": {
+      "q": 5.5,
+      "tier": "Average",
+      "conf": "Moderate",
+      "moat_class": "narrow",
+      "comp": {
+        "moat": 5.5,
+        "mgmt": 5.5,
+        "capital": 5.5,
+        "pricing": 5.5,
+        "growth": 6.5
+      },
+      "durability": "Stable",
+      "moat_txt": "Process-critical custom dryers with fertiliser/nuclear qualifications plus WHR and RF-drying add-ons; ROCE 23% but only ~3 years above 20%.",
+      "bull": "A ~₹4,000 Cr pipeline, ₹1,000 Cr+ capacity and a net-debt-free balance sheet support the 20-25% FY26-28 revenue CAGR if delayed orders (~₹250 Cr) close.",
+      "bear": "Standalone volumes and margin (17.9% vs 27%) are slipping, cash conversion is negative and guidance was already cut, at ~30x TTM earnings.",
+      "tailwind": "Fertiliser, carbon-black and data-centre capex",
+      "risk": "Order timing, margin, working capital"
+    },
+    "MAZDA": {
+      "q": 5.3,
+      "tier": "Average",
+      "conf": "Low",
+      "moat_class": "narrow",
+      "comp": {
+        "moat": 5.0,
+        "mgmt": 5.5,
+        "capital": 6.0,
+        "pricing": 5.0,
+        "growth": 5.0
+      },
+      "durability": "Stable",
+      "moat_txt": "30-year vacuum/evaporator niche with repeat process-industry clients, but small scale and ROE of ~11.5% limit its depth.",
+      "bull": "Riyadh export execution and ~₹100 Cr of cash/investments could sustain high margins and re-rate from ~15x if Q2's ₹16 Cr PAT proves repeatable.",
+      "bear": "Q2's margin looks like an outlier in a business with a 7% 5-yr sales CAGR, 394 inventory days and negative CFO, with micro-cap liquidity and disclosure risk.",
+      "tailwind": "Export order execution, chemicals/pharma capex",
+      "risk": "Margin normalisation, working capital"
+    },
+    "MUKANDLTD": {
+      "q": 3.9,
+      "tier": "Below-average",
+      "conf": "Moderate",
+      "moat_class": "none",
+      "comp": {
+        "moat": 3,
+        "mgmt": 6,
+        "capital": 4,
+        "pricing": 2.5,
+        "growth": 4.5
+      },
+      "durability": "Stable",
+      "moat_txt": "Wide grade range and OEM approvals exist, but sub-5% margins and ~4% ROCE show no excess-return moat.",
+      "bull": "Land monetisation (₹556 Cr+ booked, ₹506 Cr more pending) can fund deleveraging while the stock trades ~1.3x book with Bajaj-group backing.",
+      "bear": "Core steel earns <5% EBITDA margin and ~4% ROCE, so ex-land earnings are near zero while ₹1,649 Cr of debt leans on promoter guarantees.",
+      "tailwind": "Land-sale cash for deleveraging",
+      "risk": "Sub-5% steel margins and thin interest cover"
+    },
+    "SYMBIOTEC": {
+      "q": 5.8,
+      "tier": "Average",
+      "conf": "Low",
+      "moat_class": "narrow",
+      "comp": {
+        "moat": 7.0,
+        "mgmt": 5.5,
+        "capital": 5.5,
+        "pricing": 6.5,
+        "growth": 6.5
+      },
+      "durability": "Stable",
+      "moat_txt": "Dominant corticosteroid/hormone API share (38.2%/23.8%) with 43 US DMFs and ~80% backward integration, but only ~11–13% ROE/ROCE so far.",
+      "bull": "Milestone-backed injectables, a 10-year take-or-pay fermentation CDMO deal and an API franchise at ~30% EBITDA margin could lift growth to ~20% a year.",
+      "bear": "At ~75x earnings with a pledge overhang and a milestone-led Q2, any slip in new-vertical approvals or API volume leaves little margin of safety.",
+      "tailwind": "DCV licensing and CDMO take-or-pay revenue from FY28",
+      "risk": "Valuation, pledge and execution on ₹1,000 Cr of new capex"
+    },
+    "TALBROAUTO": {
+      "q": 6.3,
+      "tier": "Above-average",
+      "conf": "Moderate",
+      "moat_class": "narrow",
+      "comp": {
+        "moat": 6,
+        "mgmt": 6.5,
+        "capital": 6.5,
+        "pricing": 5.5,
+        "growth": 7.5
+      },
+      "durability": "Stable",
+      "moat_txt": "Gasket leadership and single-source OEM positions give sticky revenue, but forgings and JV products are contestable and scale is small.",
+      "bull": "Execution of >₹1,000 Cr orders and exports rising to ~35% supports 18-20% growth at 17-18% EBITDA margin at ~21x earnings.",
+      "bear": "After +47% in a year the stock needs flawless ramp-ups while Marelli's bankruptcy, QHT related-party volumes and input inflation remain open risks.",
+      "tailwind": "Order wins >₹1,000 Cr and rising exports",
+      "risk": "Marelli JV-parent bankruptcy and commodity inflation"
+    },
+    "TIL": {
+      "q": 3.4,
+      "tier": "Below-average",
+      "conf": "Moderate",
+      "moat_class": "none",
+      "comp": {
+        "moat": 3.0,
+        "mgmt": 4.0,
+        "capital": 2.5,
+        "pricing": 3.5,
+        "growth": 5.0
+      },
+      "durability": "Stable",
+      "moat_txt": "No moat: sub-scale (₹323 Cr FY26 revenue), ROCE 3%, negative ROE; tie-ups and defence niche are not yet showing up in returns.",
+      "bull": "A Gainwell-backed turnaround (H1 FY27 EBITDA ₹24.7 Cr vs ₹4.3 Cr, ₹534 Cr order book, ₹199.5 Cr fresh equity) could deleverage and lift margins.",
+      "bear": "A qualified audit, ₹513 Cr debt against ~₹17 Cr quarterly EBITDA and promoter-affiliate dealings leave little cushion at 6.4x book on negative ROE.",
+      "tailwind": "Port, defence and CNG demand; aftermarket scale-up",
+      "risk": "Leverage, DTA/qualified audit, execution"
+    },
+    "TRIVENIPT": {
+      "q": 6.3,
+      "tier": "Above-average",
+      "conf": "Low",
+      "moat_class": "narrow",
+      "comp": {
+        "moat": 7.0,
+        "mgmt": 7.0,
+        "capital": 6.5,
+        "pricing": 7.0,
+        "growth": 6.5
+      },
+      "durability": "Stable",
+      "moat_txt": "OEM-qualified high-speed gearboxes (14,000+ installations, 80+ countries) plus a 27% aftermarket stream support ~33–36% operating margins in a small global niche.",
+      "bull": "A ₹626 Cr order book, defence/marine ramp and export aftermarket could compound revenue >25% a year at 35%+ EBITDA margins with no debt.",
+      "bear": "At ~68x earnings, further margin compression, Triveni Turbine dependence and 188-day working capital leave little room for error.",
+      "tailwind": "Defence localisation, aftermarket growth and export OEM approvals",
+      "risk": "Valuation, margin compression and working capital"
+    }
+  },
+  "peer_rank": {
+    "ACE": {
+      "set": "Indian construction/mining equipment and rolling-stock makers",
+      "of": 6,
+      "rank": 1,
+      "action": "HOLD",
+      "peers": [
+        {
+          "name": "Action Construction Equipment",
+          "score": 7.0,
+          "verdict": "STRONG",
+          "self": true
+        },
+        {
+          "name": "Escorts Kubota",
+          "score": 6.7,
+          "verdict": "STRONG"
+        },
+        {
+          "name": "Ajax Engineering",
+          "score": 6.3,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "Sanghvi Movers",
+          "score": 5.4,
+          "verdict": "AVERAGE"
+        },
+        {
+          "name": "BEML",
+          "score": 5.2,
+          "verdict": "AVERAGE"
+        },
+        {
+          "name": "TIL",
+          "score": 3.7,
+          "verdict": "WEAK"
+        }
+      ],
+      "why": "Best returns and balance sheet in the set (ROCE 32% vs Escorts 14%, BEML 8%) with a 60%+ niche share. At ~31x TTM EPS the upside is modest (ICICI target ₹1,515 vs ₹1,334).",
+      "best_own": {
+        "name": "ACE",
+        "why": "Net-negative debt, ROCE 32%, ICRA AA/Stable and a 60%+ share"
+      },
+      "avoid": {
+        "name": "TIL",
+        "why": "Loss-making, qualified FY26 audit opinion, interest cover below 1x"
+      }
+    },
+    "BANCOINDIA": {
+      "set": "Auto Components - diversified engine, driveline and interior suppliers",
+      "of": 6,
+      "rank": 4,
+      "action": "HOLD",
+      "peers": [
+        {
+          "name": "Schaeffler India",
+          "score": 7.4,
+          "verdict": "STRONG"
+        },
+        {
+          "name": "Sundram Fasteners",
+          "score": 7.0,
+          "verdict": "STRONG"
+        },
+        {
+          "name": "Endurance Technologies",
+          "score": 6.9,
+          "verdict": "STRONG"
+        },
+        {
+          "name": "Banco Products (India)",
+          "score": 6.7,
+          "verdict": "SOLID",
+          "self": true
+        },
+        {
+          "name": "Sharda Motor Industries",
+          "score": 6.2,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "NRB Bearings",
+          "score": 5.6,
+          "verdict": "AVERAGE"
+        }
+      ],
+      "why": "Highest ROCE in the set (31%) and the cheapest multiple (P/E ~20 vs 34-42 for Schaeffler/Endurance/Sundram), but it ranks below larger MNC/TVS-group peers on earnings stability and moat durability. Margin volatility and ~78% FX-exposed sales argue for holding, not adding.",
+      "best_own": {
+        "name": "Schaeffler India",
+        "why": "Highest-quality set member (ROCE 27.9%, latest-quarter sales +27%) though at P/E ~42 (Screener 8-Dec-26)"
+      },
+      "avoid": {
+        "name": "NRB Bearings",
+        "why": "Latest-quarter profit -13% YoY on +18% sales at P/E ~35 (Screener 8-Dec-26)"
+      }
+    },
+    "EMUDHRA": {
+      "set": "Indian small/mid-cap vertical software and GovTech",
+      "of": 6,
+      "rank": 5,
+      "action": "TRIM",
+      "peers": [
+        {
+          "name": "Newgen Software",
+          "score": 6.8,
+          "verdict": "STRONG"
+        },
+        {
+          "name": "Nucleus Software",
+          "score": 6.3,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "Intellect Design Arena",
+          "score": 6.1,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "Aurionpro Solutions",
+          "score": 5.9,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "eMudhra",
+          "score": 5.6,
+          "verdict": "AVERAGE",
+          "self": true
+        },
+        {
+          "name": "Protean eGov Technologies",
+          "score": 5.3,
+          "verdict": "AVERAGE"
+        }
+      ],
+      "why": "Ranks 5/6 on my composite estimate: fast growth, net cash and ROCE ~16%, but the weakest governance signal and the richest P/E (33x vs Newgen ~17x, Nucleus ~15x). Peer scores are my estimates from Screener ratios on 8 Dec 2026.",
+      "best_own": {
+        "name": "Newgen Software",
+        "why": "ROCE ~25%, 62% annuity revenue, P/E ~17 (Screener, 8 Dec 2026)"
+      },
+      "avoid": {
+        "name": "Protean eGov Technologies",
+        "why": "Latest-quarter profit -31% YoY at P/E ~36 (Screener, 8 Dec 2026)"
+      }
+    },
+    "ENNATURE": {
+      "set": "Indian specialty pharma ingredients, excipients and nutraceutical API makers",
+      "of": 6,
+      "rank": 6,
+      "action": "TRIM",
+      "peers": [
+        {
+          "name": "Divi's Laboratories",
+          "score": 7.6,
+          "verdict": "CLEAR LEADER"
+        },
+        {
+          "name": "Granules India",
+          "score": 6.4,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "Aarti Drugs",
+          "score": 5.8,
+          "verdict": "AVERAGE"
+        },
+        {
+          "name": "Shilpa Medicare",
+          "score": 5.6,
+          "verdict": "AVERAGE"
+        },
+        {
+          "name": "Bajaj Healthcare",
+          "score": 5.2,
+          "verdict": "WEAK"
+        },
+        {
+          "name": "Ennature Bio Pharma",
+          "score": 5.0,
+          "verdict": "WEAK",
+          "self": true
+        }
+      ],
+      "why": "Ranks last: unproven standalone economics (FY26 segment EBIT 3.5%, Q2 operating margin 8.4%), thin disclosure and a ₹150–275 post-listing range outweigh the debt-free balance sheet at ~1x book. Keep any position small and revisit after the first annual report.",
+      "best_own": {
+        "name": "Divi's Laboratories",
+        "why": "Highest-quality, debt-light ingredient/API franchise in the set (peer scores are indicative, not re-researched on 8 Dec 2026)"
+      },
+      "avoid": {
+        "name": "Ennature Bio Pharma",
+        "why": "New listing with one standalone quarter, thin margins and a free-to-sell promoter stake"
+      }
+    },
+    "FINCABLES": {
+      "set": "Indian wires & cables manufacturers (B2C + HT/EHV)",
+      "of": 6,
+      "rank": 4,
+      "action": "HOLD",
+      "peers": [
+        {
+          "name": "Polycab India",
+          "score": 7.7,
+          "verdict": "STRONG"
+        },
+        {
+          "name": "KEI Industries",
+          "score": 7.1,
+          "verdict": "STRONG"
+        },
+        {
+          "name": "R R Kabel",
+          "score": 6.4,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "Finolex Cables",
+          "score": 6.0,
+          "verdict": "SOLID",
+          "self": true
+        },
+        {
+          "name": "V-Marc India",
+          "score": 5.6,
+          "verdict": "AVERAGE"
+        },
+        {
+          "name": "Dynamic Cables",
+          "score": 5.5,
+          "verdict": "AVERAGE"
+        }
+      ],
+      "why": "Cheapest P/E in the set (19.8 vs 28-35 for Polycab/KEI/RR Kabel) with net cash, but ROCE 16% vs 20-33% and the unresolved promoter-family dispute rank it behind Polycab, KEI and RR Kabel. No catalyst yet to ADD; not weak enough to TRIM.",
+      "best_own": {
+        "name": "Polycab India",
+        "why": "Scale leader (₹28,884 Cr FY26 sales, ROCE 33%) though at P/E ~35 (Screener 8-Dec-26)"
+      },
+      "avoid": {
+        "name": "V-Marc India",
+        "why": "₹3,535 Cr mcap on ₹1,778 Cr FY26 revenue, D/E ~0.99x, small scale (Screener 8-Dec-26)"
+      }
+    },
+    "HEGAM": {
+      "set": "Indian battery-materials, energy-storage and carbon-materials platforms",
+      "of": 6,
+      "rank": 5,
+      "action": "TRIM",
+      "peers": [
+        {
+          "name": "Himadri Speciality Chemical",
+          "score": 6.6,
+          "verdict": "STRONG"
+        },
+        {
+          "name": "Amara Raja Energy & Mobility",
+          "score": 6.4,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "Exide Industries",
+          "score": 5.9,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "HEG Ltd (graphite electrodes, HEGRAPHITE)",
+          "score": 5.7,
+          "verdict": "AVERAGE"
+        },
+        {
+          "name": "HEG Advanced Materials",
+          "score": 5.5,
+          "verdict": "AVERAGE",
+          "self": true
+        },
+        {
+          "name": "Graphite India",
+          "score": 5.2,
+          "verdict": "AVERAGE"
+        }
+      ],
+      "why": "Ranks 5/6 on my estimates (low confidence, no like-for-like peer): promising anode/BESS pipeline and net cash, but ROE 7.4% vs Himadri 17.8%, no commercial anode revenue and ~4.9x book after the rally. The HEG Ltd score is a stand-in given only days of listed history.",
+      "best_own": {
+        "name": "Himadri Speciality Chemical",
+        "why": "ROCE 22.1%, ROE 17.8%, 5-yr profit CAGR 73.7%, P/E 33.7 (Screener, 8 Dec 2026)"
+      },
+      "avoid": {
+        "name": "Graphite India",
+        "why": "P/E 63.8 on ROCE 4.6%, with ₹317 Cr other income inside earnings (Screener, 8 Dec 2026)"
+      }
+    },
+    "INTELLECT": {
+      "set": "Indian listed software-product and SaaS small/mid caps",
+      "of": 6,
+      "rank": 4,
+      "action": "HOLD",
+      "peers": [
+        {
+          "name": "Oracle Financial Services Software",
+          "score": 7.4,
+          "verdict": "CLEAR LEADER"
+        },
+        {
+          "name": "Newgen Software",
+          "score": 6.8,
+          "verdict": "STRONG"
+        },
+        {
+          "name": "Nucleus Software",
+          "score": 6.3,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "Intellect Design Arena",
+          "score": 6.1,
+          "verdict": "SOLID",
+          "self": true
+        },
+        {
+          "name": "Aurionpro Solutions",
+          "score": 5.9,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "eMudhra",
+          "score": 5.6,
+          "verdict": "AVERAGE"
+        }
+      ],
+      "why": "Ranks 4/6 on my composite estimate: net cash, CRISIL A+/Positive and 17% LTM growth are offset by ROCE 16% vs OFSS 45%, flat sequential revenue and R&D capitalisation. The ~46% drawdown leaves P/E at ~23x.",
+      "best_own": {
+        "name": "Oracle Financial Services Software",
+        "why": "ROCE 45%, 90% product revenue, 4.15% yield at P/E ~23.5 (Screener, 8 Dec 2026)"
+      },
+      "avoid": {
+        "name": "eMudhra",
+        "why": "Open MeitY probe and ~32x FY27E PAT with H2 growth implied near-flat"
+      }
+    },
+    "KLBRENG": {
+      "set": "Process and thermal equipment (India)",
+      "of": 6,
+      "rank": 3,
+      "action": "HOLD",
+      "peers": [
+        {
+          "name": "Anup Engineering",
+          "score": 6.3,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "JNK India",
+          "score": 6.0,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "Kilburn Engineering",
+          "score": 5.8,
+          "verdict": "SOLID",
+          "self": true
+        },
+        {
+          "name": "Lloyds Engineering Works",
+          "score": 5.7,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "GMM Pfaudler",
+          "score": 5.5,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "DEE Development Engineers",
+          "score": 5.0,
+          "verdict": "AVERAGE"
+        }
+      ],
+      "why": "Kilburn offers higher ROCE (23%) and a cleaner balance sheet than most of the set at a similar P/E (~30x vs 25-60x), but standalone momentum and cash conversion are currently weaker than Anup and JNK. Peer scores are screen-based (Screener 8-Dec-26), not deep research.",
+      "best_own": {
+        "name": "Anup Engineering",
+        "why": "High ROCE (21%), ~50% exports and ₹941 Cr order book (but Q2 profit -79%)"
+      },
+      "avoid": {
+        "name": "DEE Development Engineers",
+        "why": "Lowest ROCE in the set (11%) at ~44x P/E on Screener data"
+      }
+    },
+    "MAZDA": {
+      "set": "Process and vacuum/thermal equipment (India)",
+      "of": 6,
+      "rank": 4,
+      "action": "HOLD",
+      "peers": [
+        {
+          "name": "JNK India",
+          "score": 6.0,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "Kilburn Engineering",
+          "score": 5.8,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "GMM Pfaudler",
+          "score": 5.5,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "Mazda",
+          "score": 5.3,
+          "verdict": "AVERAGE",
+          "self": true
+        },
+        {
+          "name": "Axtel Industries",
+          "score": 5.2,
+          "verdict": "AVERAGE"
+        },
+        {
+          "name": "Loyal Equipments",
+          "score": 4.3,
+          "verdict": "WEAK"
+        }
+      ],
+      "why": "Cheapest in the set (15x vs 25-57x) with zero debt and net cash, but lower ROE (11.5%), thinner disclosure and an unexplained margin spike keep it mid-table. Peer scores are screen-based (Screener 8-Dec-26), not deep research.",
+      "best_own": {
+        "name": "JNK India",
+        "why": "ROCE 17%, ₹1,662 Cr order book, ~25.6x P/E"
+      },
+      "avoid": {
+        "name": "Loyal Equipments",
+        "why": "₹155 Cr market cap, Q2 sales -12% and profit -35%"
+      }
+    },
+    "MUKANDLTD": {
+      "set": "Specialty alloy & stainless long steel (India)",
+      "of": 6,
+      "rank": 6,
+      "action": "TRIM",
+      "peers": [
+        {
+          "name": "Kalyani Steels",
+          "score": 6.6,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "Vardhman Special Steels",
+          "score": 6.5,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "Rajputana Stainless",
+          "score": 6.0,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "Jayaswal Neco Industries",
+          "score": 5.4,
+          "verdict": "AVERAGE"
+        },
+        {
+          "name": "Sunflag Iron & Steel",
+          "score": 5.0,
+          "verdict": "AVERAGE"
+        },
+        {
+          "name": "Mukand",
+          "score": 4.1,
+          "verdict": "WEAK",
+          "self": true
+        }
+      ],
+      "why": "Lowest in the set on EBITDA/t (₹3,368 vs ₹9,255-17,650 at Vardhman/Kalyani/Rajputana) and ROCE (4.4% vs 15-25%); the 3.1x trailing P/E reflects one-off land gains, not earnings power. Land proceeds are a deleveraging, not a quality, catalyst.",
+      "best_own": {
+        "name": "Kalyani Steels",
+        "why": "₹14,456/t EBITDA, ROCE 14.7%, near-full utilisation at 250k TPA, P/E ~12.9 (Screener 8-Dec-26)"
+      },
+      "avoid": {
+        "name": "Mukand (self)",
+        "why": "Lowest EBITDA/t and ROCE in set; reported earnings reliant on land sales and promoter guarantees"
+      }
+    },
+    "SYMBIOTEC": {
+      "set": "API / CDMO (India)",
+      "of": 6,
+      "rank": 5,
+      "action": "HOLD",
+      "peers": [
+        {
+          "name": "Divi's Laboratories",
+          "score": 7.8,
+          "verdict": "CLEAR LEADER"
+        },
+        {
+          "name": "Neuland Laboratories",
+          "score": 6.9,
+          "verdict": "STRONG"
+        },
+        {
+          "name": "Laurus Labs",
+          "score": 6.5,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "Sai Life Sciences",
+          "score": 6.3,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "Symbiotec Pharmalab",
+          "score": 6.2,
+          "verdict": "SOLID",
+          "self": true
+        },
+        {
+          "name": "Aarti Drugs",
+          "score": 5.2,
+          "verdict": "WEAK"
+        }
+      ],
+      "why": "Best-in-world share in a niche, but at ~75x earnings with ~11% ROE, a pledge and a milestone-led Q2, it ranks below the larger API/CDMO names. Hold; do not add until new-vertical revenue is recurring.",
+      "best_own": {
+        "name": "Divi's Laboratories",
+        "why": "Largest, debt-light API/CDMO franchise in the set (peer scores are indicative, not re-researched on 8 Dec 2026)"
+      },
+      "avoid": {
+        "name": "Aarti Drugs",
+        "why": "Lowest indicative score: commodity-type APIs and thinner returns (not re-researched on 8 Dec 2026)"
+      }
+    },
+    "TALBROAUTO": {
+      "set": "Auto Components - diversified engine, driveline and interior suppliers",
+      "of": 6,
+      "rank": 4,
+      "action": "HOLD",
+      "peers": [
+        {
+          "name": "Sundram Fasteners",
+          "score": 7.0,
+          "verdict": "STRONG"
+        },
+        {
+          "name": "Endurance Technologies",
+          "score": 6.9,
+          "verdict": "STRONG"
+        },
+        {
+          "name": "Banco Products (India)",
+          "score": 6.7,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "Talbros Automotive Components",
+          "score": 6.4,
+          "verdict": "SOLID",
+          "self": true
+        },
+        {
+          "name": "Rolex Rings",
+          "score": 6.2,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "Kalyani Forge",
+          "score": 4.6,
+          "verdict": "WEAK"
+        }
+      ],
+      "why": "Fastest growth in the set (Q2 FY27 revenue +23%, PAT +43%) with ROCE 18% and little debt, but smaller scale, JV dependence and a related-party customer put it behind Sundram, Endurance and Banco. Rerating after a +47% 1-yr run leaves HOLD rather than ADD.",
+      "best_own": {
+        "name": "Sundram Fasteners",
+        "why": "TVS-group quality, ROCE 17.6% on ₹7,065 Cr TTM sales, latest-quarter sales +30% (Screener 8-Dec-26)"
+      },
+      "avoid": {
+        "name": "Kalyani Forge",
+        "why": "₹323 Cr mcap, ROCE 12.2%, latest-quarter sales -2% and higher leverage (Screener 8-Dec-26)"
+      }
+    },
+    "TIL": {
+      "set": "Indian construction/mining equipment and rolling-stock makers",
+      "of": 6,
+      "rank": 6,
+      "action": "TRIM",
+      "peers": [
+        {
+          "name": "Action Construction Equipment",
+          "score": 7.0,
+          "verdict": "STRONG"
+        },
+        {
+          "name": "Escorts Kubota",
+          "score": 6.7,
+          "verdict": "STRONG"
+        },
+        {
+          "name": "Ajax Engineering",
+          "score": 6.3,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "Sanghvi Movers",
+          "score": 5.4,
+          "verdict": "AVERAGE"
+        },
+        {
+          "name": "BEML",
+          "score": 5.2,
+          "verdict": "AVERAGE"
+        },
+        {
+          "name": "TIL",
+          "score": 3.7,
+          "verdict": "WEAK",
+          "self": true
+        }
+      ],
+      "why": "Weakest returns and balance sheet in the set (ROCE 3% vs ACE 32%) plus a qualified FY26 audit. The +146% revenue growth is mostly acquired (Tulip) against +29% organic standalone.",
+      "best_own": {
+        "name": "ACE",
+        "why": "Net cash, 60%+ share, ROCE 32%"
+      },
+      "avoid": {
+        "name": "TIL",
+        "why": "Qualified audit, interest cover ~1x, DTA and goodwill ≈60% of net worth"
+      }
+    },
+    "TRIVENIPT": {
+      "set": "Industrial gears & transmission (India)",
+      "of": 6,
+      "rank": 2,
+      "action": "HOLD",
+      "peers": [
+        {
+          "name": "Triveni Turbine",
+          "score": 7.8,
+          "verdict": "CLEAR LEADER"
+        },
+        {
+          "name": "Triveni Power Transmission",
+          "score": 6.8,
+          "verdict": "STRONG",
+          "self": true
+        },
+        {
+          "name": "Elecon Engineering",
+          "score": 6.4,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "Kirloskar Pneumatic",
+          "score": 6.2,
+          "verdict": "SOLID"
+        },
+        {
+          "name": "Shanthi Gears",
+          "score": 5.9,
+          "verdict": "AVERAGE"
+        },
+        {
+          "name": "Bharat Gears",
+          "score": 5.0,
+          "verdict": "WEAK"
+        }
+      ],
+      "why": "Second only to Triveni Turbine: 33–36% operating margins, no debt, a ₹626 Cr order book and an AA- rating. At ~68x annualised earnings, with Q2 PAT −21% and 188 working-capital days, it is a hold rather than an add at ₹531.",
+      "best_own": {
+        "name": "Triveni Turbine (TRITURBINE)",
+        "why": "FY26 revenue ₹2,181 Cr, EBITDA margin 24.2%, PAT ₹349 Cr; same promoters, far larger scale, already scored 7.8 in the portfolio"
+      },
+      "avoid": {
+        "name": "Bharat Gears",
+        "why": "Lowest indicative score: auto-linked, sub-scale gears (not re-researched on 8 Dec 2026)"
+      }
+    }
+  }
+}

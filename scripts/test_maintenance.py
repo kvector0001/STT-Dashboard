@@ -32,6 +32,7 @@ class MaintenanceTests(unittest.TestCase):
         self.assertEqual(yahoo_symbol_candidates("SKFINDUS")[0], "SKFINDUS.NS")
         self.assertEqual(yahoo_symbol_candidates("PARKHOSPS")[0], "PARKHOSPS.BO")
         self.assertEqual(yahoo_symbol_candidates("MAFANG-E")[0], "MAFANG.NS")
+        self.assertEqual(yahoo_symbol_candidates("KLBRENG")[0], "KLBRENG-B.NS")
 
     def test_non_company_holdings_are_not_scored(self):
         self.assertFalse(is_company_holding({"ticker": "Cash"}))

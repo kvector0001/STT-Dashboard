@@ -48,6 +48,7 @@ YFINANCE_SYMBOL_OVERRIDES = {
     "FREDUN": "FREDUN.BO",  # .NS history begins Aug 2026; .BO history begins Mar 2016
     "INVPRECQ": "INVPRECQ.BO",  # .NS history begins Aug 2026; .BO history begins Jul 2002
     "LAKSELEC": "LAKSELEC.BO",  # BSE-only listing; .NS does not exist
+    "KLBRENG": "KLBRENG-B.NS",  # Kilburn Engineering trades in NSE's B series; KLBRENG.NS/.BO do not exist
 }
 
 # ── Path resolution (Google Sheets vs local vs GitHub Actions) ──────────────

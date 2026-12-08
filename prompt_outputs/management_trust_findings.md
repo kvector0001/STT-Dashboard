@@ -2,7 +2,7 @@
 
 > 5-pillar weighted score - **Promoter Profile (20%)**, **Ownership Behaviour (25%)**, **Capital Allocation (20%)**, **Governance (20%)**, **Execution (15%)**. Grounded in reported financials, curated governance/risk flags and public filings. **Not investment advice.**
 
-_Generated 2026-09-04 for 219 holdings. Verdict: **HIGH** >= 8.0 | **MODERATE** 6.0-7.9 | **LOW** < 6.0 | **N/A** for ETFs._
+_Generated 2026-12-08 for 233 holdings. Verdict: **HIGH** >= 8.0 | **MODERATE** 6.0-7.9 | **LOW** < 6.0 | **N/A** for ETFs._
 
 
 ## Summary Table
@@ -56,178 +56,192 @@ _Generated 2026-09-04 for 219 holdings. Verdict: **HIGH** >= 8.0 | **MODERATE** 
 | 45 | Laurus Labs Limited | LAURUSLABS | Pharma / API & CDMO | 6.95 | MODERATE | High |
 | 46 | Multi Commodity Exchange of India Limited | MCX | Capital Markets / Commodity Derivatives Exchange | 6.95 | MODERATE | High |
 | 47 | Indus Towers Limited | INDUSTOWER | Telecom Infrastructure | 6.93 | MODERATE | Moderate |
-| 48 | Amara Raja Energy & Mobility Limited | ARE&M | Energy Storage / Batteries | 6.9 | MODERATE | Moderate |
-| 49 | Netweb Technologies India Limited | NETWEB | AI Infrastructure / HPC | 6.9 | MODERATE | Moderate |
-| 50 | Oriental Hotels Limited | ORIENTHOT | Consumer Cyclical | 6.88 | MODERATE | Moderate |
-| 51 | Investment & Precision Castings Limited | INVPRECQ | Precision Castings / Capital Goods | 6.88 | MODERATE | Moderate |
-| 52 | C. E. Info Systems Limited | MAPMYINDIA | Digital Maps / Location Tech | 6.85 | MODERATE | Moderate |
-| 53 | Zensar Technologies Limited | ZENSARTECH | IT / Software Services | 6.85 | MODERATE | Moderate |
-| 54 | HEG Limited | HEG | Materials | 6.83 | MODERATE | Moderate |
-| 55 | Epigral Limited | EPIGRAL | Specialty Chemicals (Chlor-alkali) | 6.8 | MODERATE | Moderate |
-| 56 | Blue Jet Healthcare Limited | BLUEJET | Pharma / Contrast Media | 6.75 | MODERATE | Moderate |
-| 57 | SPR Auto Technologies Ltd | SHRIPISTON | Auto Components / Engine Parts & Interiors | 6.75 | MODERATE | Moderate |
-| 58 | Gulf Oil Lubricants India Limited | GULFOILLUB | Lubricants | 6.73 | MODERATE | Moderate |
-| 59 | CESC Limited | CESC | Power Utility | 6.73 | MODERATE | Moderate |
-| 60 | Sona BLW Precision Forgings Limited | SONACOMS | Auto Components / Precision Forgings | 6.73 | MODERATE | Moderate |
-| 61 | AVT Natural Products Limited | AVTNPL | Specialty Chemicals / Natural Extracts | 6.73 | MODERATE | Moderate |
-| 62 | V.S.T. Tillers Tractors Limited | VSTTILLERS | Agricultural Equipment | 6.7 | MODERATE | Moderate |
-| 63 | Windlas Biotech Ltd | WINDLAS | Pharma / Formulations CDMO | 6.65 | MODERATE | Moderate |
-| 64 | Exide Industries Ltd | EXIDEIND | Auto Components / Batteries & Energy Storage | 6.65 | MODERATE | Moderate |
-| 65 | Graphite India Limited | GRAPHITE | Graphite Electrodes | 6.6 | MODERATE | Moderate |
-| 66 | AFFLE | AFFLE |  | 6.6 | MODERATE | Moderate |
-| 67 | Sasken Technologies Limited | SASKEN | IT / Embedded Software | 6.55 | MODERATE | Moderate |
-| 68 | RateGain Travel Technologies Limited | RATEGAIN | Travel Tech / SaaS | 6.55 | MODERATE | Moderate |
-| 69 | Force Motors Limited | FORCEMOT | Automobiles / LCVs & Engine Manufacturing | 6.55 | MODERATE | Moderate |
-| 70 | Lohia Corp Limited | LCL | Industrial Machinery | 6.5 | MODERATE | Low |
-| 71 | Hindustan Aeronautics Ltd | HAL | Aerospace & Defence / Aircraft & Helicopters | 6.5 | MODERATE | Moderate |
-| 72 | Aditya Birla Real Estate Ltd | ABREL | Real Estate / Premium Residential | 6.5 | MODERATE | Moderate |
-| 73 | Syrma SGS Technology Limited | SYRMA | EMS / Electronics | 6.48 | MODERATE | Moderate |
-| 74 | Aeroflex Industries Limited | AEROFLEX | Industrials | 6.4 | MODERATE | Moderate |
-| 75 | Vimta Labs Ltd | VIMTALABS | Contract Research & Testing Labs | 6.4 | MODERATE | Moderate |
-| 76 | Eris Lifesciences Ltd | ERIS | Pharma / Domestic Branded Formulations | 6.4 | MODERATE | Moderate |
-| 77 | Century Enka Limited | CENTENKA | Textiles / Synthetic Yarn | 6.38 | MODERATE | Moderate |
-| 78 | AGI Greenpac Limited | AGI | Glass & Specialty Packaging | 6.38 | MODERATE | Moderate |
-| 79 | NIITLTD | NIITLTD |  | 6.35 | MODERATE | Moderate |
-| 80 | Redington Limited | REDINGTON | Technology | 6.35 | MODERATE | Moderate |
-| 81 | Elecon Engineering Company Limited | ELECON | Industrial Machinery (Gears) | 6.35 | MODERATE | Moderate |
-| 82 | Max Estates Limited | MAXESTATES | Real Estate / Delhi-NCR Residential & Commercial | 6.35 | MODERATE | Moderate |
-| 83 | Elantas Beck India Ltd | ELANTAS | Chemicals / Electrical Insulation Materials | 6.35 | MODERATE | Moderate |
-| 84 | VA Tech Wabag Ltd | WABAG | Water / Environment EPC & O&M | 6.35 | MODERATE | Moderate |
-| 85 | Usha Martin Limited | USHAMART | Basic Materials | 6.33 | MODERATE | Moderate |
-| 86 | RUBICON RESEARCH LIMITED | RUBICON | Pharma / CDMO | 6.3 | MODERATE | Moderate |
-| 87 | Biocon Limited | BIOCON | Biopharma / Biosimilars | 6.3 | MODERATE | Moderate |
-| 88 | Sansera Engineering Limited | SANSERA | Auto Ancillary | 6.3 | MODERATE | Moderate |
-| 89 | Astra Microwave Products Limited | ASTRAMICRO | Defence Electronics | 6.28 | MODERATE | Moderate |
-| 90 | RailTel Corporation of India Limited | RAILTEL | Telecom / IT Infrastructure | 6.28 | MODERATE | Moderate |
-| 91 | Quess Corp Limited | QUESS | Staffing / Business Services | 6.28 | MODERATE | Moderate |
-| 92 | NEPHROCARE HEALTH SERV L | NEPHROPLUS | Dialysis / Renal Healthcare | 6.25 | MODERATE | Moderate |
-| 93 | Shilpa Medicare Limited | SHILPAMED | Pharma / Oncology API | 6.25 | MODERATE | Moderate |
-| 94 | Avalon Technologies Limited | AVALON | EMS / Electronics | 6.25 | MODERATE | Moderate |
-| 95 | Park Medi World Limited | PARKHOSPS | Healthcare | 6.25 | MODERATE | Moderate |
-| 96 | Welspun Corp Limited | WELCORP | Steel Pipes | 6.25 | MODERATE | Moderate |
-| 97 | Wendt (India) Limited | WENDT | Industrials | 6.25 | MODERATE | Moderate |
-| 98 | Kirloskar Brothers Limited | KIRLOSBROS | Capital Goods / Pumps, Valves & Fluid Management | 6.25 | MODERATE | Moderate |
-| 99 | MSTC Limited | MSTCLTD | Industrials | 6.2 | MODERATE | Moderate |
-| 100 | Kamdhenu Limited | KAMDHENU | Basic Materials | 6.2 | MODERATE | Moderate |
-| 101 | Glenmark Pharmaceuticals Ltd | GLENMARK | Pharma / Branded Generics & Specialty | 6.2 | MODERATE | Moderate |
-| 102 | SML Mahindra Ltd | SMLMAH | Commercial Vehicles / Buses & LCV Trucks | 6.2 | MODERATE | Moderate |
-| 103 | Pennar Industries Ltd | PENIND | Capital Goods / Engineering & Pre-Engineered Buildings | 6.2 | MODERATE | Moderate |
-| 104 | Latent View Analytics Limited | LATENTVIEW | IT / Analytics | 6.18 | MODERATE | Moderate |
-| 105 | Bhansali Engineering Polymers Limited | BEPL | Petrochemicals / Polymers | 6.18 | MODERATE | Moderate |
-| 106 | Modison Limited | MODISONLTD | Electrical Contacts / Components | 6.15 | MODERATE | Low |
-| 107 | FRACTAL ANALYTICS LIMITED | FRACTAL | AI / Data Analytics | 6.15 | MODERATE | Low |
-| 108 | Universal Cables Limited | UNIVCABLES | Cables & Wires | 6.15 | MODERATE | Moderate |
-| 109 | Eldeco Housing and Industries Limited | ELDEHSG | Real Estate | 6.15 | MODERATE | Moderate |
-| 110 | JNK India Limited | JNKINDIA | Capital Goods | 6.15 | MODERATE | Low |
-| 111 | Ram Ratna Wires Limited | RAMRAT | Electrical Equipment (Winding Wires) | 6.15 | MODERATE | Moderate |
-| 112 | Anant Raj Limited | ANANTRAJ | Real Estate / Delhi-NCR Developer & Data Centres | 6.15 | MODERATE | Moderate |
-| 113 | INDEGENE LIMITED | INDGN | Healthcare Technology / CRO | 6.12 | MODERATE | Low |
-| 114 | ECOS (INDIA) MOB & HOSP L | ECOSMOBLTY | EV Mobility | 6.12 | MODERATE | Moderate |
-| 115 | CMS Info Systems Limited | CMSINFO | Cash Management / ATM Services | 6.12 | MODERATE | Moderate |
-| 116 | Ashiana Housing Limited | ASHIANA | Real Estate | 6.1 | MODERATE | Moderate |
-| 117 | Menon Bearings Limited | MENONBE | Engine Components | 6.08 | MODERATE | Moderate |
-| 118 | DIFFUSION ENGINEERS LTD | DIFFNKG | Industrial Equipment / Speciality Machinery | 6.08 | MODERATE | Moderate |
-| 119 | Interarch Building Solutions Limited | INTERARCH | Pre-engineered Buildings | 6.08 | MODERATE | Moderate |
-| 120 | Vipul Organics Limited | VIPULORG | Specialty Chemicals / Dyes & Pigments | 6.08 | MODERATE | Moderate |
-| 121 | M M Forgings Limited | MMFL | Auto Ancillary / Forgings | 6.08 | MODERATE | Moderate |
-| 122 | Gujarat Mineral Development Corporation Limited | GMDCLTD | PSU Mining | 6.05 | MODERATE | Moderate |
-| 123 | Entero Healthcare Solutions Limited | ENTERO | Healthcare Distribution | 6.05 | MODERATE | Moderate |
-| 124 | Black Box Limited | BBOX | IT Services / Digital Infrastructure Integration | 6.05 | MODERATE | Moderate |
-| 125 | Schneider Electric Infrastructure Limited | SCHNEIDER | Electrical Equipment / MV Switchgear, Transformers & Grid Automation | 6.05 | MODERATE | Moderate |
-| 126 | Gujarat Industries Power Company Limited | GIPCL | PSU Power | 6.0 | MODERATE | Moderate |
-| 127 | NLC India Limited | NLCINDIA | PSU Power | 6.0 | MODERATE | Moderate |
-| 128 | Power Finance Corporation Limited | PFC | PSU Finance | 6.0 | MODERATE | Moderate |
-| 129 | POWERICA LIMITED | POWERICA | Power Equipment | 6.0 | MODERATE | Moderate |
-| 130 | Sudeep Pharma Ltd | SUDEEPPHRM | Pharma / Excipients & Specialty Mineral Ingredients | 6.0 | MODERATE | Low |
-| 131 | Ramco Systems Limited | RAMCOSYS | Enterprise Software / ERP | 5.98 | LOW | Moderate |
-| 132 | Protean eGov Technologies Limited | PROTEAN | Government Tech / FinTech | 5.93 | LOW | Moderate |
-| 133 | E2E Networks Limited | E2E | AI Cloud / GPU Infrastructure | 5.9 | LOW | Moderate |
-| 134 | Kirloskar Oil Engines Limited | KIRLOSENG | Capital Goods / Engines & Gensets | 5.9 | LOW | Moderate |
-| 135 | Rashi Peripherals Limited | RPTECH | IT Distribution | 5.88 | LOW | Moderate |
-| 136 | LAXMI DENTAL LIMITED | LAXMIDENTL | Dental Products | 5.88 | LOW | Moderate |
-| 137 | Pitti Engineering Limited | PITTIENG | Engineering Components | 5.88 | LOW | Moderate |
-| 138 | Time Technoplast Limited | TIMETECHNO | Industrial Packaging / Polymers | 5.88 | LOW | Moderate |
-| 139 | Borosil Scientific Limited | BOROSCI | Scientific Glassware | 5.85 | LOW | Moderate |
-| 140 | ASALCBR | ASALCBR |  | 5.85 | LOW | Low |
-| 141 | ISGEC | ISGEC |  | 5.85 | LOW | Moderate |
-| 142 | TEGA | TEGA |  | 5.85 | LOW | Moderate |
-| 143 | Ashapura Minechem Ltd | ASHAPURMIN | Industrial Minerals / Guinea Bauxite & Bentonite | 5.85 | LOW | Low |
-| 144 | Max India Ltd | MAXIND | Healthcare Services / Senior Care | 5.85 | LOW | Low |
-| 145 | R K SWAMY LIMITED | RKSWAMY | Marketing Services / Advertising | 5.83 | LOW | Moderate |
-| 146 | Landmark Cars Limited | LANDMARK | Auto Dealerships | 5.83 | LOW | Moderate |
-| 147 | Keystone Realtors Limited | RUSTOMJEE | Real Estate | 5.83 | LOW | Moderate |
-| 148 | Viyash Scientific Limited | VIYASH | Healthcare | 5.83 | LOW | Moderate |
-| 149 | DEE DEVELOPMENT ENG LTD | DEEDEV | Industrial Piping / Engineering | 5.78 | LOW | Moderate |
-| 150 | GALA PRECISION ENG LTD | GALAPREC | Precision Components | 5.78 | LOW | Moderate |
-| 151 | Bharat Bijlee Limited | BBL | Electrical Equipment | 5.78 | LOW | Moderate |
-| 152 | Tejas Networks Limited | TEJASNET | Telecom Equipment | 5.78 | LOW | Moderate |
-| 153 | Transindia Real Estate Limited | TREL | Textiles / Paper | 5.75 | LOW | Moderate |
-| 154 | Greaves Cotton Limited | GREAVESCOT | Engines / EV | 5.75 | LOW | Moderate |
-| 155 | GAUDIUM IVF N WOMEN H L | GAUDIUMIVF | Healthcare | 5.75 | LOW | Moderate |
-| 156 | Ratnaveer Precision Engineering Limited | RATNAVEER | Stainless Steel Products | 5.75 | LOW | Moderate |
-| 157 | Signatureglobal (India) Limited | SIGNATURE | Real Estate / NCR Housing | 5.75 | LOW | Moderate |
-| 158 | Styrenix Performance Materials Limited | STYRENIX | Chemicals / Styrenics (ABS, SAN, Polystyrene) | 5.75 | LOW | Moderate |
-| 159 | Cyient DLM Limited | CYIENTDLM | Defence Electronics / EMS | 5.73 | LOW | Moderate |
-| 160 | Borosil Limited | BOROLTD | Consumer Cyclical | 5.73 | LOW | Moderate |
-| 161 | MTAR Technologies Limited | MTARTECH | Precision Engineering / Defence | 5.7 | LOW | High |
-| 162 | Yatharth Hospital & Trauma Care Services Limited | YATHARTH | Healthcare | 5.7 | LOW | Low |
-| 163 | MMP Industries Limited | MMP | Aluminium Products | 5.7 | LOW | Moderate |
-| 164 | CAPACITE | CAPACITE |  | 5.65 | LOW | Moderate |
-| 165 | BEML Limited | BEML | Capital Goods / Mining Equipment, Rail & Metro Coaches, Defence Vehicles | 5.65 | LOW | Moderate |
-| 166 | Whirlpool of India Limited | WHIRLPOOL | Consumer Durables | 5.6 | LOW | Moderate |
-| 167 | SJVN Limited | SJVN | PSU Power | 5.6 | LOW | Moderate |
-| 168 | IRIS Regtech Solutions Ltd | IRIS | IT / RegTech Software Products | 5.6 | LOW | Moderate |
-| 169 | PTC India Limited | PTC | Power Trading | 5.55 | LOW | Moderate |
-| 170 | Ion Exchange (India) Limited | IONEXCHANG | Water Treatment | 5.55 | LOW | Moderate |
-| 171 | Birla Cable Ltd | BIRLACABLE | Cables & Wires / Optical Fibre Cable | 5.55 | LOW | Low |
-| 172 | Rishabh Instruments Ltd | RISHABH | Electrical Equipment / Test & Measurement Instruments | 5.55 | LOW | Low |
-| 173 | Eimco Elecon (India) Limited | EIMCOELECO | Mining Equipment | 5.53 | LOW | Moderate |
-| 174 | Wockhardt Limited | WOCKPHARMA | Healthcare | 5.53 | LOW | Moderate |
-| 175 | Incap Limited | INCAP | Industrial Equipment / Pending Verification | 5.5 | LOW | Low |
-| 176 | Suven Life Sciences Limited | SUVEN | Pharma CDMO / CNS | 5.5 | LOW | Low |
-| 177 | IFGLEXPOR | IFGLEXPOR |  | 5.5 | LOW | Moderate |
-| 178 | Marine Electricals (India) Limited | MARINE | Electrical Equipment / LV-MV Switchgear, Marine Automation & Data-Centre Power | 5.5 | LOW | Moderate |
-| 179 | Avantel Limited | AVANTEL | Defence Electronics / Satellite | 5.45 | LOW | Moderate |
-| 180 | The Shipping Corporation of India Limited | SCI | PSU Shipping | 5.45 | LOW | Moderate |
-| 181 | CLEAN MAX ENVIRO EN SOL L | CLEANMAX | Utilities | 5.45 | LOW | Moderate |
-| 182 | HLE Glascoat Limited | HLEGLAS | Industrials | 5.43 | LOW | Moderate |
-| 183 | Salzer Electronics Limited | SALZERELEC | Electrical Components | 5.4 | LOW | Moderate |
-| 184 | Signpost India Limited | SIGNPOST | Outdoor Media / OOH | 5.38 | LOW | Moderate |
-| 185 | Raymond Realty Limited | RAYMONDREL | Real Estate | 5.35 | LOW | Moderate |
-| 186 | Inox Wind Limited | INOXWIND | Wind Energy / Capital Goods | 5.33 | LOW | Moderate |
-| 187 | Anupam Rasayan India Ltd | ANURAS | Pharma / API | 5.3 | LOW | Moderate |
-| 188 | SHREEJI SHIPPING GLOBAL L | SHREEJISPG | Steel Pipes / Infrastructure | 5.28 | LOW | Low |
-| 189 | Urban Company Limited | URBANCO | Technology / Consumer Services | 5.28 | LOW | Low |
-| 190 | UNICOMMERCE ESOLUTIONS L | UNIECOM | SaaS / E-commerce Software | 5.28 | LOW | Moderate |
-| 191 | Hindware Home Innovation Limited | HINDWAREAP | Building Products / Sanitaryware, Pipes & Appliances | 5.28 | LOW | Moderate |
-| 192 | GMR Airports Limited | GMRAIRPORT | Airport Infrastructure | 5.25 | LOW | Moderate |
-| 193 | Puravankara Ltd | PURVA | Real Estate / Residential Developer | 5.25 | LOW | Moderate |
-| 194 | TVS Electronics Limited | TVSELECT | Electronics / IT Peripherals | 5.23 | LOW | Moderate |
-| 195 | Jyoti CNC Automation Limited | JYOTICNC | Industrials | 5.12 | LOW | High |
-| 196 | Fredun Pharmaceuticals Limited | FREDUN | Pharma / Formulations | 5.08 | LOW | Moderate |
-| 197 | Lakshmi Electrical Control Systems | LAKSELEC | Electrical Equipment | 5.05 | LOW | Moderate |
-| 198 | EMBASSY DEVELOPMENTS LTD | EMBDL | Real Estate | 5.03 | LOW | Moderate |
-| 199 | Lokesh Machines Limited | LOKESHMACH | Machine Tools / Defense | 5.0 | LOW | Moderate |
-| 200 | KPI Green Energy Limited | KPIGREEN | Utilities | 4.98 | LOW | High |
-| 201 | SoftTech Engineers Limited | SOFTTECH | Software / AEC & Urban-Governance SaaS | 4.98 | LOW | Moderate |
-| 202 | Shankara Building Products Limited | SHANKARA | Building Materials Retail | 4.93 | LOW | Moderate |
-| 203 | South West Pinnacle Exploration Limited | SOUTHWEST | Oil & Gas Services | 4.9 | LOW | Moderate |
-| 204 | Raymond Limited | RAYMOND | Textiles / Real Estate | 4.9 | LOW | Moderate |
-| 205 | HealthCare Global Enterprises Limited | HCG | Healthcare / Oncology | 4.8 | LOW | High |
-| 206 | ARIS | ARIS |  | 4.8 | LOW | Moderate |
-| 207 | Suzlon Energy Limited | SUZLON | Industrials | 4.8 | LOW | High |
-| 208 | Rir Power Electronics Limited | RIR | Power Electronics | 4.75 | LOW | Low |
-| 209 | Scoda Tubes Limited | SCODATUBES | Steel Tubes | 4.75 | LOW | Low |
-| 210 | MOSCHIP TECHNOLOGIES LTD | MOSCHIP | Semiconductors / Embedded | 4.7 | LOW | Moderate |
-| 211 | STALLION IND FLUOROCHEM L | STALLION | Specialty Chemicals / Refrigerants | 4.67 | LOW | Low |
-| 212 | OMINFRAL | OMINFRAL |  | 4.65 | LOW | Low |
-| 213 | Synergy Green Industries Limited | SGIL | Industrials | 4.58 | LOW | High |
-| 214 | Simplex Castings Limited | SIMPLEXCAS | Castings / Heavy Engineering | 4.5 | LOW | Low |
-| 215 | VASCONEQ | VASCONEQ |  | 4.3 | LOW | Low |
-| 216 | GMR Power and Urban Infra Ltd | GMRP&UI | Power Generation / Smart Metering & Urban Infra | 4.1 | LOW | Moderate |
-| 217 | Nippon India ETF Nifty 50 BeES | NIFTYBEES | Index ETF | 7.5 | N/A (ETF) | n/a |
-| 218 | Mirae Asset NYSE FANG+ETF | MAFANG | ETF | 7.5 | N/A (ETF) | n/a |
-| 219 | Motilal Oswal NASDAQ 100 ETF | MON100 | ETF | 7.5 | N/A (ETF) | n/a |
+| 48 | Triveni Power Transmission Limited | TRIVENIPT | Industrial Gears / Gearboxes | 6.92 | MODERATE | Low |
+| 49 | Amara Raja Energy & Mobility Limited | ARE&M | Energy Storage / Batteries | 6.9 | MODERATE | Moderate |
+| 50 | Netweb Technologies India Limited | NETWEB | AI Infrastructure / HPC | 6.9 | MODERATE | Moderate |
+| 51 | Oriental Hotels Limited | ORIENTHOT | Consumer Cyclical | 6.88 | MODERATE | Moderate |
+| 52 | Investment & Precision Castings Limited | INVPRECQ | Precision Castings / Capital Goods | 6.88 | MODERATE | Moderate |
+| 53 | C. E. Info Systems Limited | MAPMYINDIA | Digital Maps / Location Tech | 6.85 | MODERATE | Moderate |
+| 54 | Zensar Technologies Limited | ZENSARTECH | IT / Software Services | 6.85 | MODERATE | Moderate |
+| 55 | HEG Limited | HEG | Materials | 6.83 | MODERATE | Moderate |
+| 56 | Epigral Limited | EPIGRAL | Specialty Chemicals (Chlor-alkali) | 6.8 | MODERATE | Moderate |
+| 57 | Blue Jet Healthcare Limited | BLUEJET | Pharma / Contrast Media | 6.75 | MODERATE | Moderate |
+| 58 | SPR Auto Technologies Ltd | SHRIPISTON | Auto Components / Engine Parts & Interiors | 6.75 | MODERATE | Moderate |
+| 59 | Gulf Oil Lubricants India Limited | GULFOILLUB | Lubricants | 6.73 | MODERATE | Moderate |
+| 60 | CESC Limited | CESC | Power Utility | 6.73 | MODERATE | Moderate |
+| 61 | Sona BLW Precision Forgings Limited | SONACOMS | Auto Components / Precision Forgings | 6.73 | MODERATE | Moderate |
+| 62 | AVT Natural Products Limited | AVTNPL | Specialty Chemicals / Natural Extracts | 6.73 | MODERATE | Moderate |
+| 63 | Banco Products (India) Limited | BANCOINDIA | Auto Components / Thermal Systems | 6.73 | MODERATE | Moderate |
+| 64 | V.S.T. Tillers Tractors Limited | VSTTILLERS | Agricultural Equipment | 6.7 | MODERATE | Moderate |
+| 65 | Windlas Biotech Ltd | WINDLAS | Pharma / Formulations CDMO | 6.65 | MODERATE | Moderate |
+| 66 | Exide Industries Ltd | EXIDEIND | Auto Components / Batteries & Energy Storage | 6.65 | MODERATE | Moderate |
+| 67 | Action Construction Equipment Limited | ACE | Cranes / Construction Equipment | 6.65 | MODERATE | High |
+| 68 | Graphite India Limited | GRAPHITE | Graphite Electrodes | 6.6 | MODERATE | Moderate |
+| 69 | AFFLE | AFFLE |  | 6.6 | MODERATE | Moderate |
+| 70 | Sasken Technologies Limited | SASKEN | IT / Embedded Software | 6.55 | MODERATE | Moderate |
+| 71 | RateGain Travel Technologies Limited | RATEGAIN | Travel Tech / SaaS | 6.55 | MODERATE | Moderate |
+| 72 | Force Motors Limited | FORCEMOT | Automobiles / LCVs & Engine Manufacturing | 6.55 | MODERATE | Moderate |
+| 73 | Talbros Automotive Components Limited | TALBROAUTO | Auto Components / Gaskets | 6.53 | MODERATE | Moderate |
+| 74 | Lohia Corp Limited | LCL | Industrial Machinery | 6.5 | MODERATE | Low |
+| 75 | Hindustan Aeronautics Ltd | HAL | Aerospace & Defence / Aircraft & Helicopters | 6.5 | MODERATE | Moderate |
+| 76 | Aditya Birla Real Estate Ltd | ABREL | Real Estate / Premium Residential | 6.5 | MODERATE | Moderate |
+| 77 | Syrma SGS Technology Limited | SYRMA | EMS / Electronics | 6.48 | MODERATE | Moderate |
+| 78 | Aeroflex Industries Limited | AEROFLEX | Industrials | 6.4 | MODERATE | Moderate |
+| 79 | Vimta Labs Ltd | VIMTALABS | Contract Research & Testing Labs | 6.4 | MODERATE | Moderate |
+| 80 | Eris Lifesciences Ltd | ERIS | Pharma / Domestic Branded Formulations | 6.4 | MODERATE | Moderate |
+| 81 | Century Enka Limited | CENTENKA | Textiles / Synthetic Yarn | 6.38 | MODERATE | Moderate |
+| 82 | AGI Greenpac Limited | AGI | Glass & Specialty Packaging | 6.38 | MODERATE | Moderate |
+| 83 | NIITLTD | NIITLTD |  | 6.35 | MODERATE | Moderate |
+| 84 | Redington Limited | REDINGTON | Technology | 6.35 | MODERATE | Moderate |
+| 85 | Elecon Engineering Company Limited | ELECON | Industrial Machinery (Gears) | 6.35 | MODERATE | Moderate |
+| 86 | Max Estates Limited | MAXESTATES | Real Estate / Delhi-NCR Residential & Commercial | 6.35 | MODERATE | Moderate |
+| 87 | Elantas Beck India Ltd | ELANTAS | Chemicals / Electrical Insulation Materials | 6.35 | MODERATE | Moderate |
+| 88 | VA Tech Wabag Ltd | WABAG | Water / Environment EPC & O&M | 6.35 | MODERATE | Moderate |
+| 89 | Usha Martin Limited | USHAMART | Basic Materials | 6.33 | MODERATE | Moderate |
+| 90 | RUBICON RESEARCH LIMITED | RUBICON | Pharma / CDMO | 6.3 | MODERATE | Moderate |
+| 91 | Biocon Limited | BIOCON | Biopharma / Biosimilars | 6.3 | MODERATE | Moderate |
+| 92 | Sansera Engineering Limited | SANSERA | Auto Ancillary | 6.3 | MODERATE | Moderate |
+| 93 | Astra Microwave Products Limited | ASTRAMICRO | Defence Electronics | 6.28 | MODERATE | Moderate |
+| 94 | RailTel Corporation of India Limited | RAILTEL | Telecom / IT Infrastructure | 6.28 | MODERATE | Moderate |
+| 95 | Quess Corp Limited | QUESS | Staffing / Business Services | 6.28 | MODERATE | Moderate |
+| 96 | NEPHROCARE HEALTH SERV L | NEPHROPLUS | Dialysis / Renal Healthcare | 6.25 | MODERATE | Moderate |
+| 97 | Shilpa Medicare Limited | SHILPAMED | Pharma / Oncology API | 6.25 | MODERATE | Moderate |
+| 98 | Avalon Technologies Limited | AVALON | EMS / Electronics | 6.25 | MODERATE | Moderate |
+| 99 | Park Medi World Limited | PARKHOSPS | Healthcare | 6.25 | MODERATE | Moderate |
+| 100 | Welspun Corp Limited | WELCORP | Steel Pipes | 6.25 | MODERATE | Moderate |
+| 101 | Wendt (India) Limited | WENDT | Industrials | 6.25 | MODERATE | Moderate |
+| 102 | Kirloskar Brothers Limited | KIRLOSBROS | Capital Goods / Pumps, Valves & Fluid Management | 6.25 | MODERATE | Moderate |
+| 103 | Mazda Limited | MAZDA | Process Equipment / Vacuum Systems | 6.25 | MODERATE | Low |
+| 104 | HEG Advanced Materials Limited | HEGAM | Battery Materials / Hydro Power | 6.22 | MODERATE | Low |
+| 105 | MSTC Limited | MSTCLTD | Industrials | 6.2 | MODERATE | Moderate |
+| 106 | Kamdhenu Limited | KAMDHENU | Basic Materials | 6.2 | MODERATE | Moderate |
+| 107 | Glenmark Pharmaceuticals Ltd | GLENMARK | Pharma / Branded Generics & Specialty | 6.2 | MODERATE | Moderate |
+| 108 | SML Mahindra Ltd | SMLMAH | Commercial Vehicles / Buses & LCV Trucks | 6.2 | MODERATE | Moderate |
+| 109 | Pennar Industries Ltd | PENIND | Capital Goods / Engineering & Pre-Engineered Buildings | 6.2 | MODERATE | Moderate |
+| 110 | Latent View Analytics Limited | LATENTVIEW | IT / Analytics | 6.18 | MODERATE | Moderate |
+| 111 | Bhansali Engineering Polymers Limited | BEPL | Petrochemicals / Polymers | 6.18 | MODERATE | Moderate |
+| 112 | Modison Limited | MODISONLTD | Electrical Contacts / Components | 6.15 | MODERATE | Low |
+| 113 | FRACTAL ANALYTICS LIMITED | FRACTAL | AI / Data Analytics | 6.15 | MODERATE | Low |
+| 114 | Universal Cables Limited | UNIVCABLES | Cables & Wires | 6.15 | MODERATE | Moderate |
+| 115 | Eldeco Housing and Industries Limited | ELDEHSG | Real Estate | 6.15 | MODERATE | Moderate |
+| 116 | JNK India Limited | JNKINDIA | Capital Goods | 6.15 | MODERATE | Low |
+| 117 | Ram Ratna Wires Limited | RAMRAT | Electrical Equipment (Winding Wires) | 6.15 | MODERATE | Moderate |
+| 118 | Anant Raj Limited | ANANTRAJ | Real Estate / Delhi-NCR Developer & Data Centres | 6.15 | MODERATE | Moderate |
+| 119 | INDEGENE LIMITED | INDGN | Healthcare Technology / CRO | 6.12 | MODERATE | Low |
+| 120 | ECOS (INDIA) MOB & HOSP L | ECOSMOBLTY | EV Mobility | 6.12 | MODERATE | Moderate |
+| 121 | CMS Info Systems Limited | CMSINFO | Cash Management / ATM Services | 6.12 | MODERATE | Moderate |
+| 122 | Ashiana Housing Limited | ASHIANA | Real Estate | 6.1 | MODERATE | Moderate |
+| 123 | Menon Bearings Limited | MENONBE | Engine Components | 6.08 | MODERATE | Moderate |
+| 124 | DIFFUSION ENGINEERS LTD | DIFFNKG | Industrial Equipment / Speciality Machinery | 6.08 | MODERATE | Moderate |
+| 125 | Interarch Building Solutions Limited | INTERARCH | Pre-engineered Buildings | 6.08 | MODERATE | Moderate |
+| 126 | Vipul Organics Limited | VIPULORG | Specialty Chemicals / Dyes & Pigments | 6.08 | MODERATE | Moderate |
+| 127 | M M Forgings Limited | MMFL | Auto Ancillary / Forgings | 6.08 | MODERATE | Moderate |
+| 128 | Gujarat Mineral Development Corporation Limited | GMDCLTD | PSU Mining | 6.05 | MODERATE | Moderate |
+| 129 | Entero Healthcare Solutions Limited | ENTERO | Healthcare Distribution | 6.05 | MODERATE | Moderate |
+| 130 | Black Box Limited | BBOX | IT Services / Digital Infrastructure Integration | 6.05 | MODERATE | Moderate |
+| 131 | Schneider Electric Infrastructure Limited | SCHNEIDER | Electrical Equipment / MV Switchgear, Transformers & Grid Automation | 6.05 | MODERATE | Moderate |
+| 132 | Intellect Design Arena Limited | INTELLECT | Banking Software / SaaS | 6.03 | MODERATE | Moderate |
+| 133 | Gujarat Industries Power Company Limited | GIPCL | PSU Power | 6.0 | MODERATE | Moderate |
+| 134 | NLC India Limited | NLCINDIA | PSU Power | 6.0 | MODERATE | Moderate |
+| 135 | Power Finance Corporation Limited | PFC | PSU Finance | 6.0 | MODERATE | Moderate |
+| 136 | POWERICA LIMITED | POWERICA | Power Equipment | 6.0 | MODERATE | Moderate |
+| 137 | Sudeep Pharma Ltd | SUDEEPPHRM | Pharma / Excipients & Specialty Mineral Ingredients | 6.0 | MODERATE | Low |
+| 138 | Ramco Systems Limited | RAMCOSYS | Enterprise Software / ERP | 5.98 | LOW | Moderate |
+| 139 | Protean eGov Technologies Limited | PROTEAN | Government Tech / FinTech | 5.93 | LOW | Moderate |
+| 140 | Mukand Limited | MUKANDLTD | Alloy & Stainless Steel | 5.92 | LOW | Moderate |
+| 141 | E2E Networks Limited | E2E | AI Cloud / GPU Infrastructure | 5.9 | LOW | Moderate |
+| 142 | Kirloskar Oil Engines Limited | KIRLOSENG | Capital Goods / Engines & Gensets | 5.9 | LOW | Moderate |
+| 143 | Rashi Peripherals Limited | RPTECH | IT Distribution | 5.88 | LOW | Moderate |
+| 144 | LAXMI DENTAL LIMITED | LAXMIDENTL | Dental Products | 5.88 | LOW | Moderate |
+| 145 | Pitti Engineering Limited | PITTIENG | Engineering Components | 5.88 | LOW | Moderate |
+| 146 | Time Technoplast Limited | TIMETECHNO | Industrial Packaging / Polymers | 5.88 | LOW | Moderate |
+| 147 | Borosil Scientific Limited | BOROSCI | Scientific Glassware | 5.85 | LOW | Moderate |
+| 148 | ASALCBR | ASALCBR |  | 5.85 | LOW | Low |
+| 149 | ISGEC | ISGEC |  | 5.85 | LOW | Moderate |
+| 150 | TEGA | TEGA |  | 5.85 | LOW | Moderate |
+| 151 | Ashapura Minechem Ltd | ASHAPURMIN | Industrial Minerals / Guinea Bauxite & Bentonite | 5.85 | LOW | Low |
+| 152 | Max India Ltd | MAXIND | Healthcare Services / Senior Care | 5.85 | LOW | Low |
+| 153 | R K SWAMY LIMITED | RKSWAMY | Marketing Services / Advertising | 5.83 | LOW | Moderate |
+| 154 | Landmark Cars Limited | LANDMARK | Auto Dealerships | 5.83 | LOW | Moderate |
+| 155 | Keystone Realtors Limited | RUSTOMJEE | Real Estate | 5.83 | LOW | Moderate |
+| 156 | Viyash Scientific Limited | VIYASH | Healthcare | 5.83 | LOW | Moderate |
+| 157 | Kilburn Engineering Limited | KLBRENG | Process Equipment / Industrial Dryers | 5.8 | LOW | Moderate |
+| 158 | DEE DEVELOPMENT ENG LTD | DEEDEV | Industrial Piping / Engineering | 5.78 | LOW | Moderate |
+| 159 | GALA PRECISION ENG LTD | GALAPREC | Precision Components | 5.78 | LOW | Moderate |
+| 160 | Bharat Bijlee Limited | BBL | Electrical Equipment | 5.78 | LOW | Moderate |
+| 161 | Tejas Networks Limited | TEJASNET | Telecom Equipment | 5.78 | LOW | Moderate |
+| 162 | Finolex Cables Limited | FINCABLES | Cables & Wires | 5.78 | LOW | Moderate |
+| 163 | Transindia Real Estate Limited | TREL | Textiles / Paper | 5.75 | LOW | Moderate |
+| 164 | Greaves Cotton Limited | GREAVESCOT | Engines / EV | 5.75 | LOW | Moderate |
+| 165 | GAUDIUM IVF N WOMEN H L | GAUDIUMIVF | Healthcare | 5.75 | LOW | Moderate |
+| 166 | Ratnaveer Precision Engineering Limited | RATNAVEER | Stainless Steel Products | 5.75 | LOW | Moderate |
+| 167 | Signatureglobal (India) Limited | SIGNATURE | Real Estate / NCR Housing | 5.75 | LOW | Moderate |
+| 168 | Styrenix Performance Materials Limited | STYRENIX | Chemicals / Styrenics (ABS, SAN, Polystyrene) | 5.75 | LOW | Moderate |
+| 169 | Cyient DLM Limited | CYIENTDLM | Defence Electronics / EMS | 5.73 | LOW | Moderate |
+| 170 | Borosil Limited | BOROLTD | Consumer Cyclical | 5.73 | LOW | Moderate |
+| 171 | MTAR Technologies Limited | MTARTECH | Precision Engineering / Defence | 5.7 | LOW | High |
+| 172 | Yatharth Hospital & Trauma Care Services Limited | YATHARTH | Healthcare | 5.7 | LOW | Low |
+| 173 | MMP Industries Limited | MMP | Aluminium Products | 5.7 | LOW | Moderate |
+| 174 | eMudhra Limited | EMUDHRA | Digital Trust / PKI Software | 5.7 | LOW | Moderate |
+| 175 | CAPACITE | CAPACITE |  | 5.65 | LOW | Moderate |
+| 176 | BEML Limited | BEML | Capital Goods / Mining Equipment, Rail & Metro Coaches, Defence Vehicles | 5.65 | LOW | Moderate |
+| 177 | Symbiotec Pharmalab Limited | SYMBIOTEC | Pharma API / Steroids & Hormones | 5.62 | LOW | Low |
+| 178 | Whirlpool of India Limited | WHIRLPOOL | Consumer Durables | 5.6 | LOW | Moderate |
+| 179 | SJVN Limited | SJVN | PSU Power | 5.6 | LOW | Moderate |
+| 180 | IRIS Regtech Solutions Ltd | IRIS | IT / RegTech Software Products | 5.6 | LOW | Moderate |
+| 181 | PTC India Limited | PTC | Power Trading | 5.55 | LOW | Moderate |
+| 182 | Ion Exchange (India) Limited | IONEXCHANG | Water Treatment | 5.55 | LOW | Moderate |
+| 183 | Birla Cable Ltd | BIRLACABLE | Cables & Wires / Optical Fibre Cable | 5.55 | LOW | Low |
+| 184 | Rishabh Instruments Ltd | RISHABH | Electrical Equipment / Test & Measurement Instruments | 5.55 | LOW | Low |
+| 185 | Eimco Elecon (India) Limited | EIMCOELECO | Mining Equipment | 5.53 | LOW | Moderate |
+| 186 | Wockhardt Limited | WOCKPHARMA | Healthcare | 5.53 | LOW | Moderate |
+| 187 | Ennature Bio Pharma Limited | ENNATURE | Pharma API / Nutraceutical Ingredients | 5.53 | LOW | Low |
+| 188 | Incap Limited | INCAP | Industrial Equipment / Pending Verification | 5.5 | LOW | Low |
+| 189 | Suven Life Sciences Limited | SUVEN | Pharma CDMO / CNS | 5.5 | LOW | Low |
+| 190 | IFGLEXPOR | IFGLEXPOR |  | 5.5 | LOW | Moderate |
+| 191 | Marine Electricals (India) Limited | MARINE | Electrical Equipment / LV-MV Switchgear, Marine Automation & Data-Centre Power | 5.5 | LOW | Moderate |
+| 192 | Avantel Limited | AVANTEL | Defence Electronics / Satellite | 5.45 | LOW | Moderate |
+| 193 | The Shipping Corporation of India Limited | SCI | PSU Shipping | 5.45 | LOW | Moderate |
+| 194 | CLEAN MAX ENVIRO EN SOL L | CLEANMAX | Utilities | 5.45 | LOW | Moderate |
+| 195 | HLE Glascoat Limited | HLEGLAS | Industrials | 5.43 | LOW | Moderate |
+| 196 | Salzer Electronics Limited | SALZERELEC | Electrical Components | 5.4 | LOW | Moderate |
+| 197 | Signpost India Limited | SIGNPOST | Outdoor Media / OOH | 5.38 | LOW | Moderate |
+| 198 | Raymond Realty Limited | RAYMONDREL | Real Estate | 5.35 | LOW | Moderate |
+| 199 | Inox Wind Limited | INOXWIND | Wind Energy / Capital Goods | 5.33 | LOW | Moderate |
+| 200 | Anupam Rasayan India Ltd | ANURAS | Pharma / API | 5.3 | LOW | Moderate |
+| 201 | SHREEJI SHIPPING GLOBAL L | SHREEJISPG | Steel Pipes / Infrastructure | 5.28 | LOW | Low |
+| 202 | Urban Company Limited | URBANCO | Technology / Consumer Services | 5.28 | LOW | Low |
+| 203 | UNICOMMERCE ESOLUTIONS L | UNIECOM | SaaS / E-commerce Software | 5.28 | LOW | Moderate |
+| 204 | Hindware Home Innovation Limited | HINDWAREAP | Building Products / Sanitaryware, Pipes & Appliances | 5.28 | LOW | Moderate |
+| 205 | GMR Airports Limited | GMRAIRPORT | Airport Infrastructure | 5.25 | LOW | Moderate |
+| 206 | Puravankara Ltd | PURVA | Real Estate / Residential Developer | 5.25 | LOW | Moderate |
+| 207 | TVS Electronics Limited | TVSELECT | Electronics / IT Peripherals | 5.23 | LOW | Moderate |
+| 208 | Jyoti CNC Automation Limited | JYOTICNC | Industrials | 5.12 | LOW | High |
+| 209 | Fredun Pharmaceuticals Limited | FREDUN | Pharma / Formulations | 5.08 | LOW | Moderate |
+| 210 | Lakshmi Electrical Control Systems | LAKSELEC | Electrical Equipment | 5.05 | LOW | Moderate |
+| 211 | EMBASSY DEVELOPMENTS LTD | EMBDL | Real Estate | 5.03 | LOW | Moderate |
+| 212 | Lokesh Machines Limited | LOKESHMACH | Machine Tools / Defense | 5.0 | LOW | Moderate |
+| 213 | KPI Green Energy Limited | KPIGREEN | Utilities | 4.98 | LOW | High |
+| 214 | SoftTech Engineers Limited | SOFTTECH | Software / AEC & Urban-Governance SaaS | 4.98 | LOW | Moderate |
+| 215 | Shankara Building Products Limited | SHANKARA | Building Materials Retail | 4.93 | LOW | Moderate |
+| 216 | South West Pinnacle Exploration Limited | SOUTHWEST | Oil & Gas Services | 4.9 | LOW | Moderate |
+| 217 | Raymond Limited | RAYMOND | Textiles / Real Estate | 4.9 | LOW | Moderate |
+| 218 | HealthCare Global Enterprises Limited | HCG | Healthcare / Oncology | 4.8 | LOW | High |
+| 219 | ARIS | ARIS |  | 4.8 | LOW | Moderate |
+| 220 | Suzlon Energy Limited | SUZLON | Industrials | 4.8 | LOW | High |
+| 221 | Rir Power Electronics Limited | RIR | Power Electronics | 4.75 | LOW | Low |
+| 222 | Scoda Tubes Limited | SCODATUBES | Steel Tubes | 4.75 | LOW | Low |
+| 223 | MOSCHIP TECHNOLOGIES LTD | MOSCHIP | Semiconductors / Embedded | 4.7 | LOW | Moderate |
+| 224 | STALLION IND FLUOROCHEM L | STALLION | Specialty Chemicals / Refrigerants | 4.67 | LOW | Low |
+| 225 | OMINFRAL | OMINFRAL |  | 4.65 | LOW | Low |
+| 226 | Synergy Green Industries Limited | SGIL | Industrials | 4.58 | LOW | High |
+| 227 | Simplex Castings Limited | SIMPLEXCAS | Castings / Heavy Engineering | 4.5 | LOW | Low |
+| 228 | VASCONEQ | VASCONEQ |  | 4.3 | LOW | Low |
+| 229 | TIL Limited | TIL | Cranes / Material Handling Equipment | 4.3 | LOW | Moderate |
+| 230 | GMR Power and Urban Infra Ltd | GMRP&UI | Power Generation / Smart Metering & Urban Infra | 4.1 | LOW | Moderate |
+| 231 | Nippon India ETF Nifty 50 BeES | NIFTYBEES | Index ETF | 7.5 | N/A (ETF) | n/a |
+| 232 | Mirae Asset NYSE FANG+ETF | MAFANG | ETF | 7.5 | N/A (ETF) | n/a |
+| 233 | Motilal Oswal NASDAQ 100 ETF | MON100 | ETF | 7.5 | N/A (ETF) | n/a |
 
 ---
 
@@ -1032,6 +1046,23 @@ _Generated 2026-09-04 for 219 holdings. Verdict: **HIGH** >= 8.0 | **MODERATE** 
 
 ---
 
+### Triveni Power Transmission Limited (TRIVENIPT) - 6.92 / 10 - MODERATE
+*Sector: Industrial Gears / Gearboxes - Confidence: Low - Updated: 2026-12-08*
+
+**Summary:** The Sawhney family (Dhruv M. Sawhney, 82, Chairman; Tarun Sawhney, Vice Chairman & MD) runs the group behind Triveni Turbine; promoters plus TEIL hold 72.4%, 0% pledged, with 20% of capital locked for 3 years. Standalone record is only two quarters: Q2 PAT −21% YoY, no formal guidance, and ~25% of FY26 sales go to sister company Triveni Turbine.
+
+| Pillar (weight) | Score | Rationale |
+|---|:---:|---|
+| Promoter Profile (20%) | 8.0 | Same promoters and group that built Triveni Turbine; Dhruv Sawhney (b. 1944) chairs and Tarun Sawhney is MD for 5 years from 28 Jul 2026, with succession already in the family. |
+| Ownership Behaviour (25%) | 7.0 | Promoter group incl. TEIL holds 72.36% (TEIL ~29%, Sawhney family ~42.5%), 0% pledged, 20% of post-scheme capital locked 3 years from 12 Oct 2026; TEIL could sell later. |
+| Capital Allocation (20%) | 6.5 | Capex of ₹102 Cr (FY25) and ₹124 Cr (FY26) in a ~₹340 Cr programme now 'largely done', debt-free with ₹49 Cr cash (Sep-26), but 188 working-capital days and H1 FCF of only ₹13 Cr. |
+| Governance (20%) | 6.5 | Four of seven directors are independent and the company has nil litigation, but ₹86.7 Cr (25.5%) of FY26 sales went to Triveni Turbine and ₹19.5 Cr to TEIL in Q1 FY27 (demerger-related). |
+| Execution (15%) | 6.5 | H1 FY27 revenue +17.8% and order book +57% to ₹626 Cr, but Q2 PAT −20.8% YoY and FY26 pro forma revenue −8% to ₹339.9 Cr; stated ambition is >25% CAGR with 35%+ EBITDA, not guidance. |
+
+*Sources: TPTL Information Memorandum (6 Oct 2026); Q2 FY27 press release (23 Oct 2026) and call (26 Oct 2026); ICRA (1 Dec 2026); Trendlyne/StocksSena shareholding (12 Oct 2026); TEIL record-date notice (11 Jul 2026)*
+
+---
+
 ### Amara Raja Energy & Mobility Limited (ARE&M) - 6.9 / 10 - MODERATE
 *Sector: Energy Storage / Batteries - Confidence: Moderate - Updated: 2026-09-04*
 
@@ -1270,6 +1301,23 @@ _Generated 2026-09-04 for 219 holdings. Verdict: **HIGH** >= 8.0 | **MODERATE** 
 
 ---
 
+### Banco Products (India) Limited (BANCOINDIA) - 6.73 / 10 - MODERATE
+*Sector: Auto Components / Thermal Systems - Confidence: Moderate - Updated: 2026-12-08*
+
+**Summary:** Family-run (Mehul Patel and sons) with the promoter stake flat at 67.88% since Mar-2017, zero pledge and 30% ROE, but a family-heavy board, no earnings-call/guidance trail and a CRISIL 'Issuer Not Cooperating' episode keep governance only middling.
+
+| Pillar (weight) | Score | Rationale |
+|---|:---:|---|
+| Promoter Profile (20%) | 7 | Mehul K Patel has 40+ yrs in auto parts; sons Sharan (operations) and Shivam (Banco Gaskets) lead businesses; 4 independent directors (CARE 6-Jul-26). |
+| Ownership Behaviour (25%) | 7 | Promoter 67.88% unchanged every quarter Mar-17 to Sep-26, 0% pledged (Marketsmojo 7-Nov-26); no OFS or selling found. |
+| Capital Allocation (20%) | 7 | ROCE 31%/ROE 30% FY26, gearing 0.37x, net debt/PBILDT 0.67x (CARE); ₹23/sh FY26 dividend (~₹329 Cr, ~68% of ₹482 Cr PAT, derived) vs cash ₹141 Cr. |
+| Governance (20%) | 6 | PSCA & Co unmodified (FY26; Q2 LRR 6-Nov-26), no SEBI/exchange penalty in 3 yrs (AR); but CRISIL moved to 'Issuer Not Cooperating' BB (25-Jun-26) after the switch to CARE and no concall trail. |
+| Execution (15%) | 6.5 | FY26 turnover +21.8% to ₹3,928 Cr and Q2 FY27 +21.8%, but PBILDT margin 18.2% vs 19.3% FY25 and quarterly OPM 14.5%-24.7%; formal guidance not found. |
+
+*Sources: Screener shareholding 8-Dec-26; Marketsmojo 7-Nov-26 (zero pledge); Banco AR FY26 (Aug-26); CARE rating 6-Jul-26; BSE Q2 results 6-Nov-26*
+
+---
+
 ### V.S.T. Tillers Tractors Limited (VSTTILLERS) - 6.7 / 10 - MODERATE
 *Sector: Agricultural Equipment - Confidence: Moderate - Updated: 2026-09-04*
 
@@ -1318,6 +1366,23 @@ _Generated 2026-09-04 for 219 holdings. Verdict: **HIGH** >= 8.0 | **MODERATE** 
 | Execution (15%) | 6 | Core business delivered a strong Q1 FY27 (revenue +17.6%, EBITDA margin 12.4% vs 12.2%) after a soft FY26 (+4.2%), and cost pass-through has protected 10-12% margins; however the lithium-ion commissioning slipped from H2 FY26 to Sep-2026 with a Rs 400 Cr overrun, and management gave no formal full-year guidance. |
 
 *Sources: screener.in EXIDEIND consolidated (2026-09-04); ICRA rating rationale 11 Jun 2026; Q1 FY27 investor presentation 3 Aug 2026 (Investing.com slides summary); EarningsPulse/Whalesbook/Sahi result notes 1 Aug 2026; Financial Express and Battery Magazine on EESL infusions (Jul-Aug 2026).*
+
+---
+
+### Action Construction Equipment Limited (ACE) - 6.65 / 10 - MODERATE
+*Sector: Cranes / Construction Equipment - Confidence: High - Updated: 2026-12-08*
+
+**Summary:** Founder-family run (65.42% promoter holding, flat since Jun-24, no encumbrance in FY26) with a net-negative-debt balance sheet and clean B S R & Co. reviews. Against that, FY26 missed the earlier ₹4,400 Cr plan by ~25% and Q2 FY27 PAT includes a ₹50 Cr non-recurring JV gain.
+
+| Pillar (weight) | Score | Rationale |
+|---|:---:|---|
+| Promoter Profile (20%) | 7.0 | Agarwal family has run ACE since 1995 (CMD Vijay Agarwal 28.8%); 63% crane share, ROCE 32% FY26; no SEBI/NCLT action found. |
+| Ownership Behaviour (25%) | 7.0 | Promoters 65.42% (Sep-26), flat since Jun-24 after a 66.76%→65.41% dip (reason unverified); no encumbrance for FY26 (declarations 3-7 Apr-26). |
+| Capital Allocation (20%) | 6.5 | Debt/EBITDA 0.0x (ICRA FY25), CFO ₹417 Cr vs PAT ₹415 Cr FY26, capex ₹150-200 Cr/yr; ₹130-135 Cr land parcel and borrowings up to ₹151 Cr at Sep-26 (Screener) dilute ROE. |
+| Governance (20%) | 6.5 | B S R & Co. LLP limited review clean (Q2 FY27); ₹50 Cr gain booked on slump sale of heavy-crane unit to 50:50 ACE KATO (Ind AS 111 joint operation); RPT ~₹87 Cr, 2.6% of revenue (aggregator). |
+| Execution (15%) | 6.0 | H1 FY27 income +20% to ₹1,772 Cr, PBT pre-exceptional +29%, FY27 guide +18-20% held 13-Nov-26; but FY26 revenue ₹3,280 Cr (-1.4%) vs ₹4,400 Cr plan cited by an analyst (Aug-25). |
+
+*Sources: Screener 8-Dec-26; Q2 FY27 results and call 12/13-Nov-26; ICRA 15-Jan-26; promoter encumbrance declarations 3-7 Apr-26; ICICI Securities 16-Nov-26*
 
 ---
 
@@ -1403,6 +1468,23 @@ _Generated 2026-09-04 for 219 holdings. Verdict: **HIGH** >= 8.0 | **MODERATE** 
 | Execution (15%) | 7 | FY26 revenue +12% and PAT +51% to ₹1,212 Cr on a 3-year sales CAGR of 22%; 9M FY26 domestic volumes +25%, exports +30%; Q1 FY27 volumes and Aug-2026 sales (+58%) remain strong, but Q1 FY27 standalone PBT grew only 1% with EBITDA margin down 102 bps - the first stall after eight quarters of expansion. |
 
 *Sources: screener.in consolidated page (Jun-26 SHP, FY15-FY26 financials, announcements 25 Aug-1 Sep 2026); Q1 FY27 results 29 Jul 2026 and investor presentation 7 Aug 2026 (Cofacto, InvestyWise, Investorfeed summaries); Q3 FY26 press release 4 Feb 2026 (company website).*
+
+---
+
+### Talbros Automotive Components Limited (TALBROAUTO) - 6.53 / 10 - MODERATE
+*Sector: Auto Components / Gaskets - Confidence: Moderate - Updated: 2026-12-08*
+
+**Summary:** Talwar-family promoters (58.43%, no pledge) have raised their stake since FY17 and delivered Q2 FY27 in line with 18-20% FY27 guidance, but ₹125 Cr/yr related-party dealings with associate QH Talbros, a small-firm auditor and FY26 order slippages keep trust scores moderate.
+
+| Pillar (weight) | Score | Rationale |
+|---|:---:|---|
+| Promoter Profile (20%) | 6.5 | Talwar family (Umesh Talwar Chairman, Anuj Talwar MD) since 1956 with Japanese tech partners; new CEO Ashish Gupta (ex-Marelli Talbros) appointed May-26. |
+| Ownership Behaviour (25%) | 7 | Promoters 58.43% since Mar-24 (56.63% Mar-17), no pledge (Marketsmojo Mar-26); FII 0.49% to 1.71% Mar to Sep-26; no promoter selling found. |
+| Capital Allocation (20%) | 6.5 | ROCE 18%/ROE 15%, borrowings ₹59 Cr vs equity ₹874 Cr (Sep-26), FY27 capex ₹103 Cr (₹41 Cr spent H1); payout ~4% (₹0.30 interim) while debtor days rose 99 to 118 (FY24-FY26). |
+| Governance (20%) | 6 | J C Bhalla & Co unmodified (term to 70th AGM), KAM on valuation of unquoted group investments; AGM-2026 approval sought for up to ₹125 Cr RPT with associate QH Talbros (₹95 Cr sales) vs QHT net worth ₹16.6 Cr (FY25). |
+| Execution (15%) | 6.5 | FY27 guide +15-20% (21-May-26) firmed to 18-20%, H1 income +19%, Q2 +23%, EBITDA 17.6% vs 17-18% target; but FY26 revenue only +5% after deferred Cummins/Carraro/Kia orders. |
+
+*Sources: Talbros Q2 FY27 release 11-Nov-26 and call 12-Nov-26; Q4 FY26 call 21-May-26; FY26 AR; Screener 8-Dec-26; Marketsmojo (pledge, Mar-26)*
 
 ---
 
@@ -1899,6 +1981,40 @@ _Generated 2026-09-04 for 219 holdings. Verdict: **HIGH** >= 8.0 | **MODERATE** 
 
 ---
 
+### Mazda Limited (MAZDA) - 6.25 / 10 - MODERATE
+*Sector: Process Equipment / Vacuum Systems - Confidence: Low - Updated: 2026-12-08*
+
+**Summary:** Family-run (Mody/Avari) with promoter stake creeping up to 48.71% (40.5% in Mar-17), no encumbrance and a debt-free balance sheet. Disclosure is thin (no concalls since Sep-24), FY26 cash conversion was negative and the H1 FY27 margin spike is unexplained.
+
+| Pillar (weight) | Score | Rationale |
+|---|:---:|---|
+| Promoter Profile (20%) | 6.5 | Mody/Avari family (WTDs Shanaya Mody Khatua and Percy Avari) since 1990, with Croll Reynolds' Samuel Croll III on the board; 5-yr sales CAGR only 7%. |
+| Ownership Behaviour (25%) | 6.5 | Promoters 48.71% (Sep-26) vs 40.5% (Mar-17); no encumbrance at 31-Mar-26 (48.58%); no preferential/QIP in FY26; director-affiliated Croll Reynolds sold 2.95% 18-22 Sep-26. |
+| Capital Allocation (20%) | 6.0 | Zero debt; ₹90.9 Cr current investments + ₹10.6 Cr cash/bank (Sep-26), ~29% payout; but ROE 11.5% and a ₹54.5 Cr FY26 inventory build pushed CFO to -₹18.8 Cr. |
+| Governance (20%) | 6.5 | Unmodified FY26 audit; no penalties or strictures in FY26 per annual report; ICRA A/Stable; 3 of 9 directors independent; auditor Mayank Shah & Associates. |
+| Execution (15%) | 5.5 | FY25 revenue -14% (₹193 Cr), FY26 recovery; H1 FY27 revenue ₹163.5 Cr (+63%), PAT ₹23.5 Cr (+88%), but the Q2 margin spike is unexplained and there is no guidance or concall to test delivery. |
+
+*Sources: Screener 8-Dec-26; Mazda Q2 FY27 results 4-Nov-26; Annual Report FY26 (Aug-26); ICRA 28-Nov-25; SAST/encumbrance filings Apr-26 and 24-Sep-26*
+
+---
+
+### HEG Advanced Materials Limited (HEGAM) - 6.22 / 10 - MODERATE
+*Sector: Battery Materials / Hydro Power - Confidence: Low - Updated: 2026-12-08*
+
+**Summary:** LNJ Bhilwara promoters (60.72%, none pledged; bought ₹16.55 Cr in the open market on 25 Nov 2026) executed a demerger-plus-merger on schedule. They are now moving into capital-intensive new businesses (₹5,500 Cr capex), with family succession (Riju Jhunjhunwala as CMD & CEO) and a promoter-linked Bhilwara Energy merger. Newly restructured, so confidence is low.
+
+| Pillar (weight) | Score | Rationale |
+|---|:---:|---|
+| Promoter Profile (20%) | 7.0 | LNJ Bhilwara Group (HEG since 1972); Ravi Jhunjhunwala leads HEG Ltd while son Riju is HEGAM Chairman/MD/CEO (postal ballot 27 Nov 2026): long industrial record, key-person concentration. |
+| Ownership Behaviour (25%) | 6.5 | Promoters 56.27% (Jun-26) to 60.72% (Sep-26) via the 8:7 BEL swap, 0% encumbered (BSE, 8 Sep 2026); bought 6.39 lakh shares at avg ₹259.09 on 25 Nov 2026; FII 8.47% to 3.61%. |
+| Capital Allocation (20%) | 5.0 | Pivot from cyclical electrode cash to ₹5,500 Cr capex (anode ₹2,350 Cr + ₹1,606 Cr, crucible ₹475 Cr, graphene ₹500 Cr) vs equity ₹2,510 Cr; 3-yr ROE 5.7%; ₹50 Cr more REPLUS loan (total ₹130 Cr) sought 30 Nov 2026. |
+| Governance (20%) | 6.5 | NCLT Indore order 13 Aug 2026, 99.9997% equity-holder approval, PwC valuation plus ICICI Sec fairness opinion, unmodified review 3 Nov 2026; but the promoter-linked BEL merger and Ind-Ra AA-/Rating Watch Developing (27 May 2026) unresolved in sources. |
+| Execution (15%) | 6.0 | Scheme milestones on plan (effective 1 Sep, record date 7 Sep, HEG Ltd listed 27 Nov 2026); anode 61% built with COD Jun 2027, BESS near EBITDA breakeven on ~₹500 Cr revenue; no anode revenue yet. |
+
+*Sources: NSE HEGAM PR (3 Sep 2026); Q2 FY27 PR and presentation (3-4 Nov 2026); Business Standard/Mint (1-4 Dec 2026); BSE pledge data (8 Sep 2026); Screener postal ballot (30 Nov 2026); NCLT summary (9 Sep 2026)*
+
+---
+
 ### MSTC Limited (MSTCLTD) - 6.2 / 10 - MODERATE
 *Sector: Industrials - Confidence: Moderate - Updated: 2026-09-04*
 
@@ -2358,6 +2474,23 @@ _Generated 2026-09-04 for 219 holdings. Verdict: **HIGH** >= 8.0 | **MODERATE** 
 
 ---
 
+### Intellect Design Arena Limited (INTELLECT) - 6.03 / 10 - MODERATE
+*Sector: Banking Software / SaaS - Confidence: Moderate - Updated: 2026-12-08*
+
+**Summary:** Founder-CMD Arun Jain (promoters 29.55%, drifting down ~0.8pp since Dec-23; no pledge or OFS found) is delivering LTM growth, but margins and PAT lag. The related-party JV licence sale and heavy R&D capitalisation need monitoring. Reviews are unmodified and CRISIL is A+/Positive.
+
+| Pillar (weight) | Score | Rationale |
+|---|:---:|---|
+| Promoter Profile (20%) | 6.5 | Arun Jain founder-Chairman & MD with deep IP investment (>₹100 Cr AI spend LTM), but FY26 PAT only +2.7% on revenue +21.5% despite the 'inflection' narrative. |
+| Ownership Behaviour (25%) | 6.0 | Promoters 29.55% (Sep-26) vs 30.38% (Dec-23), no sale/pledge evidence found; FII 25.57% (Mar-26) to 21.40% (Sep-26), DII 7.10% to 7.54%. |
+| Capital Allocation (20%) | 5.5 | Net cash ₹1,216 Cr, ROE 12.4%/ROCE 16%, payout ~24%; but ~42% of LTM R&D capitalised and the Central 1 credit-union platform lost a large client in Q2 FY27. |
+| Governance (20%) | 6.5 | Unmodified limited review 30 Oct 2026, CRISIL A+/Positive 24 Jun 2026, new independent director; RPT: ₹62.91 Cr licence sale to UK JV (50% = ₹31.45 Cr in consolidated revenue). |
+| Execution (15%) | 5.5 | FY26 revenue ₹3,038 Cr (+21.5%) but Q3 FY26 PAT ₹28 Cr (₹30.84 Cr labour-code one-off), Q1 FY27 PAT -15% QoQ, Q2 revenue flat QoQ; OPM ~19-20% vs 25-30% ambition. |
+
+*Sources: Q2 FY27 PR and call (30 Oct 2026); CNBC-TV18 (30 Jan, 30 Oct 2026); CRISIL intimation (24 Jun 2026); Perivis/Whalesbook (30 Oct 2026); Screener shareholding (Sep 2026)*
+
+---
+
 ### Gujarat Industries Power Company Limited (GIPCL) - 6.0 / 10 - MODERATE
 *Sector: PSU Power - Confidence: Moderate - Updated: 2026-09-04*
 
@@ -2474,6 +2607,23 @@ _Generated 2026-09-04 for 219 holdings. Verdict: **HIGH** >= 8.0 | **MODERATE** 
 | Execution (15%) | 5.5 | FY26 delivered revenue +19% and EBITDA +27%, but Q1 FY27 (4-Aug-26) EBITDA fell 38% to ₹28 Cr (10% margin) and PAT -75% to ₹5.9 Cr on ₹18 Cr one-time RFP costs; analysts flagged margins sliding from 23% to ~11% over 5-7 years; offset by PAN share 62% (+275 bps), CRA 95% incremental share and record corporate onboarding. |
 
 *Sources: screener.in (Jun-26 SHP, quarterly results), Q1 FY27 concall 2026-08-04 (InvestorStack/Arthneeti/AlphaStreet), FY26 results 2026-05-13 and concall 2026-05-21 (ScanX), MD & CEO appointment filing 2026-06-01, BSE filings*
+
+---
+
+### Mukand Limited (MUKANDLTD) - 5.92 / 10 - LOW
+*Sector: Alloy & Stainless Steel - Confidence: Moderate - Updated: 2026-12-08*
+
+**Summary:** Bajaj-group promoters (74.70%, zero pledge) have repeatedly funded Mukand (₹1,884.5 Cr by Mar-20; ₹260 Cr loans and a JSPL guarantee on ₹1,400 Cr WCDL now) and monetised surplus land to cut gearing to 1.1x, but core execution is weak: group margin 3.3% in FY26 and 4.6% in Q2 FY27.
+
+| Pillar (weight) | Score | Rationale |
+|---|:---:|---|
+| Promoter Profile (20%) | 6.5 | Bajaj group (Niraj Bajaj 30+ yrs in steel, son Nirav Bajaj WTD) with a long record of funding support (₹1,884.5 Cr loans Mar-20), but a history of losses FY19-FY21. |
+| Ownership Behaviour (25%) | 6.5 | Promoter 74.70% (71.68% Mar-17), zero pledge (Marketsmojo 12-Nov-26); funds via ₹260 Cr unsecured loans and 8% CRPS; institutions down to 0.58% (Sep-26). |
+| Capital Allocation (20%) | 5.5 | Land sales (16.34 acres Dighe/Kalwe + Sinnar; ₹535.6 Cr FY26 surplus) cut gearing 1.6x to 1.1x and funded ₹3/sh dividend; but ROCE 4.4%, inventory 278 days, FY26 CFO -₹441 Cr. |
+| Governance (20%) | 6.5 | DHC & Co unmodified (second term FY26-FY30; LRR 12-Nov-26), CRISIL BBB+/Stable reaffirmed 14-Aug-26, no SEBI/NCLT action found; reliance on JSPL guarantee for ₹1,400 Cr WCDL. |
+| Execution (15%) | 4 | Revenue flat ₹4,890 Cr FY25-26, margin 5.9% to 3.3% (CRISIL), Q4 FY26 operating loss ₹17.5 Cr, Q1 FY27 OPM 0.5%, Q2 FY27 4.6% vs 6.0% YoY. |
+
+*Sources: CRISIL 14-Aug-26; Mukand FY26 AR; Q4 FY26 results notes 14-May-26; Q2 FY27 BSE filing 12-Nov-26; Marketsmojo 12-Nov-26; Screener 8-Dec-26*
 
 ---
 
@@ -2749,6 +2899,23 @@ _Generated 2026-09-04 for 219 holdings. Verdict: **HIGH** >= 8.0 | **MODERATE** 
 
 ---
 
+### Kilburn Engineering Limited (KLBRENG) - 5.8 / 10 - LOW
+*Sector: Process Equipment / Industrial Dryers - Confidence: Moderate - Updated: 2026-12-08*
+
+**Summary:** Promoters took up warrants at ₹425 alongside investors (~₹194 Cr raised) and bought in the open market in Aug and Nov-26, but their stake has fallen to 44.9% and two promoter entities pledged 5 lakh shares on 30-Sep-26. FY27 guidance was cut mid-year and cash conversion is weak.
+
+| Pillar (weight) | Score | Rationale |
+|---|:---:|---|
+| Promoter Profile (20%) | 6.0 | Khaitan-family promoters; recovered from a FY21 loss (PAT -₹92 Cr) to FY26 PAT ₹96 Cr and integrated two acquisitions (₹98.7 Cr, ₹123 Cr). |
+| Ownership Behaviour (25%) | 5.5 | Promoter 56.95% (Mar-23) → 44.89% (Sep-26) via new equity; promoters bought in market 17/21-Aug and 18-20 Nov-26; Vivaya and Ekta Credit pledged 2.5 lakh shares each on 30-Sep-26. |
+| Capital Allocation (20%) | 5.5 | ~₹194 Cr warrants funded capex/M&A and net-debt-free status (borrowings ₹91 Cr vs cash ₹122 Cr, Sep-26), but CFO -₹18 Cr FY26 on PAT ₹96 Cr, FCF -₹31 Cr, receivables ₹233 Cr vs ₹105 Cr Mar-25. |
+| Governance (20%) | 6.5 | Acuité upgraded to A-/Stable (25-Nov-25); V. Singhi & Associates limited reviews unmodified (12-Nov-26); Monga Strayfield's auditor resigned 18-Jun-25 (reason unverified); no SEBI/NCLT action found. |
+| Execution (15%) | 5.5 | FY26 revenue +48% but H1 FY27 revenue -4.5% and EBITDA margin 18.9% vs 27.2%; FY27 revenue guide cut to ₹600-650 Cr (13-Nov-26) though 20-25% FY26-28 CAGR reiterated. |
+
+*Sources: Screener 8-Dec-26; Q2 FY27 results and press release 12-Nov-26; Q2 call 13-Nov-26; Q1 call 17-Aug-26; BSE PIT disclosures Oct/Nov-26; Acuité 25-Nov-25*
+
+---
+
 ### DEE DEVELOPMENT ENG LTD (DEEDEV) - 5.78 / 10 - LOW
 *Sector: Industrial Piping / Engineering - Confidence: Moderate - Updated: 2026-09-04*
 
@@ -2814,6 +2981,23 @@ _Generated 2026-09-04 for 219 holdings. Verdict: **HIGH** >= 8.0 | **MODERATE** 
 | Execution (15%) | 4.5 | Q1 FY27 revenue ₹402 Cr (+99% YoY, +21% QoQ) with international ~50% and first end-to-end 5G deployment abroad; ₹1,537 Cr TCS LoI for 18,685 BSNL sites received 27 Aug 2026; but PAT -₹202 Cr, FY26 -₹909 Cr, BSNL PO slipped for two quarters and profitability is still 12-18 months out. |
 
 *Sources: screener.in (Jun-26 SHP, FY26 financials), Q1 FY27 press release 27 Jul 2026 (tejasnetworks.com) and concall 28 Jul 2026 (Tijori/Tipsheet monitor, Stocks Sena), TCS LoI disclosure 27 Aug 2026 (BSE / Sahi), ESOP allotment 19 Aug 2026, ICRA rating reviews 29 Oct 2025 and 9 Jan 2026 (grade not verified)*
+
+---
+
+### Finolex Cables Limited (FINCABLES) - 5.78 / 10 - LOW
+*Sector: Cables & Wires - Confidence: Moderate - Updated: 2026-12-08*
+
+**Summary:** A professional board and CEO (Barve, Ahire, Viswanathan) with zero promoter pledge and a debt-free balance sheet are positives, but the unresolved Chhabria family fight over control (NCLT CP 47/2016; votes of Orbit 30.7% and Finolex Industries 14.5% in Pune/Bombay HC) and the Jun-26 CEO/CFO handover cap trust.
+
+| Pillar (weight) | Score | Rationale |
+|---|:---:|---|
+| Promoter Profile (20%) | 5.5 | Chhabria family-founded but the promoter group is split (Deepak vs Prakash Chhabria) over control; the company is run by non-promoter WTD/Chairman Ratnakar Barve and CEO Mahesh Viswanathan (from 1-Jun-26). |
+| Ownership Behaviour (25%) | 6 | Promoter group 35.86% flat since Mar-25 (35.92% FY20-FY24), zero pledge (Marketsmojo 7-Dec-26); Finolex Industries holds 14.51% cross-stake; AGM votes of Orbit (30.70%) and FIL under litigation. |
+| Capital Allocation (20%) | 6 | Borrowings ₹27 Cr and cash/liquid investments >₹2,000 Cr; FY26 capex ~₹240 Cr incl. Sumitomo EHV JV (FJPS PAT ~₹21 Cr), FY27 ₹200 Cr; but ROE ~12% on idle treasury and 18.5% payout. |
+| Governance (20%) | 5 | Deloitte unmodified FY26 and no SEBI/exchange penalties (AR); but sub judice control dispute (NCLAT dismissed Prakash's appeals 21-Jul-26), Bombay HC appeal on Orbit/FIL votes and a new CEO+CFO from 1-Jun-26. |
+| Execution (15%) | 6.5 | FY26 revenue +19% to ₹6,327 Cr, H1 FY27 +55% to ₹4,282 Cr with EBITDA 13% vs 10%; fibre expansion on schedule; but H1 CFO -₹106 Cr and FY26 margin 10.1% on copper pass-through lag (CRISIL). |
+
+*Sources: CRISIL 26-Nov-26; Finolex Cables FY26 AR (secretarial audit, board, RPT); LiveLaw 22-Jul-26 and ET Legal 23-Jul-26 (NCLAT); BSE CEO/CFO notice 28-May-26; Marketsmojo 7-Dec-26 (pledge)*
 
 ---
 
@@ -3004,6 +3188,23 @@ _Generated 2026-09-04 for 219 holdings. Verdict: **HIGH** >= 8.0 | **MODERATE** 
 
 ---
 
+### eMudhra Limited (EMUDHRA) - 5.7 / 10 - LOW
+*Sector: Digital Trust / PKI Software - Confidence: Moderate - Updated: 2026-12-08*
+
+**Summary:** Founder-led (V. Srinivasan, promoters 54.4% flat since Mar-2024, no pledge in a secondary source) with fast disclosure and a public apology after the Oct-2026 key failure. A licensed CA that passed two audit rounds with trivially weak keys, a cut FY27 guide and an open MeitY probe keep governance low.
+
+| Pillar (weight) | Score | Rationale |
+|---|:---:|---|
+| Promoter Profile (20%) | 6.5 | Founder-Executive Chairman built eMudhra (2008) to ₹713 Cr FY26 income (+35%); owned the failure publicly on 26 Oct 2026 but is accountable for the control lapse. |
+| Ownership Behaviour (25%) | 6.0 | Promoters 54.4% flat Mar-24 to Sep-26, no pledge (secondary source); fell from 61.0% (2022) to 57.7% (Mar-23) to 54.4% (Mar-24), reason unverified; FII 16.75% (Dec-25) to 8.74% (Sep-26). |
+| Capital Allocation (20%) | 5.5 | Acquisitive: goodwill+intangibles ₹626 Cr = 49% of ₹1,268 Cr assets; FY26 investing outflow ₹225 Cr, FCF -₹52 Cr; ROE 12.6-13.8%; payout ~10%; net-debt-free, ICRA A (Stable) 23 Oct 2026. |
+| Governance (20%) | 4.5 | Weak keys from the 30-Apr-2025 key ceremony passed two audit rounds; MeitY probe, CERT-In advisory CIAD-2026-0050 (21 Oct 2026); KPMG appointed 30 Oct; mid-tier auditor Suri & Co (unmodified review 4 Nov 2026). |
+| Execution (15%) | 6.0 | H1 FY27 income +23.4% and PAT +27.1%, but FY27 guide cut to PAT ~₹125 Cr from ₹137 Cr and income ~₹800 Cr from ~18% growth (~₹841 Cr, derived) on 2 Dec 2026. |
+
+*Sources: eMudhra incident statement (20 Oct-5 Nov 2026); Q2 FY27 PR and presentation (4-5 Nov 2026); CNBC-TV18 (26 Oct, 2 Dec 2026); Screener shareholding (Sep 2026); Stocks Sena pledge data (4 Nov 2026)*
+
+---
+
 ### CAPACITE (CAPACITE) - 5.65 / 10 - LOW
 *Sector: n/a - Confidence: Moderate - Updated: 2026-06-18*
 
@@ -3035,6 +3236,23 @@ _Generated 2026-09-04 for 219 holdings. Verdict: **HIGH** >= 8.0 | **MODERATE** 
 | Execution (15%) | 5 | Q1 FY27 revenue +29% but a net loss of ₹27 Cr; FY26 OPM 7% vs 13% in FY25 and PAT -52%; debtor days rose to 191. Order wins are solid (₹16,000 Cr book) but margin delivery has trailed the 17-18% medium-term target for years. |
 
 *Sources: screener.in BEML consolidated (fetched 04 Sep 2026); Q1 FY27 press release (07 Aug 2026) and earnings-call summary (Arthneeti); CARE Ratings press release 28 Jul 2026 (reaffirmation 24 Jul 2026); BSE announcements 02-04 Sep 2026; Jun 2026 shareholding pattern*
+
+---
+
+### Symbiotec Pharmalab Limited (SYMBIOTEC) - 5.62 / 10 - LOW
+*Sector: Pharma API / Steroids & Hormones - Confidence: Low - Updated: 2026-12-08*
+
+**Summary:** The Satwani family built a 30-year global steroid-API leader and sold only part in the OFS; PE funds Rosewood and IBEF-III took most of the ₹1,607 Cr. However, ~31% of the promoter stake is pledged for a promoter-holdco NCD, and ₹1,000 Cr is going into unproven new verticals. Only one post-listing quarter of track record (listed 1 Sep 2026).
+
+| Pillar (weight) | Score | Rationale |
+|---|:---:|---|
+| Promoter Profile (20%) | 6.5 | Satwani family runs a global #1 (38.2% corticosteroid volume) built over ~30 years; holdco leverage and an RHP stating 'no group companies' temper this. |
+| Ownership Behaviour (25%) | 4.5 | Promoters hold 33.28% post-IPO, but 66.93 lakh shares (10.45% of equity, ~31% of promoter stake) were re-pledged on 11 Sep 2026 to Beacon Trusteeship for holdco NCDs. |
+| Capital Allocation (20%) | 5.5 | ~₹970 Cr sunk in injectables/fermentation subsidiaries (net worth ₹1,150 Cr) with FY26 ROE 11.2% and subsidiary losses of ₹28.5 Cr; only ₹150 Cr of the IPO was primary (₹112.5 Cr debt repayment). |
+| Governance (20%) | 6.0 | CARE A+ Stable (Jan 2026), but ₹987.8 Cr of intercompany loans at Mar-26 and a 91% OFS; auditor identity and qualifications: no verified evidence found. |
+| Execution (15%) | 6.0 | H1 FY27 revenue +25% and EBITDA +29% meet the ~20%/25% FY27 guide, but API grew only +11% in H1, the first DCV ANDA slipped to Sep-26, and the insulin plant slipped by a couple of months. |
+
+*Sources: DRHP (19 Dec 2025); ET/CNBC-TV18 IPO & listing (19 Aug–1 Sep 2026); BSE pledge filing (11 Sep 2026); Q2 FY27 call (6 Nov 2026); Trendlyne shareholding Sep-26*
 
 ---
 
@@ -3188,6 +3406,23 @@ _Generated 2026-09-04 for 219 holdings. Verdict: **HIGH** >= 8.0 | **MODERATE** 
 | Execution (15%) | 5.5 | Delivered the binary: US FDA approved Zaynich on 30 May 2026 (India 28 May 2026) after two decades of antibiotic R&D. Four consecutive profitable quarters (Sep-25 ₹82 Cr, Dec-25 ₹61 Cr, Mar-26 ₹164 Cr, Jun-26 ₹107 Cr), FY26 PAT ₹199 Cr vs -₹57 Cr, Q1 FY27 EBITDA +86%. US launch (own hospital model) only in Q1 CY2027 and stock fell 4% on 10 Aug 2026 on launch-cost worries. Raised from 4. |
 
 *Sources: screener.in (Jun-26 SHP, FY26 financials, Q1 FY27 results), ICRA rationale 21 May 2026, Zaynich FDA approval press release 30 May 2026, Q4 FY26 concall Jun-2026 (stockfin summary), Q1 FY27 results/AGM 10 Aug 2026 (investorfeed, timesofwhales), customs order disclosure 25 Aug 2026 (BSE Reg 30A; ScanX/Medical Dialogues)*
+
+---
+
+### Ennature Bio Pharma Limited (ENNATURE) - 5.53 / 10 - LOW
+*Sector: Pharma API / Nutraceutical Ingredients - Confidence: Low - Updated: 2026-12-08*
+
+**Summary:** The Bhartia family (India Glycols group) promotes it through Kashipur Holdings (49.77%), and MD Pragya Bhartia Barwale has led the division since 2009. Promoter shares are unpledged but 94.5% are free of lock-in, and there is only one standalone quarter of record.
+
+| Pillar (weight) | Score | Rationale |
+|---|:---:|---|
+| Promoter Profile (20%) | 6.0 | Established Bhartia/IGL group; MD has run this division since 2009 (revenue >₹200 Cr), but group litigation (cheque cases, Texan Minerals award) is disclosed in the IM. |
+| Ownership Behaviour (25%) | 5.5 | Promoter group 59.63%, 0% pledged, but only 7.29 lakh shares (5.47% of promoter stake) are locked in, leaving the stake free to sell. |
+| Capital Allocation (20%) | 5.0 | Nil borrowings and ₹527.5 Cr net worth against H1 FY27 PAT of ₹9.5 Cr (~4% annualised ROE); spending on clinicals/R&D is early-stage. |
+| Governance (20%) | 6.0 | IM reports no auditor qualifications (K. N. Gutgutia & Co.), nil regulatory actions against the company or promoters, 2 independent directors named; CFO and CS come from IGL/promoter entities. |
+| Execution (15%) | 5.0 | Q2 FY27 revenue +45% YoY and PAT positive, but revenue fell 13% QoQ and FY26 segment EBIT was only 3.5%; no guidance found. |
+
+*Sources: Ennature Information Memorandum (Sep 2026); NSE/BSE listing notices (27 Aug, 2 Nov 2026); Q2 FY27 results (PTI/ET 14 Nov 2026); IGL FY26 coverage (18 May 2026); ValueResearch shareholding (2 Dec 2026)*
 
 ---
 
@@ -3885,6 +4120,23 @@ _Generated 2026-09-04 for 219 holdings. Verdict: **HIGH** >= 8.0 | **MODERATE** 
 | Execution (15%) | 3 | Collapsing earnings (PAT CAGR ~-84%); large portfolio loss. |
 
 *Sources: Dashboard financials + curated governance risks + public filings (screener.in/BSE), analyst knowledge*
+
+---
+
+### TIL Limited (TIL) - 4.3 / 10 - LOW
+*Sector: Cranes / Material Handling Equipment - Confidence: Moderate - Updated: 2026-12-08*
+
+**Summary:** Gainwell (Sunil Chaturvedi) put in ₹120 Cr at takeover (Jan-24), ₹60 Cr in FY26 and anchored a ₹199.5 Cr rights issue (Apr-26). Against that, promoter holding fell to 61.3%, ₹119 Cr was paid to a Gainwell affiliate for Tulip, and the FY26 audit opinion was qualified.
+
+| Pillar (weight) | Score | Rationale |
+|---|:---:|---|
+| Promoter Profile (20%) | 5.5 | Gainwell Group (Caterpillar dealer via GCPL) took control Jan-24 with ₹120 Cr infusion and a lender OTS; turnaround credentials but only ~2.9 years of track record. |
+| Ownership Behaviour (25%) | 4.5 | TGPL 70.12% (Mar-26, no encumbrance) → 61.30% (Sep-26) after Apr-26 rights issue (share counts imply little of its entitlement was taken up: inference); ₹119 Cr paid to promoter affiliate GCPL. |
+| Capital Allocation (20%) | 3.5 | ₹119.0 Cr for 60% of Tulip (goodwill ₹87.8 Cr) while debt is ₹513 Cr, FY26 interest cover 0.38x and tangible net worth ≈ -₹1.4 Cr (Mar-26). |
+| Governance (20%) | 3.5 | FY26 audit report (28-May-26) qualified on ₹106.7 Cr DTA; reviewer changed to V. Singhi & Associates (DTA emphasis 14-Nov-26); SEBI ₹1 Cr penalty (30-May-24, pre-takeover) stayed by SAT, unprovided. |
+| Execution (15%) | 4.5 | FY26 EBITDA fell to ₹17.9 Cr from ₹37.6 Cr and loss widened to ₹30.8 Cr; H1 FY27 consolidated EBITDA ₹24.7 Cr vs ₹4.3 Cr and first standalone cash profit show improvement, but the 3x-turnover-in-5-7-yrs aim is unproven. |
+
+*Sources: Infomerics 23-Jun-26; Q2 FY27 results notes 14-Nov-26; TGPL declaration 12-May-26; EGM approval 14-Mar-26; Screener 8-Dec-26*
 
 ---
 

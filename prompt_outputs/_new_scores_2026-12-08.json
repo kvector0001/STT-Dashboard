@@ -1,0 +1,873 @@
+{
+  "ACE": {
+    "mgmt_trust": {
+      "confidence": "High",
+      "etf": false,
+      "summary": "Founder-family run (65.42% promoter holding, flat since Jun-24, no encumbrance in FY26) with a net-negative-debt balance sheet and clean B S R & Co. reviews. Against that, FY26 missed the earlier ₹4,400 Cr plan by ~25% and Q2 FY27 PAT includes a ₹50 Cr non-recurring JV gain.",
+      "sources": "Screener 8-Dec-26; Q2 FY27 results and call 12/13-Nov-26; ICRA 15-Jan-26; promoter encumbrance declarations 3-7 Apr-26; ICICI Securities 16-Nov-26",
+      "pillars": {
+        "promoter_profile": {
+          "score": 7.0,
+          "reason": "Agarwal family has run ACE since 1995 (CMD Vijay Agarwal 28.8%); 63% crane share, ROCE 32% FY26; no SEBI/NCLT action found."
+        },
+        "ownership_behaviour": {
+          "score": 7.0,
+          "reason": "Promoters 65.42% (Sep-26), flat since Jun-24 after a 66.76%→65.41% dip (reason unverified); no encumbrance for FY26 (declarations 3-7 Apr-26)."
+        },
+        "capital_allocation": {
+          "score": 6.5,
+          "reason": "Debt/EBITDA 0.0x (ICRA FY25), CFO ₹417 Cr vs PAT ₹415 Cr FY26, capex ₹150-200 Cr/yr; ₹130-135 Cr land parcel and borrowings up to ₹151 Cr at Sep-26 (Screener) dilute ROE."
+        },
+        "governance": {
+          "score": 6.5,
+          "reason": "B S R & Co. LLP limited review clean (Q2 FY27); ₹50 Cr gain booked on slump sale of heavy-crane unit to 50:50 ACE KATO (Ind AS 111 joint operation); RPT ~₹87 Cr, 2.6% of revenue (aggregator)."
+        },
+        "execution": {
+          "score": 6.0,
+          "reason": "H1 FY27 income +20% to ₹1,772 Cr, PBT pre-exceptional +29%, FY27 guide +18-20% held 13-Nov-26; but FY26 revenue ₹3,280 Cr (-1.4%) vs ₹4,400 Cr plan cited by an analyst (Aug-25)."
+        }
+      }
+    },
+    "red_flags": {
+      "confidence": "High",
+      "etf": false,
+      "summary": "No critical flags: no pledge, no regulatory action found, ICRA AA/Stable, CFO≈PAT. Watch the quality of Q2 earnings (₹50 Cr exceptional, other income) and the jump in borrowings.",
+      "sources": "ICRA 15-Jan-26; ACE Q2 FY27 results (BSR review) 12-Nov-26; call transcript 13-Nov-26; Screener 8-Dec-26; promoter declarations Apr-26",
+      "critical_flags": [],
+      "amber_flags": [
+        "Q2 FY27 PAT ₹164 Cr includes a ₹50 Cr exceptional gain on slump sale to the ACE KATO JV (non-recurring)",
+        "Borrowings ₹8 Cr (Mar-26) → ₹151 Cr (Sep-26) per Screener; reason not verified",
+        "FY26 revenue fell 1.4% vs earlier ₹4,400 Cr plan; agri units -17% YoY in Q2",
+        "Government receivables ECL provisions rising (100% provision >180 days, per CFO 13-Nov-26)"
+      ],
+      "categories": {
+        "accounting": {
+          "score": 7.0,
+          "reason": "Unmodified B S R reviews; ₹50 Cr JV gain via joint-operation accounting; Q2 other income ₹96 Cr (Screener) vs ₹29-55 Cr in prior quarters."
+        },
+        "governance": {
+          "score": 7.5,
+          "reason": "No encumbrance FY26; no SEBI/NCLT/auditor-change evidence found; RPT ~2.6% of revenue (Q2 FY27, aggregator)."
+        },
+        "financial": {
+          "score": 8.5,
+          "reason": "ICRA AA (Stable) 15-Jan-26; debt/EBITDA 0.0x, interest cover 17.7x FY25; liquid investments ₹412.5 Cr (30-Nov-25); CFO ₹417 Cr vs PAT ₹415 Cr FY26."
+        },
+        "business": {
+          "score": 6.0,
+          "reason": "Cranes/CE ~93% of revenue and cyclical; steel +~35% since early FY27; FY26 revenue -1.4% before a +20% H1 FY27 rebound."
+        }
+      }
+    }
+  },
+  "BANCOINDIA": {
+    "mgmt_trust": {
+      "confidence": "Moderate",
+      "etf": false,
+      "summary": "Family-run (Mehul Patel and sons) with the promoter stake flat at 67.88% since Mar-2017, zero pledge and 30% ROE, but a family-heavy board, no earnings-call/guidance trail and a CRISIL 'Issuer Not Cooperating' episode keep governance only middling.",
+      "sources": "Screener shareholding 8-Dec-26; Marketsmojo 7-Nov-26 (zero pledge); Banco AR FY26 (Aug-26); CARE rating 6-Jul-26; BSE Q2 results 6-Nov-26",
+      "pillars": {
+        "promoter_profile": {
+          "score": 7,
+          "reason": "Mehul K Patel has 40+ yrs in auto parts; sons Sharan (operations) and Shivam (Banco Gaskets) lead businesses; 4 independent directors (CARE 6-Jul-26)."
+        },
+        "ownership_behaviour": {
+          "score": 7,
+          "reason": "Promoter 67.88% unchanged every quarter Mar-17 to Sep-26, 0% pledged (Marketsmojo 7-Nov-26); no OFS or selling found."
+        },
+        "capital_allocation": {
+          "score": 7,
+          "reason": "ROCE 31%/ROE 30% FY26, gearing 0.37x, net debt/PBILDT 0.67x (CARE); ₹23/sh FY26 dividend (~₹329 Cr, ~68% of ₹482 Cr PAT, derived) vs cash ₹141 Cr."
+        },
+        "governance": {
+          "score": 6,
+          "reason": "PSCA & Co unmodified (FY26; Q2 LRR 6-Nov-26), no SEBI/exchange penalty in 3 yrs (AR); but CRISIL moved to 'Issuer Not Cooperating' BB (25-Jun-26) after the switch to CARE and no concall trail."
+        },
+        "execution": {
+          "score": 6.5,
+          "reason": "FY26 turnover +21.8% to ₹3,928 Cr and Q2 FY27 +21.8%, but PBILDT margin 18.2% vs 19.3% FY25 and quarterly OPM 14.5%-24.7%; formal guidance not found."
+        }
+      }
+    },
+    "red_flags": {
+      "confidence": "Moderate",
+      "etf": false,
+      "summary": "No critical flags: unmodified audits, no SEBI penalties in 3 yrs, CARE AA/Stable and low leverage. Amber items are margin/cash-conversion volatility, heavy NRF/FX dependence, the CRISIL INC episode and a high payout.",
+      "sources": "CARE 6-Jul-26; Banco AR FY26 (Aug-26); Banco exchange intimation 21-Feb-26; Marketsmojo 7-Nov-26; Screener 8-Dec-26",
+      "critical_flags": [],
+      "amber_flags": [
+        "CRISIL 'Issuer Not Cooperating' BB/Stable (25-Jun-26) after Banco moved to CARE AA/Stable; company calls it procedural",
+        "Quarterly operating margin ranged 14.5%-24.7% over 7 quarters (Marketsmojo 7-Nov-26)",
+        "Working-capital heavy: inventory 263 days, cash cycle 232 days (Mar-26); H1 FY27 receivables absorbed ~₹254 Cr (AIEnable, secondary)",
+        "Standalone PAT ₹419 Cr includes ₹264.7 Cr dividend from subsidiaries (FY26 AR)",
+        "CARE lists continued high dividend payouts as a rating constraint"
+      ],
+      "categories": {
+        "accounting": {
+          "score": 7,
+          "reason": "Unmodified FY26 audit; standalone PAT ₹419 Cr includes ₹264.7 Cr subsidiary dividends; Q4 FY26 depreciation ₹60 Cr vs ~₹25-36 Cr other quarters; Screener flags possible interest capitalisation."
+        },
+        "governance": {
+          "score": 6,
+          "reason": "Family-controlled board (Mehul, Sharan, Shivam Patel), no concall, CRISIL INC episode; offset by 4 independents and zero pledge."
+        },
+        "financial": {
+          "score": 7.5,
+          "reason": "Gearing 0.37x, CARE AA/Stable (6-Jul-26), GCA ₹612 Cr FY26; but CFO only 45% of EBITDA FY25 and 80% FY26, cash ₹141 Cr."
+        },
+        "business": {
+          "score": 6.5,
+          "reason": "Aluminium/copper cost lag, ~78% overseas sales (EUR), top-10 customers 38% of standalone sales (FY26); ICE thermal exposure partly offset by EV/rail products."
+        }
+      }
+    }
+  },
+  "EMUDHRA": {
+    "mgmt_trust": {
+      "confidence": "Moderate",
+      "etf": false,
+      "summary": "Founder-led (V. Srinivasan, promoters 54.4% flat since Mar-2024, no pledge in a secondary source) with fast disclosure and a public apology after the Oct-2026 key failure. A licensed CA that passed two audit rounds with trivially weak keys, a cut FY27 guide and an open MeitY probe keep governance low.",
+      "sources": "eMudhra incident statement (20 Oct-5 Nov 2026); Q2 FY27 PR and presentation (4-5 Nov 2026); CNBC-TV18 (26 Oct, 2 Dec 2026); Screener shareholding (Sep 2026); Stocks Sena pledge data (4 Nov 2026)",
+      "pillars": {
+        "promoter_profile": {
+          "score": 6.5,
+          "reason": "Founder-Executive Chairman built eMudhra (2008) to ₹713 Cr FY26 income (+35%); owned the failure publicly on 26 Oct 2026 but is accountable for the control lapse."
+        },
+        "ownership_behaviour": {
+          "score": 6.0,
+          "reason": "Promoters 54.4% flat Mar-24 to Sep-26, no pledge (secondary source); fell from 61.0% (2022) to 57.7% (Mar-23) to 54.4% (Mar-24), reason unverified; FII 16.75% (Dec-25) to 8.74% (Sep-26)."
+        },
+        "capital_allocation": {
+          "score": 5.5,
+          "reason": "Acquisitive: goodwill+intangibles ₹626 Cr = 49% of ₹1,268 Cr assets; FY26 investing outflow ₹225 Cr, FCF -₹52 Cr; ROE 12.6-13.8%; payout ~10%; net-debt-free, ICRA A (Stable) 23 Oct 2026."
+        },
+        "governance": {
+          "score": 4.5,
+          "reason": "Weak keys from the 30-Apr-2025 key ceremony passed two audit rounds; MeitY probe, CERT-In advisory CIAD-2026-0050 (21 Oct 2026); KPMG appointed 30 Oct; mid-tier auditor Suri & Co (unmodified review 4 Nov 2026)."
+        },
+        "execution": {
+          "score": 6.0,
+          "reason": "H1 FY27 income +23.4% and PAT +27.1%, but FY27 guide cut to PAT ~₹125 Cr from ₹137 Cr and income ~₹800 Cr from ~18% growth (~₹841 Cr, derived) on 2 Dec 2026."
+        }
+      }
+    },
+    "red_flags": {
+      "confidence": "Moderate",
+      "etf": false,
+      "summary": "No SEBI or auditor-qualification flags found. There is a serious control failure at a licensed CA (distrusted root, CERT-In advisory, open MeitY probe), plus softer cash conversion and a guidance cut.",
+      "sources": "CERT-In CIAD-2026-0050 (21 Oct 2026); Kudelski Security (Oct 2026); CNBC-TV18 (26 Oct, 2 Dec 2026); Times of India (22 Oct 2026); Economic Times (23 Oct 2026); Q2 FY27 presentation (5 Nov 2026); Suri & Co review report (4 Nov 2026)",
+      "critical_flags": [
+        "Weak-key incident (P-384 keys with values <256) in 8 intermediate CAs from an Apr-2025 key ceremony: emSign ECC Root G3 distrusted by Mozilla (20 Oct 2026), Chrome and Apple; CERT-In advisory CIAD-2026-0050 (21 Oct); MeitY investigation into cause and responsibility open (CNBC-TV18, 26 Oct 2026); no outcome found as of 8 Dec 2026"
+      ],
+      "amber_flags": [
+        "H1 FY27 CFO ₹43.1 Cr vs PAT ₹65.4 Cr (66%); receivables ₹228.3 Cr vs ₹189.2 Cr at Mar-26 (+21%), DSO ~100 days",
+        "FY27 guide cut (PAT ~₹125 Cr from ₹137 Cr); implied H2 income ~+3% YoY; ₹20-25 Cr income hit from TLS exit, two forgone TLS deals and free replacements",
+        "Company-estimated H2 revenue decline of ~5-6% from the incident (presentation, 5 Nov 2026) vs the '~1% of revenue' TLS framing",
+        "Goodwill+intangibles 49% of assets; intangibles under development ₹43.5 Cr vs ₹10.6 Cr at Mar-26",
+        "Auditor Suri & Co did not review 10 subsidiaries (stated as immaterial); Trust Services (India DSC) -6% YoY",
+        "Stock fell ~40% in 3 sessions (₹539 to ₹331, 20-23 Oct 2026), then rebounded ~40% from 1 Dec (₹348.6 to ₹489)"
+      ],
+      "categories": {
+        "accounting": {
+          "score": 6.0,
+          "reason": "Unmodified review 4 Nov 2026, but H1 FY27 CFO/PAT 66%, receivables +21% in 6 months and ESOP/acquisition-liability adjustments (adj. PAT ₹35.0 Cr vs reported ₹33.4 Cr in Q2)."
+        },
+        "governance": {
+          "score": 4.0,
+          "reason": "Root distrusted by 3 browser programmes, CERT-In advisory (21 Oct 2026), MeitY probe open, two audit rounds missed trivially weak keys."
+        },
+        "financial": {
+          "score": 7.0,
+          "reason": "Net-debt-free (borrowings ~₹1.8 Cr vs cash and funds ₹111 Cr), ICRA A (Stable)/A1 reaffirmed 23 Oct 2026; FY26 FCF -₹52 Cr."
+        },
+        "business": {
+          "score": 4.5,
+          "reason": "TLS exit, US ecosystem (~30,800 certs) migrated, H2 income hit ₹20-25 Cr, trust damage in a trust-based business; core eSign/enterprise stated unaffected."
+        }
+      }
+    }
+  },
+  "ENNATURE": {
+    "mgmt_trust": {
+      "confidence": "Low",
+      "etf": false,
+      "summary": "The Bhartia family (India Glycols group) promotes it through Kashipur Holdings (49.77%), and MD Pragya Bhartia Barwale has led the division since 2009. Promoter shares are unpledged but 94.5% are free of lock-in, and there is only one standalone quarter of record.",
+      "sources": "Ennature Information Memorandum (Sep 2026); NSE/BSE listing notices (27 Aug, 2 Nov 2026); Q2 FY27 results (PTI/ET 14 Nov 2026); IGL FY26 coverage (18 May 2026); ValueResearch shareholding (2 Dec 2026)",
+      "pillars": {
+        "promoter_profile": {
+          "score": 6.0,
+          "reason": "Established Bhartia/IGL group; MD has run this division since 2009 (revenue >₹200 Cr), but group litigation (cheque cases, Texan Minerals award) is disclosed in the IM."
+        },
+        "ownership_behaviour": {
+          "score": 5.5,
+          "reason": "Promoter group 59.63%, 0% pledged, but only 7.29 lakh shares (5.47% of promoter stake) are locked in, leaving the stake free to sell."
+        },
+        "capital_allocation": {
+          "score": 5.0,
+          "reason": "Nil borrowings and ₹527.5 Cr net worth against H1 FY27 PAT of ₹9.5 Cr (~4% annualised ROE); spending on clinicals/R&D is early-stage."
+        },
+        "governance": {
+          "score": 6.0,
+          "reason": "IM reports no auditor qualifications (K. N. Gutgutia & Co.), nil regulatory actions against the company or promoters, 2 independent directors named; CFO and CS come from IGL/promoter entities."
+        },
+        "execution": {
+          "score": 5.0,
+          "reason": "Q2 FY27 revenue +45% YoY and PAT positive, but revenue fell 13% QoQ and FY26 segment EBIT was only 3.5%; no guidance found."
+        }
+      }
+    },
+    "red_flags": {
+      "confidence": "Low",
+      "etf": false,
+      "summary": "No critical flags found. Amber items are carve-out and perimeter ambiguity, EBITDA flattered by other income, a free-to-sell promoter stake and a violent post-listing price range. The only FDA record found (Dehradun, Jan 2025) was NAI.",
+      "sources": "Ennature IM (Sep 2026); Q2 FY27 data via Quartr/AlphaTribe (12 Nov 2026); IGL FY26 segment data (18 May 2026); RegDataLab FDA record (16 Nov 2026); BSE price page (8 Dec 2026)",
+      "critical_flags": [],
+      "amber_flags": [
+        "Only 5.47% of promoter shares (7.29 lakh) locked in, so ~94.5% of the promoter stake can be sold",
+        "Price range ₹150.70–275 within four weeks of listing (T-group trading from 4 Nov 2026)",
+        "Q2 EBITDA ₹10.34 Cr includes ~₹3.7 Cr other income; operating profit ex-OI is ₹6.6 Cr (8.4%)",
+        "FY26 revenue ₹246 Cr (Ennature) versus ₹208 Cr (IGL biopharma segment, EBIT ₹7 Cr) reflects different perimeters",
+        "Directors face cheque-dishonour impleadments (U.S. Bhartia says wrongly impleaded) and a Texan Minerals award-enforcement petition against IGL and him; nil regulatory actions against the company or promoters"
+      ],
+      "categories": {
+        "accounting": {
+          "score": 6.0,
+          "reason": "IM shows no auditor qualifications but numbers are carve-out (Q1 FY27 revenue ₹90.4 Cr, Q2 ₹78.5 Cr); EBITDA includes other income; FY26 perimeter mismatch."
+        },
+        "governance": {
+          "score": 6.0,
+          "reason": "Promoter shares unpledged and no regulatory actions, but 94.5% of promoter shares are unlocked and the promoter is an NBFC holding company (Kashipur Holdings, 49.77%)."
+        },
+        "financial": {
+          "score": 6.0,
+          "reason": "Nil borrowings and nil contingent liabilities per IM at 30 Jun 2026; cash flow vs PAT, receivables and inventory: no verified evidence found."
+        },
+        "business": {
+          "score": 5.0,
+          "reason": "Small scale (₹246 Cr FY26), 8.4% Q2 operating margin ex-OI, nicotine/Gloriosa input exposure, 83% nutraceutical exports; FDA record for Dehradun is one NAI inspection (30 Jan 2025), nothing found on Kashipur."
+        }
+      }
+    }
+  },
+  "FINCABLES": {
+    "mgmt_trust": {
+      "confidence": "Moderate",
+      "etf": false,
+      "summary": "A professional board and CEO (Barve, Ahire, Viswanathan) with zero promoter pledge and a debt-free balance sheet are positives, but the unresolved Chhabria family fight over control (NCLT CP 47/2016; votes of Orbit 30.7% and Finolex Industries 14.5% in Pune/Bombay HC) and the Jun-26 CEO/CFO handover cap trust.",
+      "sources": "CRISIL 26-Nov-26; Finolex Cables FY26 AR (secretarial audit, board, RPT); LiveLaw 22-Jul-26 and ET Legal 23-Jul-26 (NCLAT); BSE CEO/CFO notice 28-May-26; Marketsmojo 7-Dec-26 (pledge)",
+      "pillars": {
+        "promoter_profile": {
+          "score": 5.5,
+          "reason": "Chhabria family-founded but the promoter group is split (Deepak vs Prakash Chhabria) over control; the company is run by non-promoter WTD/Chairman Ratnakar Barve and CEO Mahesh Viswanathan (from 1-Jun-26)."
+        },
+        "ownership_behaviour": {
+          "score": 6,
+          "reason": "Promoter group 35.86% flat since Mar-25 (35.92% FY20-FY24), zero pledge (Marketsmojo 7-Dec-26); Finolex Industries holds 14.51% cross-stake; AGM votes of Orbit (30.70%) and FIL under litigation."
+        },
+        "capital_allocation": {
+          "score": 6,
+          "reason": "Borrowings ₹27 Cr and cash/liquid investments >₹2,000 Cr; FY26 capex ~₹240 Cr incl. Sumitomo EHV JV (FJPS PAT ~₹21 Cr), FY27 ₹200 Cr; but ROE ~12% on idle treasury and 18.5% payout."
+        },
+        "governance": {
+          "score": 5,
+          "reason": "Deloitte unmodified FY26 and no SEBI/exchange penalties (AR); but sub judice control dispute (NCLAT dismissed Prakash's appeals 21-Jul-26), Bombay HC appeal on Orbit/FIL votes and a new CEO+CFO from 1-Jun-26."
+        },
+        "execution": {
+          "score": 6.5,
+          "reason": "FY26 revenue +19% to ₹6,327 Cr, H1 FY27 +55% to ₹4,282 Cr with EBITDA 13% vs 10%; fibre expansion on schedule; but H1 CFO -₹106 Cr and FY26 margin 10.1% on copper pass-through lag (CRISIL)."
+        }
+      }
+    },
+    "red_flags": {
+      "confidence": "Moderate",
+      "etf": false,
+      "summary": "No critical flags, but governance is the weak spot: a long-running promoter-family control dispute remains sub judice. Earnings quality is also diluted by other income (~31% of TTM PBT) and weak operating cash flow, while the balance sheet is very strong (CRISIL AA+/Stable).",
+      "sources": "CRISIL 26-Nov-26; FY26 AR; Q2 FY27 call 13-Nov-26; NCLAT reports 22/23-Jul-26; Screener 8-Dec-26",
+      "critical_flags": [],
+      "amber_flags": [
+        "Promoter-family control dispute: NCLT CP 47/2016 amendment allowed 1-Jun-26, NCLAT dismissed appeals 21-Jul-26 (limitation open); no final ruling found",
+        "Orbit Electricals (30.70%) and Finolex Industries (14.51%) votes under Pune Civil Court order, Company appeal pending in Bombay HC (FY26 secretarial audit)",
+        "Other income ₹375 Cr = ~31% of TTM PBT ₹1,191 Cr; FY26 CFO ₹49 Cr vs PAT ₹714 Cr",
+        "Communication-cable EBIT margin ~30% (₹69 Cr in Q2) expected to normalise to mid-teens",
+        "New CEO and CFO from 1-Jun-26; UltraTech Ultravolt entered Sep-26"
+      ],
+      "categories": {
+        "accounting": {
+          "score": 6.5,
+          "reason": "Deloitte unmodified, no fraud reporting; but other income ₹375 Cr (~31% of PBT), FY26 CFO/EBITDA 32% and H1 FY27 CFO -₹106 Cr on ₹460 Cr inventory build."
+        },
+        "governance": {
+          "score": 4.5,
+          "reason": "Control dispute sub judice (NCLAT 21-Jul-26; CRISIL notes it 26-Nov-26), disputed votes of 45.2% of equity (Orbit 30.70% + FIL 14.51%), CEO/CFO change Jun-26."
+        },
+        "financial": {
+          "score": 8.5,
+          "reason": "CRISIL AA+/Stable 26-Nov-26, nil long-term debt, networth ₹6,484 Cr, ₹200 Cr unutilised fund-based limit, FY26 net accrual ₹651 Cr."
+        },
+        "business": {
+          "score": 6.5,
+          "reason": "Copper 70-75% of RM with monthly repricing, building-wire Q2 volume only low-single-digit, OFC margin tailwind temporary, UltraTech/Polycab/KEI price competition."
+        }
+      }
+    }
+  },
+  "HEGAM": {
+    "mgmt_trust": {
+      "confidence": "Low",
+      "etf": false,
+      "summary": "LNJ Bhilwara promoters (60.72%, none pledged; bought ₹16.55 Cr in the open market on 25 Nov 2026) executed a demerger-plus-merger on schedule. They are now moving into capital-intensive new businesses (₹5,500 Cr capex), with family succession (Riju Jhunjhunwala as CMD & CEO) and a promoter-linked Bhilwara Energy merger. Newly restructured, so confidence is low.",
+      "sources": "NSE HEGAM PR (3 Sep 2026); Q2 FY27 PR and presentation (3-4 Nov 2026); Business Standard/Mint (1-4 Dec 2026); BSE pledge data (8 Sep 2026); Screener postal ballot (30 Nov 2026); NCLT summary (9 Sep 2026)",
+      "pillars": {
+        "promoter_profile": {
+          "score": 7.0,
+          "reason": "LNJ Bhilwara Group (HEG since 1972); Ravi Jhunjhunwala leads HEG Ltd while son Riju is HEGAM Chairman/MD/CEO (postal ballot 27 Nov 2026): long industrial record, key-person concentration."
+        },
+        "ownership_behaviour": {
+          "score": 6.5,
+          "reason": "Promoters 56.27% (Jun-26) to 60.72% (Sep-26) via the 8:7 BEL swap, 0% encumbered (BSE, 8 Sep 2026); bought 6.39 lakh shares at avg ₹259.09 on 25 Nov 2026; FII 8.47% to 3.61%."
+        },
+        "capital_allocation": {
+          "score": 5.0,
+          "reason": "Pivot from cyclical electrode cash to ₹5,500 Cr capex (anode ₹2,350 Cr + ₹1,606 Cr, crucible ₹475 Cr, graphene ₹500 Cr) vs equity ₹2,510 Cr; 3-yr ROE 5.7%; ₹50 Cr more REPLUS loan (total ₹130 Cr) sought 30 Nov 2026."
+        },
+        "governance": {
+          "score": 6.5,
+          "reason": "NCLT Indore order 13 Aug 2026, 99.9997% equity-holder approval, PwC valuation plus ICICI Sec fairness opinion, unmodified review 3 Nov 2026; but the promoter-linked BEL merger and Ind-Ra AA-/Rating Watch Developing (27 May 2026) unresolved in sources."
+        },
+        "execution": {
+          "score": 6.0,
+          "reason": "Scheme milestones on plan (effective 1 Sep, record date 7 Sep, HEG Ltd listed 27 Nov 2026); anode 61% built with COD Jun 2027, BESS near EBITDA breakeven on ~₹500 Cr revenue; no anode revenue yet."
+        }
+      }
+    },
+    "red_flags": {
+      "confidence": "Low",
+      "etf": false,
+      "summary": "No critical flags, SEBI action or auditor qualification found. Amber on earnings quality (other income, one-offs, pooling accounting with a 1 Apr 2024 appointed date), debt-funded capex, an unresolved rating watch and a sharp price spike on a non-binding MoU.",
+      "sources": "Q2 FY27 presentation (4 Nov 2026); GuruFocus/Yahoo call summary (6 Nov 2026); Trendlyne result notes (3 Nov 2026); Ind-Ra (27 May 2026); Mint/Business Standard (1-4 Dec 2026)",
+      "critical_flags": [],
+      "amber_flags": [
+        "Q2 FY27 continuing EBITDA ₹312.8 Cr includes ₹116.7 Cr other income (21% of total income); management cited one-offs (retrospective transmission income, insurance claims) on the 5 Nov 2026 call",
+        "Debt-funded capex: ₹5,500 Cr plan (₹2,300 Cr FY27, ₹1,600-1,700 Cr FY28) with ~₹3,400 Cr debt vs ₹1,131 Cr borrowings at 30 Sep 2026",
+        "Ind-Ra IND AA-/Rating Watch Developing (27 May 2026); no post-scheme rating action found",
+        "Accounting complexity: BEL pooling-of-interest from 1 Apr 2024; Q4 FY26 pre-scheme ₹113.8 Cr loss (inventory write-down) now sits with HEG Ltd, not HEGAM",
+        "Price spike: ~+25% in a week to a ₹384.45 high (2 Dec 2026) on a non-binding EKA MoU; promoters bought at ₹259 on 25 Nov",
+        "REPLUS 70-80% low-margin EPC; hydro 75% of generation in H1; FII 8.47% to 3.61% (Jun to Sep 2026)"
+      ],
+      "categories": {
+        "accounting": {
+          "score": 5.5,
+          "reason": "Unmodified review 3 Nov 2026 but ₹116.7 Cr other income in Q2 EBITDA, restated comparatives, 57% 'EBITDA margin' computed on revenue incl. other income."
+        },
+        "governance": {
+          "score": 7.0,
+          "reason": "0% promoter pledge (BSE, 8 Sep 2026), NCLT-sanctioned scheme with 99.9997% shareholder approval, promoter open-market buying 25 Nov 2026."
+        },
+        "financial": {
+          "score": 5.5,
+          "reason": "Net cash ~₹192 Cr today, but ~₹3,400 Cr debt planned for ₹5,500 Cr capex; ROE 7.4%, Ind-Ra watch unresolved; P/B ~4.9x."
+        },
+        "business": {
+          "score": 4.5,
+          "reason": "Anode COD Jun 2027 with 35% first-year utilisation and 0.8x turnover; BESS ~breakeven; EKA MoU non-binding; hydro seasonal."
+        }
+      }
+    }
+  },
+  "INTELLECT": {
+    "mgmt_trust": {
+      "confidence": "Moderate",
+      "etf": false,
+      "summary": "Founder-CMD Arun Jain (promoters 29.55%, drifting down ~0.8pp since Dec-23; no pledge or OFS found) is delivering LTM growth, but margins and PAT lag. The related-party JV licence sale and heavy R&D capitalisation need monitoring. Reviews are unmodified and CRISIL is A+/Positive.",
+      "sources": "Q2 FY27 PR and call (30 Oct 2026); CNBC-TV18 (30 Jan, 30 Oct 2026); CRISIL intimation (24 Jun 2026); Perivis/Whalesbook (30 Oct 2026); Screener shareholding (Sep 2026)",
+      "pillars": {
+        "promoter_profile": {
+          "score": 6.5,
+          "reason": "Arun Jain founder-Chairman & MD with deep IP investment (>₹100 Cr AI spend LTM), but FY26 PAT only +2.7% on revenue +21.5% despite the 'inflection' narrative."
+        },
+        "ownership_behaviour": {
+          "score": 6.0,
+          "reason": "Promoters 29.55% (Sep-26) vs 30.38% (Dec-23), no sale/pledge evidence found; FII 25.57% (Mar-26) to 21.40% (Sep-26), DII 7.10% to 7.54%."
+        },
+        "capital_allocation": {
+          "score": 5.5,
+          "reason": "Net cash ₹1,216 Cr, ROE 12.4%/ROCE 16%, payout ~24%; but ~42% of LTM R&D capitalised and the Central 1 credit-union platform lost a large client in Q2 FY27."
+        },
+        "governance": {
+          "score": 6.5,
+          "reason": "Unmodified limited review 30 Oct 2026, CRISIL A+/Positive 24 Jun 2026, new independent director; RPT: ₹62.91 Cr licence sale to UK JV (50% = ₹31.45 Cr in consolidated revenue)."
+        },
+        "execution": {
+          "score": 5.5,
+          "reason": "FY26 revenue ₹3,038 Cr (+21.5%) but Q3 FY26 PAT ₹28 Cr (₹30.84 Cr labour-code one-off), Q1 FY27 PAT -15% QoQ, Q2 revenue flat QoQ; OPM ~19-20% vs 25-30% ambition."
+        }
+      }
+    },
+    "red_flags": {
+      "confidence": "Moderate",
+      "etf": false,
+      "summary": "No critical flags and no SEBI/auditor issues found. Amber on revenue quality (JV licence), R&D capitalisation, DSO and stalled sequential growth.",
+      "sources": "Q2 FY27 call transcript (30 Oct 2026); Perivis/Whalesbook (30 Oct 2026); CNBC-TV18 (30 Jan, 30 Oct 2026); Screener (8 Dec 2026)",
+      "critical_flags": [],
+      "amber_flags": [
+        "R&D capitalisation: LTM ~₹170 Cr capitalised vs ~₹230 Cr expensed (CFO, 30 Oct 2026)",
+        "Related-party JV (Project Purple Ventures, UK): ₹62.91 Cr licence sale, ₹31.45 Cr recognised in consolidated Q2 revenue (3.7%); ex-JV YoY ~+7.7% (derived)",
+        "DSO 111 days excluding contractually-not-due amounts (Q2 FY27 call)",
+        "Revenue flat QoQ (~₹845-847 Cr) for three quarters; pipeline only +9% YoY",
+        "Large credit-union client migrated to an alternate platform, cutting Q2 SaaS revenue",
+        "Q3 FY26 one-off labour-code gratuity charge ₹30.84 Cr (30 Jan 2026); low promoter stake 29.55% with FII selling"
+      ],
+      "categories": {
+        "accounting": {
+          "score": 5.5,
+          "reason": "~42% of LTM R&D capitalised, D&A ₹229 Cr TTM vs ₹137 Cr FY24, JV licence revenue ₹31.45 Cr; unmodified limited review 30 Oct 2026."
+        },
+        "governance": {
+          "score": 7.0,
+          "reason": "CRISIL A+/Positive (24 Jun 2026), independent director added 30 Oct 2026; JV related-party sale disclosed; promoters only 29.55%."
+        },
+        "financial": {
+          "score": 8.0,
+          "reason": "Cash ₹1,216 Cr vs borrowings ₹92 Cr (Sep-26), FY26 CFO ₹510 Cr ≈ 105% of EBITDA, collections +26% LTM."
+        },
+        "business": {
+          "score": 5.0,
+          "reason": "Revenue stuck ~₹845 Cr/quarter, client loss in Q2, pipeline +9%, lumpy licence revenue; stock -17% on 30 Oct 2026 to ₹498."
+        }
+      }
+    }
+  },
+  "KLBRENG": {
+    "mgmt_trust": {
+      "confidence": "Moderate",
+      "etf": false,
+      "summary": "Promoters took up warrants at ₹425 alongside investors (~₹194 Cr raised) and bought in the open market in Aug and Nov-26, but their stake has fallen to 44.9% and two promoter entities pledged 5 lakh shares on 30-Sep-26. FY27 guidance was cut mid-year and cash conversion is weak.",
+      "sources": "Screener 8-Dec-26; Q2 FY27 results and press release 12-Nov-26; Q2 call 13-Nov-26; Q1 call 17-Aug-26; BSE PIT disclosures Oct/Nov-26; Acuité 25-Nov-25",
+      "pillars": {
+        "promoter_profile": {
+          "score": 6.0,
+          "reason": "Khaitan-family promoters; recovered from a FY21 loss (PAT -₹92 Cr) to FY26 PAT ₹96 Cr and integrated two acquisitions (₹98.7 Cr, ₹123 Cr)."
+        },
+        "ownership_behaviour": {
+          "score": 5.5,
+          "reason": "Promoter 56.95% (Mar-23) → 44.89% (Sep-26) via new equity; promoters bought in market 17/21-Aug and 18-20 Nov-26; Vivaya and Ekta Credit pledged 2.5 lakh shares each on 30-Sep-26."
+        },
+        "capital_allocation": {
+          "score": 5.5,
+          "reason": "~₹194 Cr warrants funded capex/M&A and net-debt-free status (borrowings ₹91 Cr vs cash ₹122 Cr, Sep-26), but CFO -₹18 Cr FY26 on PAT ₹96 Cr, FCF -₹31 Cr, receivables ₹233 Cr vs ₹105 Cr Mar-25."
+        },
+        "governance": {
+          "score": 6.5,
+          "reason": "Acuité upgraded to A-/Stable (25-Nov-25); V. Singhi & Associates limited reviews unmodified (12-Nov-26); Monga Strayfield's auditor resigned 18-Jun-25 (reason unverified); no SEBI/NCLT action found."
+        },
+        "execution": {
+          "score": 5.5,
+          "reason": "FY26 revenue +48% but H1 FY27 revenue -4.5% and EBITDA margin 18.9% vs 27.2%; FY27 revenue guide cut to ₹600-650 Cr (13-Nov-26) though 20-25% FY26-28 CAGR reiterated."
+        }
+      }
+    },
+    "red_flags": {
+      "confidence": "Moderate",
+      "etf": false,
+      "summary": "No critical flags. The main watch items are weak cash conversion with rising receivables, sharp margin compression and a small promoter-group pledge.",
+      "sources": "Screener 8-Dec-26; Kilburn Q2 FY27 results 12-Nov-26; BSE pledge disclosure 7-Oct-26; Q2 call 13-Nov-26; Acuité 25-Nov-25",
+      "critical_flags": [],
+      "amber_flags": [
+        "CFO -₹9 Cr FY25 and -₹18 Cr FY26 vs PAT ₹62 Cr and ₹96 Cr; debtor days 117 (FY26)",
+        "Promoter-group pledge of 5 lakh shares (30-Sep-26): ~0.9% of equity and ~2% of promoter holding by my arithmetic (management said '<1% of promoter holding')",
+        "Standalone order deferrals: FY27 revenue guide cut; inflow target ₹800 Cr vs >₹300 Cr YTD",
+        "Material subsidiary Monga Strayfield's statutory auditor resigned 18-Jun-25 (reason not verified)"
+      ],
+      "categories": {
+        "accounting": {
+          "score": 6.0,
+          "reason": "Percentage-of-completion revenue; receivables ₹233 Cr (Sep-26) vs ₹105 Cr (Mar-25) on ₹616 Cr TTM revenue; reviews unmodified."
+        },
+        "governance": {
+          "score": 6.5,
+          "reason": "No SEBI/NCLT evidence found; Acuité A-/Stable; dilution via issuance (not OFS); small pledge and unexplained subsidiary auditor exit."
+        },
+        "financial": {
+          "score": 6.5,
+          "reason": "Borrowings ₹91 Cr vs cash ₹122 Cr (Sep-26); FY26 interest ₹15 Cr vs EBITDA ₹147 Cr (~9.8x cover); CFO negative two years."
+        },
+        "business": {
+          "score": 5.5,
+          "reason": "Q2 gross margin 42.9% vs 51.2%, EBITDA -37% YoY; order book ₹471 Cr vs ₹485 Cr at start of quarter; ₹250 Cr of orders delayed."
+        }
+      }
+    }
+  },
+  "MAZDA": {
+    "mgmt_trust": {
+      "confidence": "Low",
+      "etf": false,
+      "summary": "Family-run (Mody/Avari) with promoter stake creeping up to 48.71% (40.5% in Mar-17), no encumbrance and a debt-free balance sheet. Disclosure is thin (no concalls since Sep-24), FY26 cash conversion was negative and the H1 FY27 margin spike is unexplained.",
+      "sources": "Screener 8-Dec-26; Mazda Q2 FY27 results 4-Nov-26; Annual Report FY26 (Aug-26); ICRA 28-Nov-25; SAST/encumbrance filings Apr-26 and 24-Sep-26",
+      "pillars": {
+        "promoter_profile": {
+          "score": 6.5,
+          "reason": "Mody/Avari family (WTDs Shanaya Mody Khatua and Percy Avari) since 1990, with Croll Reynolds' Samuel Croll III on the board; 5-yr sales CAGR only 7%."
+        },
+        "ownership_behaviour": {
+          "score": 6.5,
+          "reason": "Promoters 48.71% (Sep-26) vs 40.5% (Mar-17); no encumbrance at 31-Mar-26 (48.58%); no preferential/QIP in FY26; director-affiliated Croll Reynolds sold 2.95% 18-22 Sep-26."
+        },
+        "capital_allocation": {
+          "score": 6.0,
+          "reason": "Zero debt; ₹90.9 Cr current investments + ₹10.6 Cr cash/bank (Sep-26), ~29% payout; but ROE 11.5% and a ₹54.5 Cr FY26 inventory build pushed CFO to -₹18.8 Cr."
+        },
+        "governance": {
+          "score": 6.5,
+          "reason": "Unmodified FY26 audit; no penalties or strictures in FY26 per annual report; ICRA A/Stable; 3 of 9 directors independent; auditor Mayank Shah & Associates."
+        },
+        "execution": {
+          "score": 5.5,
+          "reason": "FY25 revenue -14% (₹193 Cr), FY26 recovery; H1 FY27 revenue ₹163.5 Cr (+63%), PAT ₹23.5 Cr (+88%), but the Q2 margin spike is unexplained and there is no guidance or concall to test delivery."
+        }
+      }
+    },
+    "red_flags": {
+      "confidence": "Moderate",
+      "etf": false,
+      "summary": "No critical flags. Watch the FY26 inventory build and negative CFO, the sustainability of the Q2 margin, and thin micro-cap disclosure.",
+      "sources": "Mazda Q2 FY27 results 4-Nov-26; Annual Report FY26 (Aug-26); ICRA 28-Nov-25; Reg 29(2) disclosure 24-Sep-26; Reg 31(4) declaration Apr-26",
+      "critical_flags": [],
+      "amber_flags": [
+        "FY26 CFO -₹18.8 Cr on PAT ₹27.5 Cr; inventory ₹96 Cr (394 days) and debtor days 102",
+        "Q2 FY27 Engineering segment margin 34.8% vs 17.2% in Q1 and ICRA's ~14% for the Riyadh order, unexplained",
+        "Croll Reynolds (director-affiliated) sold 5,90,503 shares (2.95%) on 18-22 Sep-26",
+        "No concalls since Sep-24; micro-cap disclosure thin"
+      ],
+      "categories": {
+        "accounting": {
+          "score": 6.0,
+          "reason": "Q2 operating margin ~26% vs 9% in Q1 and ~16% FY26 with no segment commentary; FY26 audit unmodified."
+        },
+        "governance": {
+          "score": 6.5,
+          "reason": "No encumbrance (31-Mar-26), no penalties in FY26, RPT approvals compliant per secretarial report; 3 independents of 9."
+        },
+        "financial": {
+          "score": 7.5,
+          "reason": "Debt-free; interest cover 33.7x (ICRA, Sep-25); ~₹100 Cr treasury; but CFO -₹18.8 Cr FY26 and working-capital days 187."
+        },
+        "business": {
+          "score": 5.5,
+          "reason": "Revenue range-bound at ₹150-250 Cr for 5 yrs (ICRA); lumpy orders; Food only ₹12.8 Cr/qtr (~15% of revenue)."
+        }
+      }
+    }
+  },
+  "MUKANDLTD": {
+    "mgmt_trust": {
+      "confidence": "Moderate",
+      "etf": false,
+      "summary": "Bajaj-group promoters (74.70%, zero pledge) have repeatedly funded Mukand (₹1,884.5 Cr by Mar-20; ₹260 Cr loans and a JSPL guarantee on ₹1,400 Cr WCDL now) and monetised surplus land to cut gearing to 1.1x, but core execution is weak: group margin 3.3% in FY26 and 4.6% in Q2 FY27.",
+      "sources": "CRISIL 14-Aug-26; Mukand FY26 AR; Q4 FY26 results notes 14-May-26; Q2 FY27 BSE filing 12-Nov-26; Marketsmojo 12-Nov-26; Screener 8-Dec-26",
+      "pillars": {
+        "promoter_profile": {
+          "score": 6.5,
+          "reason": "Bajaj group (Niraj Bajaj 30+ yrs in steel, son Nirav Bajaj WTD) with a long record of funding support (₹1,884.5 Cr loans Mar-20), but a history of losses FY19-FY21."
+        },
+        "ownership_behaviour": {
+          "score": 6.5,
+          "reason": "Promoter 74.70% (71.68% Mar-17), zero pledge (Marketsmojo 12-Nov-26); funds via ₹260 Cr unsecured loans and 8% CRPS; institutions down to 0.58% (Sep-26)."
+        },
+        "capital_allocation": {
+          "score": 5.5,
+          "reason": "Land sales (16.34 acres Dighe/Kalwe + Sinnar; ₹535.6 Cr FY26 surplus) cut gearing 1.6x to 1.1x and funded ₹3/sh dividend; but ROCE 4.4%, inventory 278 days, FY26 CFO -₹441 Cr."
+        },
+        "governance": {
+          "score": 6.5,
+          "reason": "DHC & Co unmodified (second term FY26-FY30; LRR 12-Nov-26), CRISIL BBB+/Stable reaffirmed 14-Aug-26, no SEBI/NCLT action found; reliance on JSPL guarantee for ₹1,400 Cr WCDL."
+        },
+        "execution": {
+          "score": 4,
+          "reason": "Revenue flat ₹4,890 Cr FY25-26, margin 5.9% to 3.3% (CRISIL), Q4 FY26 operating loss ₹17.5 Cr, Q1 FY27 OPM 0.5%, Q2 FY27 4.6% vs 6.0% YoY."
+        }
+      }
+    },
+    "red_flags": {
+      "confidence": "Moderate",
+      "etf": false,
+      "summary": "No critical flags (unmodified audits, no regulatory action found), but earnings quality and leverage are poor: FY26 profit is land-sale driven, trailing P/E of 3.1 is an artefact, interest cover is thin and funding leans on promoter-group guarantees (CRISIL BBB+).",
+      "sources": "CRISIL 14-Aug-26; FY26 AR; Q4 FY26 notes 14-May-26; Q2 FY27 filing 12-Nov-26; Marketsmojo 12-Nov-26; Screener 8-Dec-26",
+      "critical_flags": [],
+      "amber_flags": [
+        "FY26 PBT ₹512 Cr includes ₹535.6 Cr land-sale surplus (ex-land PBT about -₹24 Cr, derived); Q1 FY27 other income ₹105 Cr from Kalwe land",
+        "Pending ₹506 Cr Kalwa land term sheet (15-Jul-26) not booked by Sep-26; one report cites a smaller ₹111.85 Cr conveyance - unreconciled",
+        "Debt/equity 1.07x; interest ₹147 Cr vs EBITDA ₹122 Cr TTM; unencumbered cash only ₹30 Cr (Mar-26)",
+        "FY26 CFO -₹441 Cr; inventory 278 days",
+        "Q2 FY27 effective tax 68% and PAT ₹4.3 Cr; DII holding cut 1.03% to 0.41% (Sep-26)"
+      ],
+      "categories": {
+        "accounting": {
+          "score": 4.5,
+          "reason": "Unmodified audit, but FY26 PAT ₹604 Cr rests on ₹535.6 Cr land surplus (tax rate -18%); TTM P/E 3.1 is non-recurring; Q2 FY27 tax rate 68%."
+        },
+        "governance": {
+          "score": 6.5,
+          "reason": "Bajaj-group board, DHC & Co unmodified (12-Nov-26), no SEBI/NCLT action found; promoter loans ₹260 Cr and JSPL guarantee disclosed by CRISIL."
+        },
+        "financial": {
+          "score": 4,
+          "reason": "Debt ₹1,649 Cr vs equity ₹1,540 Cr (Sep-26); interest ₹147 Cr vs EBITDA ₹122 Cr TTM; CRISIL BBB+/Stable and A2; FY26 CFO -₹441 Cr."
+        },
+        "business": {
+          "score": 4,
+          "reason": "Operating margin -3% to +6% over FY23-FY26, EBITDA/t ~₹3,368 vs ₹9,255-17,650 at peers, RM 75-85% of cost, inventory 187-278 days."
+        }
+      }
+    }
+  },
+  "SYMBIOTEC": {
+    "mgmt_trust": {
+      "confidence": "Low",
+      "etf": false,
+      "summary": "The Satwani family built a 30-year global steroid-API leader and sold only part in the OFS; PE funds Rosewood and IBEF-III took most of the ₹1,607 Cr. However, ~31% of the promoter stake is pledged for a promoter-holdco NCD, and ₹1,000 Cr is going into unproven new verticals. Only one post-listing quarter of track record (listed 1 Sep 2026).",
+      "sources": "DRHP (19 Dec 2025); ET/CNBC-TV18 IPO & listing (19 Aug–1 Sep 2026); BSE pledge filing (11 Sep 2026); Q2 FY27 call (6 Nov 2026); Trendlyne shareholding Sep-26",
+      "pillars": {
+        "promoter_profile": {
+          "score": 6.5,
+          "reason": "Satwani family runs a global #1 (38.2% corticosteroid volume) built over ~30 years; holdco leverage and an RHP stating 'no group companies' temper this."
+        },
+        "ownership_behaviour": {
+          "score": 4.5,
+          "reason": "Promoters hold 33.28% post-IPO, but 66.93 lakh shares (10.45% of equity, ~31% of promoter stake) were re-pledged on 11 Sep 2026 to Beacon Trusteeship for holdco NCDs."
+        },
+        "capital_allocation": {
+          "score": 5.5,
+          "reason": "~₹970 Cr sunk in injectables/fermentation subsidiaries (net worth ₹1,150 Cr) with FY26 ROE 11.2% and subsidiary losses of ₹28.5 Cr; only ₹150 Cr of the IPO was primary (₹112.5 Cr debt repayment)."
+        },
+        "governance": {
+          "score": 6.0,
+          "reason": "CARE A+ Stable (Jan 2026), but ₹987.8 Cr of intercompany loans at Mar-26 and a 91% OFS; auditor identity and qualifications: no verified evidence found."
+        },
+        "execution": {
+          "score": 6.0,
+          "reason": "H1 FY27 revenue +25% and EBITDA +29% meet the ~20%/25% FY27 guide, but API grew only +11% in H1, the first DCV ANDA slipped to Sep-26, and the insulin plant slipped by a couple of months."
+        }
+      }
+    },
+    "red_flags": {
+      "confidence": "Low",
+      "etf": false,
+      "summary": "No critical flags found. The amber items are promoter-level pledge, a milestone-boosted Q2 print, large intercompany funding of loss-making subsidiaries, and US FDA observations (Form 483 and VAI classifications, no warning letter).",
+      "sources": "BSE pledge filing (11 Sep 2026); Q1/Q2 FY27 releases (21 Sep, 5–6 Nov 2026); CARE rating (12 Jan 2026); CDMO Signal/RegDataLab/Redica FDA records (Aug–Nov 2026); Cofacto RHP analysis (26 Aug 2026)",
+      "critical_flags": [],
+      "amber_flags": [
+        "Pledge: 66.93 lakh shares (10.45% of equity) re-created 11 Sep 2026 for Satwani Holdings (India) NCDs; covenant needs promoters to hold ≥26% unencumbered",
+        "Q2 FY27 profit spike relies on a ₹53 Cr DCV milestone (19% of revenue); Q1 FY27 PAT fell to ₹14.1 Cr from ₹29.9 Cr; trade receivables rose ₹197 Cr to ₹268 Cr",
+        "₹987.8 Cr of loans to subsidiaries at Mar-26; the two new plants (commissioned Mar-26) are still on pilot batches awaiting approvals",
+        "US FDA: Form 483 at the Mhow/Rau site (Apr 2026, classified VAI), VAI at Pithampur (14 Aug 2026), one historical OAI (date not verified); no warning letter on file",
+        "Valuation ~75x P/E with FY26 ROE 11.2%; OFS was ₹1,607 Cr of the ₹1,757 Cr issue"
+      ],
+      "categories": {
+        "accounting": {
+          "score": 6.5,
+          "reason": "₹53 Cr milestone recognised at quarter-end with receivables up ₹71 Cr in Q2; auditor and qualifications: no verified evidence found; Q2 EBITDA is shown adjusted for ₹3 Cr IPO cost."
+        },
+        "governance": {
+          "score": 5.5,
+          "reason": "10.45% equity pledge for holdco debt and ~33% promoter stake; RHP names no group companies despite promoter-influenced counterparties; 91% OFS."
+        },
+        "financial": {
+          "score": 6.5,
+          "reason": "FY26 D/E 0.3x, CARE A+ Stable, net debt ₹314 Cr at Sep-26, but H1 capex ₹113 Cr and gross capex guided to ~₹1,666 Cr by FY27; cash flow vs PAT: no verified evidence found."
+        },
+        "business": {
+          "score": 6.0,
+          "reason": "Top-5 APIs 60–63% and top-10 customers 56–62% of revenue, exports 67%, two 2026 FDA inspections with observations, flat 1–3% market growth."
+        }
+      }
+    }
+  },
+  "TALBROAUTO": {
+    "mgmt_trust": {
+      "confidence": "Moderate",
+      "etf": false,
+      "summary": "Talwar-family promoters (58.43%, no pledge) have raised their stake since FY17 and delivered Q2 FY27 in line with 18-20% FY27 guidance, but ₹125 Cr/yr related-party dealings with associate QH Talbros, a small-firm auditor and FY26 order slippages keep trust scores moderate.",
+      "sources": "Talbros Q2 FY27 release 11-Nov-26 and call 12-Nov-26; Q4 FY26 call 21-May-26; FY26 AR; Screener 8-Dec-26; Marketsmojo (pledge, Mar-26)",
+      "pillars": {
+        "promoter_profile": {
+          "score": 6.5,
+          "reason": "Talwar family (Umesh Talwar Chairman, Anuj Talwar MD) since 1956 with Japanese tech partners; new CEO Ashish Gupta (ex-Marelli Talbros) appointed May-26."
+        },
+        "ownership_behaviour": {
+          "score": 7,
+          "reason": "Promoters 58.43% since Mar-24 (56.63% Mar-17), no pledge (Marketsmojo Mar-26); FII 0.49% to 1.71% Mar to Sep-26; no promoter selling found."
+        },
+        "capital_allocation": {
+          "score": 6.5,
+          "reason": "ROCE 18%/ROE 15%, borrowings ₹59 Cr vs equity ₹874 Cr (Sep-26), FY27 capex ₹103 Cr (₹41 Cr spent H1); payout ~4% (₹0.30 interim) while debtor days rose 99 to 118 (FY24-FY26)."
+        },
+        "governance": {
+          "score": 6,
+          "reason": "J C Bhalla & Co unmodified (term to 70th AGM), KAM on valuation of unquoted group investments; AGM-2026 approval sought for up to ₹125 Cr RPT with associate QH Talbros (₹95 Cr sales) vs QHT net worth ₹16.6 Cr (FY25)."
+        },
+        "execution": {
+          "score": 6.5,
+          "reason": "FY27 guide +15-20% (21-May-26) firmed to 18-20%, H1 income +19%, Q2 +23%, EBITDA 17.6% vs 17-18% target; but FY26 revenue only +5% after deferred Cummins/Carraro/Kia orders."
+        }
+      }
+    },
+    "red_flags": {
+      "confidence": "Moderate",
+      "etf": false,
+      "summary": "No critical flags: unmodified audit, no SEBI/statutory penalty in FY26 and near-zero leverage. Amber items are the QH Talbros related-party volume, Marelli JV-parent bankruptcy, creeping receivable days and a sizeable other-income share of PBT.",
+      "sources": "Talbros FY26 AR (notice 20-May-26); Q2 FY27 call 12-Nov-26; Screener 8-Dec-26; CARE QH Talbros 18-Mar-26",
+      "critical_flags": [],
+      "amber_flags": [
+        "Related-party sales to associate QH Talbros up to ₹125 Cr in FY27 (₹95 Cr products) vs QHT net worth ₹16.6 Cr (FY25)",
+        "Marelli parent in US Chapter 11; 50% JV MTCS (H1 FY27 revenue +49%) ownership update promised within 1-1.5 months of 12-Nov-26",
+        "Debtor days 118 (Mar-26) vs 99 (Mar-24); working-capital days 71 vs 45",
+        "Other income ~₹40 Cr = ~31% of FY26 PBT ₹131 Cr"
+      ],
+      "categories": {
+        "accounting": {
+          "score": 6.5,
+          "reason": "Unmodified FY26 audit; KAM on unquoted group investments; other income ₹40 Cr is ~31% of FY26 PBT ₹131 Cr; JV-heavy equity-accounted earnings."
+        },
+        "governance": {
+          "score": 6.5,
+          "reason": "Family on both TACL and QHT boards; no SEBI/statutory penalty in FY26 (AR); no TACL-level credit rating found (CARE ratings seen are for QH Talbros A+ 18-Mar-26 and Talbros Engineering A- 8-Jul-26, separate entities)."
+        },
+        "financial": {
+          "score": 7.5,
+          "reason": "Borrowings ₹59 Cr vs equity ₹874 Cr (Sep-26), interest ~₹3 Cr/qtr; CFO ₹85 Cr FY26 (82% of EBITDA), FCF ₹46 Cr."
+        },
+        "business": {
+          "score": 6.5,
+          "reason": "Maruti ~20%/Tata ~9% of revenue (21-May-26), steel/aluminium/freight inflation, ICE-gasket EV risk partly offset by heat shields and EV orders (~₹100 Cr)."
+        }
+      }
+    }
+  },
+  "TIL": {
+    "mgmt_trust": {
+      "confidence": "Moderate",
+      "etf": false,
+      "summary": "Gainwell (Sunil Chaturvedi) put in ₹120 Cr at takeover (Jan-24), ₹60 Cr in FY26 and anchored a ₹199.5 Cr rights issue (Apr-26). Against that, promoter holding fell to 61.3%, ₹119 Cr was paid to a Gainwell affiliate for Tulip, and the FY26 audit opinion was qualified.",
+      "sources": "Infomerics 23-Jun-26; Q2 FY27 results notes 14-Nov-26; TGPL declaration 12-May-26; EGM approval 14-Mar-26; Screener 8-Dec-26",
+      "pillars": {
+        "promoter_profile": {
+          "score": 5.5,
+          "reason": "Gainwell Group (Caterpillar dealer via GCPL) took control Jan-24 with ₹120 Cr infusion and a lender OTS; turnaround credentials but only ~2.9 years of track record."
+        },
+        "ownership_behaviour": {
+          "score": 4.5,
+          "reason": "TGPL 70.12% (Mar-26, no encumbrance) → 61.30% (Sep-26) after Apr-26 rights issue (share counts imply little of its entitlement was taken up: inference); ₹119 Cr paid to promoter affiliate GCPL."
+        },
+        "capital_allocation": {
+          "score": 3.5,
+          "reason": "₹119.0 Cr for 60% of Tulip (goodwill ₹87.8 Cr) while debt is ₹513 Cr, FY26 interest cover 0.38x and tangible net worth ≈ -₹1.4 Cr (Mar-26)."
+        },
+        "governance": {
+          "score": 3.5,
+          "reason": "FY26 audit report (28-May-26) qualified on ₹106.7 Cr DTA; reviewer changed to V. Singhi & Associates (DTA emphasis 14-Nov-26); SEBI ₹1 Cr penalty (30-May-24, pre-takeover) stayed by SAT, unprovided."
+        },
+        "execution": {
+          "score": 4.5,
+          "reason": "FY26 EBITDA fell to ₹17.9 Cr from ₹37.6 Cr and loss widened to ₹30.8 Cr; H1 FY27 consolidated EBITDA ₹24.7 Cr vs ₹4.3 Cr and first standalone cash profit show improvement, but the 3x-turnover-in-5-7-yrs aim is unproven."
+        }
+      }
+    },
+    "red_flags": {
+      "confidence": "Moderate",
+      "etf": false,
+      "summary": "One critical flag: a qualified FY26 audit opinion on a deferred tax asset worth about a third of consolidated net worth, on top of goodwill. The balance sheet is leveraged, with negative operating cash flow and a promoter-affiliate acquisition.",
+      "sources": "IIFL/Goodreturns auditor report FY26 (crawled Nov-26); BSE Q2 FY27 results 14-Nov-26; Infomerics 23-Jun-26; Screener 8-Dec-26",
+      "critical_flags": [
+        "FY26 standalone audit opinion qualified (28-May-26): auditor could not verify recoverability of ₹106.7 Cr deferred tax assets; DTA ₹105 Cr + goodwill ₹88 Cr = ~60% of ₹319 Cr net worth (Sep-26)"
+      ],
+      "amber_flags": [
+        "Related-party acquisition: 60% of Tulip bought from promoter affiliate Gainwell Commosales for ₹119.0 Cr (completed 29-May-26)",
+        "Interest cover 0.38x FY26 (Infomerics); Q2 FY27 interest ₹15.1 Cr vs EBITDA ₹17.4 Cr",
+        "CFO -₹88 Cr FY26 and -₹131 Cr FY25; debtor days 239",
+        "SEBI ₹1 Cr penalty (30-May-24, pre-takeover) stayed by SAT and not provided; 65,323 rights shares forfeited for unpaid call money (14-Nov-26)"
+      ],
+      "categories": {
+        "accounting": {
+          "score": 3.0,
+          "reason": "Qualified FY26 opinion on ₹106.7 Cr DTA; emphasis of matter repeated for Q2 FY27 (₹109.4 Cr); goodwill ₹87.8 Cr from Tulip."
+        },
+        "governance": {
+          "score": 4.0,
+          "reason": "Promoter-affiliate seller in ₹119 Cr deal (EGM-approved 14-Mar-26); SEBI penalty stayed; reviewer firm changed; no pledge for FY26."
+        },
+        "financial": {
+          "score": 2.5,
+          "reason": "Debt ₹513 Cr vs net worth ₹319 Cr (1.6x) and EBITDA ~₹17 Cr/qtr; FY26 CFO -₹88 Cr; IVR BBB-/Stable (23-Jun-26) leans on promoter support."
+        },
+        "business": {
+          "score": 4.0,
+          "reason": "Standalone order book ₹175 Cr (Nov-26) vs ₹222 Cr (Apr-26); revenue fell ₹377 Cr (FY20) → ₹67 Cr (FY24), now recovering."
+        }
+      }
+    }
+  },
+  "TRIVENIPT": {
+    "mgmt_trust": {
+      "confidence": "Low",
+      "etf": false,
+      "summary": "The Sawhney family (Dhruv M. Sawhney, 82, Chairman; Tarun Sawhney, Vice Chairman & MD) runs the group behind Triveni Turbine; promoters plus TEIL hold 72.4%, 0% pledged, with 20% of capital locked for 3 years. Standalone record is only two quarters: Q2 PAT −21% YoY, no formal guidance, and ~25% of FY26 sales go to sister company Triveni Turbine.",
+      "sources": "TPTL Information Memorandum (6 Oct 2026); Q2 FY27 press release (23 Oct 2026) and call (26 Oct 2026); ICRA (1 Dec 2026); Trendlyne/StocksSena shareholding (12 Oct 2026); TEIL record-date notice (11 Jul 2026)",
+      "pillars": {
+        "promoter_profile": {
+          "score": 8.0,
+          "reason": "Same promoters and group that built Triveni Turbine; Dhruv Sawhney (b. 1944) chairs and Tarun Sawhney is MD for 5 years from 28 Jul 2026, with succession already in the family."
+        },
+        "ownership_behaviour": {
+          "score": 7.0,
+          "reason": "Promoter group incl. TEIL holds 72.36% (TEIL ~29%, Sawhney family ~42.5%), 0% pledged, 20% of post-scheme capital locked 3 years from 12 Oct 2026; TEIL could sell later."
+        },
+        "capital_allocation": {
+          "score": 6.5,
+          "reason": "Capex of ₹102 Cr (FY25) and ₹124 Cr (FY26) in a ~₹340 Cr programme now 'largely done', debt-free with ₹49 Cr cash (Sep-26), but 188 working-capital days and H1 FCF of only ₹13 Cr."
+        },
+        "governance": {
+          "score": 6.5,
+          "reason": "Four of seven directors are independent and the company has nil litigation, but ₹86.7 Cr (25.5%) of FY26 sales went to Triveni Turbine and ₹19.5 Cr to TEIL in Q1 FY27 (demerger-related)."
+        },
+        "execution": {
+          "score": 6.5,
+          "reason": "H1 FY27 revenue +17.8% and order book +57% to ₹626 Cr, but Q2 PAT −20.8% YoY and FY26 pro forma revenue −8% to ₹339.9 Cr; stated ambition is >25% CAGR with 35%+ EBITDA, not guidance."
+        }
+      }
+    },
+    "red_flags": {
+      "confidence": "Low",
+      "etf": false,
+      "summary": "No critical flags found. Yahoo's -11.9% OPM is an aggregator artefact: the legal entity had nil revenue in FY26, and audited H1 FY27 operating margin is ~33%. Amber items are one-off income in FY26, related-party concentration, heavy working capital and a Q2 profit decline.",
+      "sources": "TPTL IM (6 Oct 2026); Q2 FY27 release and call (23/26 Oct 2026); ICRA rationale (1 Dec 2026); StockWatch Q2 analysis (23 Oct 2026); BSE price page (Dec 2026)",
+      "critical_flags": [],
+      "amber_flags": [
+        "Yahoo OPM -11.9% not supported: TPTL was a shell (incorporated 4 Dec 2024) with nil revenue and a ₹0.5 Cr loss in FY26; audited Q1 FY27 EBITDA margin 35% and H1 ICRA OPBDIT/OI 33.4%",
+        "FY26 pro forma EBITDA ₹138.5 Cr (41%) includes ₹13.9 Cr non-recurring provision write-back; excluding it ≈ ₹124.6 Cr (36.7%)",
+        "Related party: Triveni Turbine ₹86.7 Cr (25.5%) of FY26 revenue and ₹12.9 Cr in Q1 FY27; TEIL ₹19.5 Cr in Q1 FY27 (demerger-related)",
+        "Core working capital 188 days (Sep-26), NWC/OI 47.9% in FY26; H1 FCF ₹13 Cr vs PAT ₹41 Cr",
+        "Q2 FY27 PAT −20.8% YoY and EBITDA margin ~45% to 36% despite revenue +5.7%; defence is ~60% of a lumpy order book",
+        "Stock fell from ₹720 (12 Oct) to ₹426.9 (28 Oct) on a ~28% free float"
+      ],
+      "categories": {
+        "accounting": {
+          "score": 7.0,
+          "reason": "Carve-out basis, FY26 EBITDA lifted by ₹13.9 Cr write-back, restated comparatives per Ind AS 103; auditor S S Kothari Mehta & Co. LLP, no qualification found."
+        },
+        "governance": {
+          "score": 7.0,
+          "reason": "0% pledge, nil company litigation and no SEBI action in the IM, but 25.5% of sales go to a promoter-linked company and TEIL is itself a promoter."
+        },
+        "financial": {
+          "score": 7.5,
+          "reason": "Debt-free (borrowings ₹3.0 Cr incl. leases vs equity ₹450.6 Cr), ICRA AA-(Stable) on 1 Dec 2026, free cash ~₹49 Cr; working capital intensity is the offset."
+        },
+        "business": {
+          "score": 6.0,
+          "reason": "Capex-cycle exposure, single Mysuru site, fixed-price contracts, Middle East delays and Q2 profit −21% against rising defence mix."
+        }
+      }
+    }
+  }
+}

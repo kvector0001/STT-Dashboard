@@ -25,7 +25,7 @@
   "risk": "GPU/memory scarcity and price inflation — inventory raised to 110 days; execution cycle stretched to 16-20 weeks from 8-12",
   "updated": "2026-09-04",
   "rank": 3,
-  "of": 228
+  "of": 242
  },
  "POWERINDIA": {
   "q": 8.9,
@@ -47,7 +47,7 @@
   "risk": "Premium valuation (P/E ~120)",
   "updated": "2026-09-04",
   "rank": 1,
-  "of": 228
+  "of": 242
  },
  "HBLENGINE": {
   "q": 8.8,
@@ -69,7 +69,7 @@
   "risk": "Kavach revenue is lumpy — quarterly revenue swung from ₹1,223 Cr (Sep-25) to ₹604 Cr (Mar-26); Q1 FY27 PAT -24%",
   "updated": "2026-09-04",
   "rank": 2,
-  "of": 228
+  "of": 242
  },
  "TRITURBINE": {
   "q": 7.8,
@@ -91,7 +91,7 @@
   "risk": "Domestic slowdown: product order booking -35% YoY in Q1 FY27, enquiry pipeline down",
   "updated": "2026-09-04",
   "rank": 13,
-  "of": 228
+  "of": 242
  },
  "INOXINDIA": {
   "q": 8.2,
@@ -113,7 +113,7 @@
   "risk": "Working-capital intensity: FY26 CFO ₹117 Cr vs PAT ₹258 Cr, inventory days 247",
   "updated": "2026-09-04",
   "rank": 6,
-  "of": 228
+  "of": 242
  },
  "ASTRAMICRO": {
   "q": 8.3,
@@ -135,7 +135,7 @@
   "risk": "Government payment delays on defence contracts",
   "updated": "2026-09-04",
   "rank": 4,
-  "of": 228
+  "of": 242
  },
  "NEULANDLAB": {
   "q": 8.3,
@@ -157,7 +157,7 @@
   "risk": "Customer/molecule concentration — ~3 commercial CMS molecules drive most revenue",
   "updated": "2026-09-04",
   "rank": 5,
-  "of": 228
+  "of": 242
  },
  "NH": {
   "q": 8.0,
@@ -179,7 +179,7 @@
   "risk": "UK PPGHL is low-margin and dilutes group margin",
   "updated": "2026-09-04",
   "rank": 7,
-  "of": 228
+  "of": 242
  },
  "AEROFLEX": {
   "q": 7.9,
@@ -201,7 +201,7 @@
   "risk": "Single-customer concentration in SFN skids (~23% of revenue, 2-month dispatch visibility)",
   "updated": "2026-09-04",
   "rank": 11,
-  "of": 228
+  "of": 242
  },
  "SANSERA": {
   "q": 7.9,
@@ -223,7 +223,7 @@
   "risk": "Customer concentration: Bajaj/Maruti in auto, single semiconductor-equipment customer in ADS",
   "updated": "2026-09-04",
   "rank": 12,
-  "of": 228
+  "of": 242
  },
  "MTARTECH": {
   "q": 8.0,
@@ -245,7 +245,7 @@
   "risk": "Bloom Energy concentration risk",
   "updated": "2026-09-04",
   "rank": 8,
-  "of": 228
+  "of": 242
  },
  "RAILTEL": {
   "q": 7.6,
@@ -267,7 +267,7 @@
   "risk": "PSU execution pace and board-composition lapses (exchange fines 27 Aug 2026)",
   "updated": "2026-09-04",
   "rank": 14,
-  "of": 228
+  "of": 242
  },
  "SONACOMS": {
   "q": 7.6,
@@ -289,7 +289,7 @@
   "risk": "Margin at the low end of the 23-25% band (23.1% Q1 FY27) on inflation and mix",
   "updated": "2026-09-04",
   "rank": 15,
-  "of": 228
+  "of": 242
  },
  "PROTEAN": {
   "q": 7.3,
@@ -311,7 +311,7 @@
   "risk": "Government policy changes could alter PAN/NPS mandate (PAN 2.0 RFP lost in 2025; impact 'very early to say' per Aug-26 call)",
   "updated": "2026-09-04",
   "rank": 22,
-  "of": 228
+  "of": 242
  },
  "THERMAX": {
   "q": 7.0,
@@ -333,7 +333,7 @@
   "risk": "Legacy government L1 EPC projects (HRRL, NRL, FGD) — ₹91 Cr overrun booked Q1 FY27, more surprises possible until closure",
   "updated": "2026-09-04",
   "rank": 43,
-  "of": 228
+  "of": 242
  },
  "ELGIEQUIP": {
   "q": 8.0,
@@ -355,7 +355,7 @@
   "risk": "US tariff at 25% and metal-cost inflation (5-9% vs 3-4% budgeted) until price increases flow through Q2-Q3 FY27",
   "updated": "2026-09-04",
   "rank": 9,
-  "of": 228
+  "of": 242
  },
  "DATAPATTNS": {
   "q": 7.5,
@@ -377,7 +377,7 @@
   "risk": "DRDO/customer programme-definition and approval delays — order conversion slipped ~1.5 years, Q1 FY27 PAT -13%",
   "updated": "2026-09-04",
   "rank": 16,
-  "of": 228
+  "of": 242
  },
  "ARE&M": {
   "q": 6.9,
@@ -399,7 +399,7 @@
   "risk": "Margin compression: consolidated EBITDA 9.6% in Q1 FY27 vs 13% target; FY26 10.8%",
   "updated": "2026-09-04",
   "rank": 49,
-  "of": 228
+  "of": 242
  },
  "RATEGAIN": {
   "q": 7.3,
@@ -421,7 +421,7 @@
   "risk": "Sojern integration and purchase accounting: net debt ₹615 Cr, ₹80-90 Cr/yr deferred consideration to Q3 FY29, amortisation ₹34 Cr/qtr, gross margin ~70% vs ~75% historical",
   "updated": "2026-09-04",
   "rank": 23,
-  "of": 228
+  "of": 242
  },
  "KPITTECH": {
   "q": 7.3,
@@ -443,7 +443,7 @@
   "risk": "OEM program delays due to auto cycle or geopolitics",
   "updated": "2026-06-25",
   "rank": 24,
-  "of": 228
+  "of": 242
  },
  "EIHOTEL": {
   "q": 7.2,
@@ -465,7 +465,7 @@
   "risk": "Macro, geopolitical and travel downturns: foreign arrivals -10% in Q1 FY27 on the West Asia crisis (Oberoi RevPAR +8.2% vs luxury segment +13.2%)",
   "updated": "2026-09-04",
   "rank": 31,
-  "of": 228
+  "of": 242
  },
  "JNKINDIA": {
   "q": 7.0,
@@ -487,7 +487,7 @@
   "risk": "Project-based revenue — lumpy quarters (Q1 only 10-15% of annual revenue; H2 60-70%)",
   "updated": "2026-09-04",
   "rank": 44,
-  "of": 228
+  "of": 242
  },
  "GRINDWELL": {
   "q": 7.3,
@@ -509,7 +509,7 @@
   "risk": "Cyclical with manufacturing capex and auto/steel demand",
   "updated": "2026-09-04",
   "rank": 25,
-  "of": 228
+  "of": 242
  },
  "HAPPYFORGE": {
   "q": 7.3,
@@ -531,7 +531,7 @@
   "risk": "Export headwinds: container costs tripled to ~$6,000 (75% pass-through), CV exports -12% on transit delays, weak US/EU farm demand",
   "updated": "2026-09-04",
   "rank": 26,
-  "of": 228
+  "of": 242
  },
  "RUBICON": {
   "q": 7.5,
@@ -553,7 +553,7 @@
   "risk": "~97% US revenue concentration - tariff, pricing and FDA-inspection risk",
   "updated": "2026-09-04",
   "rank": 17,
-  "of": 228
+  "of": 242
  },
  "GMRAIRPORT": {
   "q": 7.3,
@@ -575,7 +575,7 @@
   "risk": "High debt — consolidated borrowings ₹43,550 Cr (Mar-26), negative net worth, interest cover ~1.6x; GAL standalone gross debt ₹7,400 Cr at covenant limit",
   "updated": "2026-09-04",
   "rank": 27,
-  "of": 228
+  "of": 242
  },
  "AFFLE": {
   "q": 7.2,
@@ -597,7 +597,7 @@
   "risk": "Google/Meta's walled gardens dominate digital ad spend",
   "updated": "2026-06-25",
   "rank": 32,
-  "of": 228
+  "of": 242
  },
  "TATACOMM": {
   "q": 7.3,
@@ -619,7 +619,7 @@
   "risk": "Underlying growth still modest (Q1 FY27 +2.8% constant currency) — needs sustained acceleration",
   "updated": "2026-09-04",
   "rank": 28,
-  "of": 228
+  "of": 242
  },
  "SKFINDUS": {
   "q": 7.2,
@@ -641,7 +641,7 @@
   "risk": "Competition from Timken, NSK, Schaeffler",
   "updated": "2026-09-04",
   "rank": 33,
-  "of": 228
+  "of": 242
  },
  "SUVEN": {
   "q": 5.6,
@@ -662,8 +662,8 @@
   "tailwind": "Alzheimer's agitation is an under-served indication — Masupirdine Phase 3 topline due by May 2027",
   "risk": "Binary clinical risk: a Masupirdine Phase 3 miss would remove most of the market value",
   "updated": "2026-09-04",
-  "rank": 159,
-  "of": 228
+  "rank": 166,
+  "of": 242
  },
  "INDUSTOWER": {
   "q": 7.2,
@@ -685,7 +685,7 @@
   "risk": "Vodafone Idea rollout pace still depends on its pending capital raise",
   "updated": "2026-09-04",
   "rank": 34,
-  "of": 228
+  "of": 242
  },
  "VIYASH": {
   "q": 7.0,
@@ -707,7 +707,7 @@
   "risk": "Regulatory observations at key plants",
   "updated": "2026-09-04",
   "rank": 45,
-  "of": 228
+  "of": 242
  },
  "HONAUT": {
   "q": 6.9,
@@ -729,7 +729,7 @@
   "risk": "Modest growth: Q1 FY27 revenue +1.8% YoY vs management's ~2x GDP ambition; FY26 PAT flat",
   "updated": "2026-09-04",
   "rank": 50,
-  "of": 228
+  "of": 242
  },
  "SIGNPOST": {
   "q": 6.9,
@@ -751,7 +751,7 @@
   "risk": "Receivables blow-out — debtors ₹317 Cr (+80% YoY), debtor days 201 (Mar-26) vs 144; FY26 CFO ₹22 Cr vs PAT ₹70 Cr",
   "updated": "2026-09-04",
   "rank": 51,
-  "of": 228
+  "of": 242
  },
  "MAPMYINDIA": {
   "q": 7.0,
@@ -773,7 +773,7 @@
   "risk": "Google Maps' free tier continues to win consumer mindshare",
   "updated": "2026-09-04",
   "rank": 46,
-  "of": 228
+  "of": 242
  },
  "PARKHOSPS": {
   "q": 6.9,
@@ -795,7 +795,7 @@
   "risk": "Government-scheme payors at 77% of revenue — rate/policy and claim-processing risk; debtor days 129",
   "updated": "2026-09-04",
   "rank": 52,
-  "of": 228
+  "of": 242
  },
  "HCG": {
   "q": 6.8,
@@ -816,8 +816,8 @@
   "tailwind": "Cancer incidence in India growing 12% p.a.",
   "risk": "High capex per new centre",
   "updated": "2026-09-04",
-  "rank": 56,
-  "of": 228
+  "rank": 57,
+  "of": 242
  },
  "CMSINFO": {
   "q": 6.8,
@@ -838,8 +838,8 @@
   "tailwind": "Bank outsourcing and consolidation of ATM managed services (FSS deal adds ~8,000 ATMs; recycler RFPs)",
   "risk": "UPI growth reducing cash usage long-term",
   "updated": "2026-09-04",
-  "rank": 57,
-  "of": 228
+  "rank": 58,
+  "of": 242
  },
  "USHAMART": {
   "q": 6.9,
@@ -861,7 +861,7 @@
   "risk": "Steel and input-cost volatility",
   "updated": "2026-09-04",
   "rank": 53,
-  "of": 228
+  "of": 242
  },
  "GESHIP": {
   "q": 6.9,
@@ -883,7 +883,7 @@
   "risk": "Freight rate cyclicality: Q1 FY27 earnings were a geopolitical spike; early-Aug-2026 product-tanker and Aframax rates significantly lower",
   "updated": "2026-09-04",
   "rank": 54,
-  "of": 228
+  "of": 242
  },
  "SIEMENS": {
   "q": 6.7,
@@ -904,8 +904,8 @@
   "tailwind": "India private and public capex: grid modernisation, data centres, commercial real estate (Q1 FY27 orders +43.9% organic)",
   "risk": "Margin compression: Q1 FY27 profit from operations 7.6% vs 11.0% (material cost 74% vs 69% of revenue on EUR/INR, copper, silver)",
   "updated": "2026-09-04",
-  "rank": 65,
-  "of": 228
+  "rank": 66,
+  "of": 242
  },
  "RAYMONDREL": {
   "q": 7.1,
@@ -927,7 +927,7 @@
   "risk": "Capital intensity: FY26 CFO -₹910 Cr, borrowings ₹1,014 Cr, FY27 interest ₹100-120 Cr",
   "updated": "2026-09-04",
   "rank": 37,
-  "of": 228
+  "of": 242
  },
  "AVALON": {
   "q": 7.2,
@@ -949,7 +949,7 @@
   "risk": "US operations still loss-making and export EMS faces Jabil/Flex-scale competition",
   "updated": "2026-09-04",
   "rank": 35,
-  "of": 228
+  "of": 242
  },
  "MSTCLTD": {
   "q": 6.7,
@@ -970,8 +970,8 @@
   "tailwind": "Ongoing public-sector digital auction adoption",
   "risk": "Policy concentration and dependence on government mandates",
   "updated": "2026-09-04",
-  "rank": 66,
-  "of": 228
+  "rank": 67,
+  "of": 242
  },
  "KENNAMET": {
   "q": 7.1,
@@ -993,7 +993,7 @@
   "risk": "Cash conversion: FY26 CFO ₹18 Cr vs PAT ₹196 Cr, inventory days 280 (172 in FY25)",
   "updated": "2026-09-04",
   "rank": 38,
-  "of": 228
+  "of": 242
  },
  "SYRMA": {
   "q": 6.7,
@@ -1014,8 +1014,8 @@
   "tailwind": "India PLI/ECMS incentives for electronics and PCB manufacturing",
   "risk": "EMS is low-margin by nature — execution dependent",
   "updated": "2026-09-04",
-  "rank": 67,
-  "of": 228
+  "rank": 68,
+  "of": 242
  },
  "ENRIN": {
   "q": 7.5,
@@ -1037,7 +1037,7 @@
   "risk": "Lumpy order intake — quarterly new orders fluctuate with project finalisation; backlog growth slowed to 16.4% in Q3 FY26",
   "updated": "2026-09-04",
   "rank": 18,
-  "of": 228
+  "of": 242
  },
  "3MINDIA": {
   "q": 6.6,
@@ -1058,8 +1058,8 @@
   "tailwind": "Pending analysis",
   "risk": "Pending analysis",
   "updated": "2026-06-25",
-  "rank": 70,
-  "of": 228
+  "rank": 71,
+  "of": 242
  },
  "SHILPAMED": {
   "q": 7.1,
@@ -1081,7 +1081,7 @@
   "risk": "Regulatory/quality: voluntary Class II US recall of 27,923 Pemetrexed vials (29-Jul-2026); past USFDA observations",
   "updated": "2026-09-04",
   "rank": 39,
-  "of": 228
+  "of": 242
  },
  "KIRLPNU": {
   "q": 6.7,
@@ -1102,8 +1102,8 @@
   "tailwind": "Gasification — CGD stations projected ~7,000 → ~15,000 by 2031, sustaining CNG/process compressor and O&M demand",
   "risk": "Kirloskar group corporate governance complexity (public family disputes)",
   "updated": "2026-09-04",
-  "rank": 68,
-  "of": 228
+  "rank": 69,
+  "of": 242
  },
  "CESC": {
   "q": 6.6,
@@ -1124,8 +1124,8 @@
   "tailwind": "India DISCOM privatisation — Chandigarh acquired (FY26), franchise pipeline; CESC has the licence-operations template",
   "risk": "Regulated tariffs — ROE capped by state regulators; regulatory receivables and ₹1,255 Cr FY26 other income (largely regulatory) lumpy",
   "updated": "2026-09-04",
-  "rank": 71,
-  "of": 228
+  "rank": 72,
+  "of": 242
  },
  "SKFINDIA": {
   "q": 6.5,
@@ -1146,8 +1146,8 @@
   "tailwind": "India railway rolling stock expansion",
   "risk": "Competition from Timken, Schaeffler (FAG), NSK",
   "updated": "2026-06-25",
-  "rank": 74,
-  "of": 228
+  "rank": 75,
+  "of": 242
  },
  "KPIGREEN": {
   "q": 6.0,
@@ -1168,8 +1168,8 @@
   "tailwind": "India's 500 GW non-fossil target by 2030 (~280 GW installed); FDRE/BESS tenders scaling",
   "risk": "Leverage: borrowings ₹5,197 Cr at Mar-26 (₹1,475 Cr Mar-25), FY26 FCF -₹2,608 Cr, Q1 FY27 interest ₹80 Cr (2.1x YoY), ~₹450 Cr annual interest run-rate; screener flags possible interest capitalisation",
   "updated": "2026-09-04",
-  "rank": 123,
-  "of": 228
+  "rank": 127,
+  "of": 242
  },
  "CARBORUNIV": {
   "q": 6.5,
@@ -1190,8 +1190,8 @@
   "tailwind": "India manufacturing boom auto/aerospace/defence",
   "risk": "Loss-making overseas units (VAW Russia sanctions, Foskor exit, Awuko wind-up)",
   "updated": "2026-09-04",
-  "rank": 75,
-  "of": 228
+  "rank": 76,
+  "of": 242
  },
  "RPTECH": {
   "q": 6.3,
@@ -1212,8 +1212,8 @@
   "tailwind": "India PC/laptop and AI-PC refresh cycle plus component (memory/GPU) price inflation lifting distributor revenue (Q1 FY27 +62%)",
   "risk": "Distribution is inherently low-margin (2-3% EBITDA); growth in FY27 is partly price-inflation driven and may normalise",
   "updated": "2026-09-04",
-  "rank": 87,
-  "of": 228
+  "rank": 89,
+  "of": 242
  },
  "ELDEHSG": {
   "q": 6.8,
@@ -1234,8 +1234,8 @@
   "tailwind": "UP urbanisation and Lucknow housing demand; Kanpur-Lucknow Expressway",
   "risk": "Single-city concentration (Lucknow) and small scale",
   "updated": "2026-09-04",
-  "rank": 58,
-  "of": 228
+  "rank": 59,
+  "of": 242
  },
  "GAUDIUMIVF": {
   "q": 5.8,
@@ -1256,8 +1256,8 @@
   "tailwind": "Low fertility-treatment penetration in India",
   "risk": "Doctor dependency and centre-level execution variability",
   "updated": "2026-09-04",
-  "rank": 142,
-  "of": 228
+  "rank": 146,
+  "of": 242
  },
  "MODISONLTD": {
   "q": 6.4,
@@ -1278,8 +1278,8 @@
   "tailwind": "India power T&D capex boom — switchgear/transformer demand doubling volumes",
   "risk": "Silver price volatility — FY26 CFO -₹64 Cr and borrowings up to ₹174 Cr financing silver inventory; margins may include inventory gains",
   "updated": "2026-09-04",
-  "rank": 78,
-  "of": 228
+  "rank": 80,
+  "of": 242
  },
  "GMMPFAUDLR": {
   "q": 6.4,
@@ -1300,8 +1300,8 @@
   "tailwind": "India API and specialty chemical capex boom",
   "risk": "Currently -29% in portfolio",
   "updated": "2026-06-25",
-  "rank": 79,
-  "of": 228
+  "rank": 81,
+  "of": 242
  },
  "POWERICA": {
   "q": 6.3,
@@ -1322,8 +1322,8 @@
   "tailwind": "India data centre boom (data-centre order book ₹1,100 Cr on 07-Aug-2026 vs ₹400-500 Cr a year ago)",
   "risk": "Grid reliability improvement could reduce DG demand long-term",
   "updated": "2026-09-04",
-  "rank": 88,
-  "of": 228
+  "rank": 90,
+  "of": 242
  },
  "ASTERDM": {
   "q": 6.8,
@@ -1344,8 +1344,8 @@
   "tailwind": "India healthcare spending growth and insurance penetration",
   "risk": "Post-merger integration of two platforms; synergies yet to show",
   "updated": "2026-09-04",
-  "rank": 59,
-  "of": 228
+  "rank": 60,
+  "of": 242
  },
  "RKSWAMY": {
   "q": 6.3,
@@ -1366,8 +1366,8 @@
   "tailwind": "India advertising market growing ~15% p.a.; digital and data-led marketing shift",
   "risk": "Digital disruption of traditional creative/media agency revenue; project-based, lumpy quarters (Q1-Q3 thin, Q4 heavy)",
   "updated": "2026-09-04",
-  "rank": 89,
-  "of": 228
+  "rank": 91,
+  "of": 242
  },
  "BLUEJET": {
   "q": 6.8,
@@ -1388,8 +1388,8 @@
   "tailwind": "MRI and CT scan volumes growing 12-15% p.a. globally; contrast media revenue +23% in FY26",
   "risk": "Customer/product concentration — bempedoic acid intermediate drives PI/API; GE/Guerbet/Bracco dominate contrast media (FY26 PI/API -35% on one customer's destocking)",
   "updated": "2026-09-04",
-  "rank": 60,
-  "of": 228
+  "rank": 61,
+  "of": 242
  },
  "BIOCON": {
   "q": 6.4,
@@ -1410,8 +1410,8 @@
   "tailwind": "US and EU biosimilar market — $100 Bn+ by 2030 (branded biologics losing patents)",
   "risk": "Biosimilar price erosion; competitive pressure from Samsung Bioepis, Celltrion, Sandoz, Amgen",
   "updated": "2026-09-04",
-  "rank": 80,
-  "of": 228
+  "rank": 82,
+  "of": 242
  },
  "TEJASNET": {
   "q": 6.3,
@@ -1432,8 +1432,8 @@
   "tailwind": "BSNL 4G expansion: TCS LoI ₹1,537 Cr for 18,685 sites (27 Aug 2026)",
   "risk": "BSNL payment delays: receivables ₹2,232 Cr, net debt ₹4,277 Cr (Jun-26)",
   "updated": "2026-09-04",
-  "rank": 90,
-  "of": 228
+  "rank": 92,
+  "of": 242
  },
  "ENTERO": {
   "q": 6.6,
@@ -1454,8 +1454,8 @@
   "tailwind": "India pharma market growth 10-12% p.a. (IPM 13.8% in Q1 FY27)",
   "risk": "Low margin business by nature (EBITDA 5%, PAT ~2.7%)",
   "updated": "2026-09-04",
-  "rank": 72,
-  "of": 228
+  "rank": 73,
+  "of": 242
  },
  "NEPHROPLUS": {
   "q": 6.4,
@@ -1476,8 +1476,8 @@
   "tailwind": "India CKD incidence growing — 17% of adults affected",
   "risk": "Reimbursement rate and payment-cycle risk from government schemes",
   "updated": "2026-09-04",
-  "rank": 81,
-  "of": 228
+  "rank": 83,
+  "of": 242
  },
  "DLINKINDIA": {
   "q": 6.2,
@@ -1498,8 +1498,8 @@
   "tailwind": "India data centre boom — in-house 10G/25G/100G data-centre switching push (FY26 AR)",
   "risk": "Cisco, HPE Aruba, TP-Link, Netgear competition",
   "updated": "2026-09-04",
-  "rank": 99,
-  "of": 228
+  "rank": 103,
+  "of": 242
  },
  "SASKEN": {
   "q": 6.1,
@@ -1520,8 +1520,8 @@
   "tailwind": "AI-native engineering and hyperscaler engagements (two new hyperscaler programmes disclosed Q1 FY27)",
   "risk": "Client concentration — top-5 customers 56% of revenue (52% a year ago)",
   "updated": "2026-09-04",
-  "rank": 113,
-  "of": 228
+  "rank": 117,
+  "of": 242
  },
  "RAMCOSYS": {
   "q": 6.2,
@@ -1542,8 +1542,8 @@
   "tailwind": "Global aviation fleet expansion and MRO backlog driving maintenance-software upgrades (US engine-MRO win, Ornge go-live Aug 2026)",
   "risk": "Revenue growth slow and lumpy — 5-yr sales CAGR 2%; Q1 FY27 revenue -7% QoQ with decision cycles lengthened by geopolitics",
   "updated": "2026-09-04",
-  "rank": 100,
-  "of": 228
+  "rank": 104,
+  "of": 242
  },
  "FRACTAL": {
   "q": 6.3,
@@ -1564,8 +1564,8 @@
   "tailwind": "Enterprise AI adoption boom — AI now core budget, partner-led deal flow (Databricks/OpenAI/Anthropic)",
   "risk": "Competition from McKinsey Analytics, Accenture AI, WNS Analytics and AI-native start-ups",
   "updated": "2026-09-04",
-  "rank": 91,
-  "of": 228
+  "rank": 93,
+  "of": 242
  },
  "LAXMIDENTL": {
   "q": 6.1,
@@ -1586,8 +1586,8 @@
   "tailwind": "India dental market growing 15%+ p.a.",
   "risk": "Small company — limited scale vs global dental players (Dentsply, Straumann)",
   "updated": "2026-09-04",
-  "rank": 114,
-  "of": 228
+  "rank": 118,
+  "of": 242
  },
  "QUESS": {
   "q": 6.2,
@@ -1608,8 +1608,8 @@
   "tailwind": "India formal employment growth (PF/ESIC registration) and Labour Codes favouring organised staffing",
   "risk": "Staffing is structurally low-margin (2.0% EBITDA) with heavy working capital",
   "updated": "2026-09-04",
-  "rank": 101,
-  "of": 228
+  "rank": 105,
+  "of": 242
  },
  "INGERRAND": {
   "q": 6.2,
@@ -1630,8 +1630,8 @@
   "tailwind": "India manufacturing PLI schemes",
   "risk": "Cyclicality in industrial capex (FY26 sales +4%, Q4 FY26 -7% YoY)",
   "updated": "2026-09-04",
-  "rank": 102,
-  "of": 228
+  "rank": 106,
+  "of": 242
  },
  "YATHARTH": {
   "q": 6.1,
@@ -1652,8 +1652,8 @@
   "tailwind": "NCR population growth and healthcare deficit",
   "risk": "Competition from Fortis, Max, Manipal in NCR",
   "updated": "2026-09-04",
-  "rank": 115,
-  "of": 228
+  "rank": 119,
+  "of": 242
  },
  "DIFFNKG": {
   "q": 6.2,
@@ -1674,8 +1674,8 @@
   "tailwind": "India industrial capex boom (cement +7-8%, steel output +8.3%, mining mechanisation, railways modernisation)",
   "risk": "Industrial capex is cyclical — ~70% of the heavy-engineering order book depends on new brownfield/greenfield projects",
   "updated": "2026-09-04",
-  "rank": 103,
-  "of": 228
+  "rank": 107,
+  "of": 242
  },
  "ABLBL": {
   "q": 6.2,
@@ -1696,8 +1696,8 @@
   "tailwind": "Premiumisation in western wear and occasion/formal consumption",
   "risk": "Discretionary slowdown hurting premium apparel demand",
   "updated": "2026-09-04",
-  "rank": 104,
-  "of": 228
+  "rank": 108,
+  "of": 242
  },
  "ORIENTHOT": {
   "q": 6.2,
@@ -1718,8 +1718,8 @@
   "tailwind": "Sustained domestic premium travel demand",
   "risk": "High regional concentration in South India",
   "updated": "2026-09-04",
-  "rank": 105,
-  "of": 228
+  "rank": 109,
+  "of": 242
  },
  "SUZLON": {
   "q": 6.1,
@@ -1740,8 +1740,8 @@
   "tailwind": "India peak power demand >270 GW and ~280 GW cumulative RE capacity pushing wind/FDRE adoption",
   "risk": "Earnings quality: FY26 CFO/PAT 38%, debtor days 137; receivables ₹5,890 Cr (Jun-26, down from ₹6,487 Cr) while inventory rose to ₹5,172 Cr; 1,257 MW erected but awaiting commissioning",
   "updated": "2026-09-04",
-  "rank": 116,
-  "of": 228
+  "rank": 120,
+  "of": 242
  },
  "TEGA": {
   "q": 6.0,
@@ -1762,8 +1762,8 @@
   "tailwind": "Global mining capex copper/lithium/iron ore for EV transition",
   "risk": "Currently -10% in portfolio",
   "updated": "2026-06-25",
-  "rank": 124,
-  "of": 228
+  "rank": 128,
+  "of": 242
  },
  "ASHIANA": {
   "q": 6.1,
@@ -1784,8 +1784,8 @@
   "tailwind": "India urbanization and housing deficit",
   "risk": "Real estate is capital-intensive and cyclical; completion-based revenue is lumpy (Q1 FY27 revenue -63%)",
   "updated": "2026-09-04",
-  "rank": 117,
-  "of": 228
+  "rank": 121,
+  "of": 242
  },
  "BOROSCI": {
   "q": 6.1,
@@ -1806,8 +1806,8 @@
   "tailwind": "India pharma lab infrastructure expansion (CDSCO compliance)",
   "risk": "Commoditised product — Chinese glassware competition",
   "updated": "2026-09-04",
-  "rank": 118,
-  "of": 228
+  "rank": 122,
+  "of": 242
  },
  "UNIVCABLES": {
   "q": 6.1,
@@ -1828,8 +1828,8 @@
   "tailwind": "India power grid expansion ₹9 Lakh Cr over 10 years",
   "risk": "Copper price volatility is pass-through but impacts working capital (debtor days 138, CFO/PAT 36% in FY26)",
   "updated": "2026-09-04",
-  "rank": 119,
-  "of": 228
+  "rank": 123,
+  "of": 242
  },
  "GULFOILLUB": {
   "q": 6.5,
@@ -1850,8 +1850,8 @@
   "tailwind": "India auto parc and CV/agri fleet growth driving lubricant demand; share gains at 2-3x industry",
   "risk": "EV transition — EVs use far less lubricant than ICE vehicles",
   "updated": "2026-09-04",
-  "rank": 76,
-  "of": 228
+  "rank": 77,
+  "of": 242
  },
  "GREAVESCOT": {
   "q": 5.9,
@@ -1872,8 +1872,8 @@
   "tailwind": "India EV 2-wheeler and 3-wheeler adoption: GEML volumes +101% YoY in Q1 FY27",
   "risk": "EV cash burn now funded by parent after GEML IPO withdrawal (₹331 Cr, Aug-2026)",
   "updated": "2026-09-04",
-  "rank": 130,
-  "of": 228
+  "rank": 134,
+  "of": 242
  },
  "GIPCL": {
   "q": 5.9,
@@ -1894,8 +1894,8 @@
   "tailwind": "Gujarat's rising power demand and GUVNL's need for contracted RE capacity",
   "risk": "Leverage ballooning: debt/EBITDA 6.7x FY26, 8.1x guided FY27",
   "updated": "2026-09-04",
-  "rank": 131,
-  "of": 228
+  "rank": 135,
+  "of": 242
  },
  "EMBDL": {
   "q": 5.7,
@@ -1916,8 +1916,8 @@
   "tailwind": "India premium residential upcycle in Bengaluru, MMR and NCR",
   "risk": "Promoter pledge still 64.9% of holding (Jun-26)",
   "updated": "2026-09-04",
-  "rank": 148,
-  "of": 228
+  "rank": 154,
+  "of": 242
  },
  "KAMDHENU": {
   "q": 6.1,
@@ -1938,8 +1938,8 @@
   "tailwind": "Housing and infrastructure demand driving TMT consumption",
   "risk": "Commodity-linked volatility in steel spreads (own-manufacturing segment is a price-taker)",
   "updated": "2026-09-04",
-  "rank": 120,
-  "of": 228
+  "rank": 124,
+  "of": 242
  },
  "ISGEC": {
   "q": 5.9,
@@ -1960,8 +1960,8 @@
   "tailwind": "India infrastructure capex",
   "risk": "Currently -14% in portfolio â€” price correction ongoing",
   "updated": "2026-06-25",
-  "rank": 132,
-  "of": 228
+  "rank": 136,
+  "of": 242
  },
  "SOUTHWEST": {
   "q": 6.3,
@@ -1982,8 +1982,8 @@
   "tailwind": "Record ₹761 Cr order book (Jul-26) — 3x FY26 revenue; mgmt guides 20%+ medium-term CAGR",
   "risk": "Two contracts (HZL ₹307 Cr, Reliance CBM ₹166 Cr) ≈60% of order book — client concentration",
   "updated": "2026-09-04",
-  "rank": 92,
-  "of": 228
+  "rank": 94,
+  "of": 242
  },
  "GALAPREC": {
   "q": 5.9,
@@ -2004,8 +2004,8 @@
   "tailwind": "Order bookings +40% YoY, order book ₹110 Cr (1 Jul 2026); 30-35% from new products",
   "risk": "Small company — customer concentration and 12-24 month approval cycles",
   "updated": "2026-09-04",
-  "rank": 133,
-  "of": 228
+  "rank": 137,
+  "of": 242
  },
  "MMP": {
   "q": 5.9,
@@ -2026,8 +2026,8 @@
   "tailwind": "India paint, AAC-block, mining-explosives and agrochemical demand for aluminium powder",
   "risk": "Aluminium (LME) price volatility with lagged pass-through — OPM only 8-9%",
   "updated": "2026-09-04",
-  "rank": 134,
-  "of": 228
+  "rank": 138,
+  "of": 242
  },
  "WOCKPHARMA": {
   "q": 6.4,
@@ -2048,8 +2048,8 @@
   "tailwind": "Zaynich US FDA approval (30 May 2026) and India launch; EU/EM filings within 18-24 months",
   "risk": "Clinical, regulatory and market-adoption risk in novel assets; US Zaynich launch costs and slow hospital uptake",
   "updated": "2026-09-04",
-  "rank": 82,
-  "of": 228
+  "rank": 84,
+  "of": 242
  },
  "INCAP": {
   "q": 4.5,
@@ -2070,8 +2070,8 @@
   "tailwind": "India electronics manufacturing push (PLI/ECMS) and import substitution in passive components",
   "risk": "Very small company — limited scale (TTM revenue ₹27 Cr, market cap ~₹44 Cr; BSE-only, illiquid)",
   "updated": "2026-09-04",
-  "rank": 219,
-  "of": 228
+  "rank": 230,
+  "of": 242
  },
  "HEG": {
   "q": 5.9,
@@ -2092,8 +2092,8 @@
   "tailwind": "EAF steelmaking transition (28% → 41% by 2030); ~60-71 MT new EAF capacity FY27-FY29 (OECD/mgmt, 22-Jul-2026 call)",
   "risk": "Electrode prices under pressure vs rising needle coke costs (needle coke +$200-300/t, hits P&L with 3-5-month lag)",
   "updated": "2026-09-04",
-  "rank": 135,
-  "of": 228
+  "rank": 139,
+  "of": 242
  },
  "NIFTYBEES": {
   "q": 5.8,
@@ -2114,8 +2114,8 @@
   "tailwind": "India equity market penetration growing",
   "risk": "Market-wide correction impacts NAV directly",
   "updated": "2026-06-25",
-  "rank": 143,
-  "of": 228
+  "rank": 147,
+  "of": 242
  },
  "SALZERELEC": {
   "q": 5.2,
@@ -2136,8 +2136,8 @@
   "tailwind": "India industrial capex and building-electricals demand; switchgear utilisation up to 80-85%",
   "risk": "Margin collapse: Q1 FY27 EBITDA 6%, PAT -52%; FY27 EBITDA margin guidance cut from 10% to 8-8.5% (10-Aug-2026)",
   "updated": "2026-09-04",
-  "rank": 199,
-  "of": 228
+  "rank": 208,
+  "of": 242
  },
  "MENONBE": {
   "q": 6.2,
@@ -2158,8 +2158,8 @@
   "tailwind": "India engine production growth (tractors, CV/LCV, gensets) with bimetal utilisation at ~80%",
   "risk": "ICE-to-EV transition is a long-term existential risk for engine bearings",
   "updated": "2026-09-04",
-  "rank": 106,
-  "of": 228
+  "rank": 110,
+  "of": 242
  },
  "GRAPHITE": {
   "q": 5.8,
@@ -2180,8 +2180,8 @@
   "tailwind": "EAF steelmaking transition and green-steel decarbonisation (India crude steel +7.5% YoY in 6M-2026)",
   "risk": "Electrode price cycles are volatile — Q4 FY26 operating loss ₹139 Cr and FY26 PAT -63%",
   "updated": "2026-09-04",
-  "rank": 144,
-  "of": 228
+  "rank": 148,
+  "of": 242
  },
  "REDINGTON": {
   "q": 5.9,
@@ -2202,8 +2202,8 @@
   "tailwind": "Device refresh and enterprise IT spending",
   "risk": "Thin structural gross margins typical of distribution",
   "updated": "2026-09-04",
-  "rank": 136,
-  "of": 228
+  "rank": 140,
+  "of": 242
  },
  "DEEDEV": {
   "q": 5.9,
@@ -2224,8 +2224,8 @@
   "tailwind": "India refinery and petrochemical capex cycle",
   "risk": "Project-based lumpy revenue",
   "updated": "2026-09-04",
-  "rank": 137,
-  "of": 228
+  "rank": 141,
+  "of": 242
  },
  "WELCORP": {
   "q": 6.3,
@@ -2246,8 +2246,8 @@
   "tailwind": "US LNG-export and AI-data-centre power pipeline demand (US booked through FY28; FY29 talks started)",
   "risk": "Steel price volatility compresses margins",
   "updated": "2026-09-04",
-  "rank": 93,
-  "of": 228
+  "rank": 95,
+  "of": 242
  },
  "LATENTVIEW": {
   "q": 5.3,
@@ -2268,8 +2268,8 @@
   "tailwind": "Enterprise AI/data spending boom (USD 26 Mn pipeline; 15+ AI-led opportunities)",
   "risk": "Growth moderation: FY27 revenue guide cut to ~12% (03-Aug-2026) after client-specific challenges; Q1 FY27 USD revenue -3.5% QoQ",
   "updated": "2026-09-04",
-  "rank": 189,
-  "of": 228
+  "rank": 197,
+  "of": 242
  },
  "SCI": {
   "q": 6.0,
@@ -2290,8 +2290,8 @@
   "tailwind": "India crude import growth and energy-security push for Indian-flagged tonnage (Iran conflict/Hormuz, 2026)",
   "risk": "PSU inefficiency — lower through-cycle margins vs GESHIP; Government-directed ₹1 lakh Cr fleet plan may dilute returns",
   "updated": "2026-09-04",
-  "rank": 125,
-  "of": 228
+  "rank": 129,
+  "of": 242
  },
  "INDGN": {
   "q": 5.8,
@@ -2312,8 +2312,8 @@
   "tailwind": "Global pharma outsourcing of commercial and medical operations; top-20 pharma growing 10-12%",
   "risk": "Revenue concentration: top-20 accounts ~67% and North America ~75% of revenue; US drug-pricing/policy shifts",
   "updated": "2026-09-04",
-  "rank": 145,
-  "of": 228
+  "rank": 149,
+  "of": 242
  },
  "SHREEJISPG": {
   "q": 5.4,
@@ -2334,8 +2334,8 @@
   "tailwind": "Non-major port and coastal shipping push (Sagarmala, Gujarat Maritime Board) shifting bulk cargo to lighterage/coastal routes",
   "risk": "Segal Ships admiralty suit: five vessels ordered arrested 24 Dec 2025, security fixed ₹132 Cr, plaintiff's revised claim ₹629 Cr (~80% of net worth) with no provision (14 Aug 2026)",
   "updated": "2026-09-04",
-  "rank": 177,
-  "of": 228
+  "rank": 185,
+  "of": 242
  },
  "PTC": {
   "q": 5.7,
@@ -2356,8 +2356,8 @@
   "tailwind": "India renewable energy capacity growth creating more power to trade and balance",
   "risk": "Trading margins are thin and regulatory-capped (3.35 paise/unit) and exchange-led volumes carry lower margins",
   "updated": "2026-09-04",
-  "rank": 149,
-  "of": 228
+  "rank": 155,
+  "of": 242
  },
  "ECOSMOBLTY": {
   "q": 5.7,
@@ -2378,8 +2378,8 @@
   "tailwind": "GCC/IT/ITeS expansion driving employee-transport outsourcing (20 new cities added in Q1 FY27)",
   "risk": "Competitive pricing pressure, especially in ETS — FY27 EBITDA margin guide cut to ~10% from 11–13% (12-Aug-2026)",
   "updated": "2026-09-04",
-  "rank": 150,
-  "of": 228
+  "rank": 156,
+  "of": 242
  },
  "AEROENTER": {
   "q": 5.7,
@@ -2400,8 +2400,8 @@
   "tailwind": "India MRO hub development (tax change 2024)",
   "risk": "Very small company",
   "updated": "2026-06-25",
-  "rank": 151,
-  "of": 228
+  "rank": 157,
+  "of": 242
  },
  "SHK": {
   "q": 5.7,
@@ -2422,8 +2422,8 @@
   "tailwind": "India FMCG growth driving fragrance demand",
   "risk": "Competition from Givaudan, IFF, Symrise (global giants)",
   "updated": "2026-06-25",
-  "rank": 152,
-  "of": 228
+  "rank": 158,
+  "of": 242
  },
  "PFC": {
   "q": 5.6,
@@ -2444,8 +2444,8 @@
   "tailwind": "₹11.21 Lakh Cr India infra budget FY27",
   "risk": "DISCOM credit quality structurally weak",
   "updated": "2026-09-04",
-  "rank": 160,
-  "of": 228
+  "rank": 167,
+  "of": 242
  },
  "SJVN": {
   "q": 5.6,
@@ -2466,8 +2466,8 @@
   "tailwind": "India renewable capacity mandate",
   "risk": "Execution delays on large hydro (environmental clearances); Buxar Unit-2 missed Jan-2026 target",
   "updated": "2026-09-04",
-  "rank": 161,
-  "of": 228
+  "rank": 168,
+  "of": 242
  },
  "VSTTILLERS": {
   "q": 5.7,
@@ -2488,8 +2488,8 @@
   "tailwind": "India small-farm mechanisation — 86% of farms below 2 hectares",
   "risk": "Monsoon and state-subsidy dependence; Jul-Aug 2026 volumes fell YoY",
   "updated": "2026-09-04",
-  "rank": 153,
-  "of": 228
+  "rank": 159,
+  "of": 242
  },
  "ARIS": {
   "q": 5.6,
@@ -2510,8 +2510,8 @@
   "tailwind": "Pending verification",
   "risk": "Ticker needs verification",
   "updated": "2026-06-25",
-  "rank": 162,
-  "of": 228
+  "rank": 169,
+  "of": 242
  },
  "UNIECOM": {
   "q": 5.7,
@@ -2532,8 +2532,8 @@
   "tailwind": "India e-commerce and quick-commerce seller growth",
   "risk": "Margin compression from front-loaded investments and ESOP cost (Q1 FY27 OPM 10.6% vs 18.7%)",
   "updated": "2026-09-04",
-  "rank": 154,
-  "of": 228
+  "rank": 160,
+  "of": 242
  },
  "NLCINDIA": {
   "q": 5.6,
@@ -2554,8 +2554,8 @@
   "tailwind": "India power demand growth 8-10% p.a. with Ghatampur 1,980 MW now fully operational (COD 13-Jun-2026)",
   "risk": "Lignite is polluting — regulatory/transition risk; thermal capacity still being expanded",
   "updated": "2026-09-04",
-  "rank": 163,
-  "of": 228
+  "rank": 170,
+  "of": 242
  },
  "MOSCHIP": {
   "q": 5.1,
@@ -2576,8 +2576,8 @@
   "tailwind": "India Semiconductor Mission (₹76,000 Cr ISM 1.0; ISM 2.0 follow-on) and DLI scheme support for domestic chip design",
   "risk": "Fabless, milestone-based turnkey ASIC model makes revenue lumpy — Q1 FY27 revenue -14% YoY, PAT -78%",
   "updated": "2026-09-04",
-  "rank": 205,
-  "of": 228
+  "rank": 215,
+  "of": 242
  },
  "INTERARCH": {
   "q": 5.7,
@@ -2598,8 +2598,8 @@
   "tailwind": "India e-commerce/logistics warehousing boom (Amazon, Flipkart, Meesho)",
   "risk": "Steel price spikes and labour inflation on fixed-price contracts",
   "updated": "2026-09-04",
-  "rank": 155,
-  "of": 228
+  "rank": 161,
+  "of": 242
  },
  "ASALCBR": {
   "q": 5.5,
@@ -2620,8 +2620,8 @@
   "tailwind": "India paint market growth (Asian Paints, Berger)",
   "risk": "Copper raw material price volatility",
   "updated": "2026-06-25",
-  "rank": 166,
-  "of": 228
+  "rank": 173,
+  "of": 242
  },
  "BOROLTD": {
   "q": 5.2,
@@ -2642,8 +2642,8 @@
   "tailwind": "Premium kitchenware and home-use formalisation",
   "risk": "Energy and furnace-cost volatility",
   "updated": "2026-09-04",
-  "rank": 200,
-  "of": 228
+  "rank": 209,
+  "of": 242
  },
  "CLEANMAX": {
   "q": 5.8,
@@ -2664,8 +2664,8 @@
   "tailwind": "Hyperscaler / data-centre PPA demand (Data & AI ~42% of contracted capacity)",
   "risk": "High leverage: net debt ₹11,809 Cr, 4.76x net debt/EBITDA (Jun-26)",
   "updated": "2026-09-04",
-  "rank": 146,
-  "of": 228
+  "rank": 150,
+  "of": 242
  },
  "INDNIPPON": {
   "q": 5.5,
@@ -2686,8 +2686,8 @@
   "tailwind": "India 2-wheeler industry growth (EV transition slow in entry-level segment)",
   "risk": "2-wheeler ICE to EV transition is the key long-term risk",
   "updated": "2026-06-25",
-  "rank": 167,
-  "of": 228
+  "rank": 174,
+  "of": 242
  },
  "EXPLEOSOL": {
   "q": 5.5,
@@ -2708,8 +2708,8 @@
   "tailwind": "EV software validation demand explosion (AUTOSAR, ISO 26262)",
   "risk": "Currently -9% in portfolio",
   "updated": "2026-06-25",
-  "rank": 168,
-  "of": 228
+  "rank": 175,
+  "of": 242
  },
  "GLOBUSSPR": {
   "q": 5.5,
@@ -2730,8 +2730,8 @@
   "tailwind": "India alcohol market growing 8% p.a.",
   "risk": "State alcohol policy changes directly impact revenue",
   "updated": "2026-06-25",
-  "rank": 169,
-  "of": 228
+  "rank": 176,
+  "of": 242
  },
  "TRIVENI": {
   "q": 5.5,
@@ -2752,8 +2752,8 @@
   "tailwind": "Ethanol blending — OMC procurement guided ~1,300 Cr litres for ESY 2026-27 (Q1 FY27 call)",
   "risk": "Sugar is a highly regulated commodity — stock limits (Aug–Nov 2026), price controls, SAP",
   "updated": "2026-09-04",
-  "rank": 170,
-  "of": 228
+  "rank": 177,
+  "of": 242
  },
  "URBANCO": {
   "q": 5.5,
@@ -2774,8 +2774,8 @@
   "tailwind": "India urban middle class home services demand (40%+ underutilised market); Tier-2 NTV +36% YoY in Q1 FY27",
   "risk": "Valuation and loss profile: ₹177 vs ₹103 IPO price, ~12.8x book, PAT -₹92 Cr in Q1 FY27; sell-side (Ambit) Sell rating on valuation",
   "updated": "2026-09-04",
-  "rank": 171,
-  "of": 228
+  "rank": 178,
+  "of": 242
  },
  "NIITLTD": {
   "q": 5.4,
@@ -2796,8 +2796,8 @@
   "tailwind": "India IT skills demand growing with digital transformation",
   "risk": "Competition from Coursera, UpGrad, Great Learning in online learning",
   "updated": "2026-06-25",
-  "rank": 178,
-  "of": 228
+  "rank": 186,
+  "of": 242
  },
  "MAFANG": {
   "q": 5.4,
@@ -2818,8 +2818,8 @@
   "tailwind": "AI, cloud and platform-led earnings growth in underlying US tech leaders",
   "risk": "Concentration and volatility in a small set of US growth stocks",
   "updated": "2026-06-25",
-  "rank": 179,
-  "of": 228
+  "rank": 187,
+  "of": 242
  },
  "MON100": {
   "q": 5.4,
@@ -2840,8 +2840,8 @@
   "tailwind": "Long-duration secular growth in technology, software and semis",
   "risk": "High concentration in US growth and tech factors",
   "updated": "2026-06-25",
-  "rank": 180,
-  "of": 228
+  "rank": 188,
+  "of": 242
  },
  "FREDUN": {
   "q": 5.5,
@@ -2862,8 +2862,8 @@
   "tailwind": "Emerging-market (Africa/SE Asia/CIS) branded-generic demand",
   "risk": "Small company — geographic/regulatory concentration in EM export markets",
   "updated": "2026-09-04",
-  "rank": 172,
-  "of": 228
+  "rank": 179,
+  "of": 242
  },
  "ORIENTCER": {
   "q": 5.4,
@@ -2884,8 +2884,8 @@
   "tailwind": "India housing construction boom driving tile demand",
   "risk": "Intense competition from Kajaria, Asian Granito, Italian imports",
   "updated": "2026-06-25",
-  "rank": 181,
-  "of": 228
+  "rank": 189,
+  "of": 242
  },
  "FMGOETZE": {
   "q": 5.4,
@@ -2906,8 +2906,8 @@
   "tailwind": "India commercial vehicle production growth",
   "risk": "ICE-to-EV transition is long-term existential risk on pistons",
   "updated": "2026-06-25",
-  "rank": 182,
-  "of": 228
+  "rank": 190,
+  "of": 242
  },
  "AVANTEL": {
   "q": 5.4,
@@ -2928,8 +2928,8 @@
   "tailwind": "India Navy modernisation (75 ships by 2047) and Coast Guard fleet expansion",
   "risk": "Very small company — single order delay impacts revenues sharply",
   "updated": "2026-09-04",
-  "rank": 183,
-  "of": 228
+  "rank": 191,
+  "of": 242
  },
  "EIMCOELECO": {
   "q": 5.2,
@@ -2950,8 +2950,8 @@
   "tailwind": "Coal India underground mechanisation push (mass-production technology, continuous miners)",
   "risk": "CIL/SCCL are essentially the only large customers — monopsony risk",
   "updated": "2026-09-04",
-  "rank": 201,
-  "of": 228
+  "rank": 210,
+  "of": 242
  },
  "ANURAS": {
   "q": 5.3,
@@ -2972,8 +2972,8 @@
   "tailwind": "China+1 sourcing of agro/pharma intermediates by global innovators",
   "risk": "Leverage: borrowings ₹1,867 Cr (Mar-26), CRISIL A+ on Watch Developing since 3-Jun-2026",
   "updated": "2026-09-04",
-  "rank": 190,
-  "of": 228
+  "rank": 198,
+  "of": 242
  },
  "BBL": {
   "q": 5.0,
@@ -2994,8 +2994,8 @@
   "tailwind": "India power grid and transmission capex (PGCIL, state utilities, ISTS) — order book ₹2,133 Cr",
   "risk": "Competition from ABB, Siemens, Hitachi Energy and focused transformer makers limits pricing power",
   "updated": "2026-09-04",
-  "rank": 208,
-  "of": 228
+  "rank": 219,
+  "of": 242
  },
  "PITTIENG": {
   "q": 5.4,
@@ -3016,8 +3016,8 @@
   "tailwind": "India Railways traction motor demand (locomotive electrification, Vande Bharat, metro)",
   "risk": "Leverage and capital intensity: borrowings ₹811 Cr, FCF ~₹2 Cr, ROCE down to 15%",
   "updated": "2026-09-04",
-  "rank": 184,
-  "of": 228
+  "rank": 192,
+  "of": 242
  },
  "CAPACITE": {
   "q": 5.3,
@@ -3038,8 +3038,8 @@
   "tailwind": "India real estate boom — residential under-supply",
   "risk": "Currently -19% in portfolio",
   "updated": "2026-06-25",
-  "rank": 191,
-  "of": 228
+  "rank": 199,
+  "of": 242
  },
  "TVSELECT": {
   "q": 4.9,
@@ -3060,8 +3060,8 @@
   "tailwind": "India digital payments and retail formalisation sustaining POS/printer replacement demand",
   "risk": "Loss-making again: Q1 FY27 net loss ₹6.6 Cr with both segments in operating loss",
   "updated": "2026-09-04",
-  "rank": 210,
-  "of": 228
+  "rank": 221,
+  "of": 242
  },
  "GMDCLTD": {
   "q": 5.2,
@@ -3082,8 +3082,8 @@
   "tailwind": "India critical mineral push (rare earths via IREL MoU 31 Jul 2026, lithium/copper exploration)",
   "risk": "Lignite is a polluting fuel — environmental and sunset risk",
   "updated": "2026-09-04",
-  "rank": 202,
-  "of": 228
+  "rank": 211,
+  "of": 242
  },
  "LANDMARK": {
   "q": 5.3,
@@ -3104,8 +3104,8 @@
   "tailwind": "India luxury/premium car demand — Mercedes H1 CY26 sales 9,786 units (+9%), ASP rising to ₹79 lakh",
   "risk": "High leverage — borrowings ₹876 Cr (Mar-26) vs equity ₹585 Cr; low interest coverage",
   "updated": "2026-09-04",
-  "rank": 192,
-  "of": 228
+  "rank": 200,
+  "of": 242
  },
  "WHIRLPOOL": {
   "q": 4.9,
@@ -3126,8 +3126,8 @@
   "tailwind": "India appliance penetration — washing machine penetration <30% vs 90%+ in US",
   "risk": "Further parent sell-down to ~20% target (39.76% now) — supply overhang",
   "updated": "2026-09-04",
-  "rank": 211,
-  "of": 228
+  "rank": 222,
+  "of": 242
  },
  "RUSTOMJEE": {
   "q": 5.3,
@@ -3148,8 +3148,8 @@
   "tailwind": "Mumbai luxury and premium residential demand from UHNW/NRI buyers",
   "risk": "Launch-timing dependence: Q1 FY27 pre-sales -42% YoY with no launches",
   "updated": "2026-09-04",
-  "rank": 193,
-  "of": 228
+  "rank": 201,
+  "of": 242
  },
  "TOTEM": {
   "q": 5.2,
@@ -3170,8 +3170,8 @@
   "tailwind": "BSNL 4G/5G national rollout",
   "risk": "Currently -20% in portfolio",
   "updated": "2026-06-25",
-  "rank": 203,
-  "of": 228
+  "rank": 212,
+  "of": 242
  },
  "CYIENTDLM": {
   "q": 5.3,
@@ -3192,8 +3192,8 @@
   "tailwind": "India defence indigenisation (70% domestic procurement target) and LCA Tejas/helicopter production ramp",
   "risk": "EMS positioning vs Kaynes/Syrma/Dixon — scale and margin gap (ROE 7.5%, OPM ~10%)",
   "updated": "2026-09-04",
-  "rank": 194,
-  "of": 228
+  "rank": 202,
+  "of": 242
  },
  "SHANKARA": {
   "q": 4.2,
@@ -3214,8 +3214,8 @@
   "tailwind": "India housing construction boom",
   "risk": "Razor-thin margins — FY26 OPM 1.8%, Q1 FY27 1.7%; steel price volatility swings results to losses",
   "updated": "2026-09-04",
-  "rank": 225,
-  "of": 228
+  "rank": 237,
+  "of": 242
  },
  "IFGLEXPOR": {
   "q": 5.0,
@@ -3236,8 +3236,8 @@
   "tailwind": "Pending analysis",
   "risk": "Pending analysis",
   "updated": "2026-06-25",
-  "rank": 209,
-  "of": 228
+  "rank": 220,
+  "of": 242
  },
  "TREL": {
   "q": 4.9,
@@ -3258,8 +3258,8 @@
   "tailwind": "Grade-A warehousing and ICD/PFT demand from India manufacturing and e-commerce logistics",
   "risk": "Tenant concentration on Allcargo group entities (related-party rentals)",
   "updated": "2026-09-04",
-  "rank": 212,
-  "of": 228
+  "rank": 223,
+  "of": 242
  },
  "STALLION": {
   "q": 5.4,
@@ -3280,8 +3280,8 @@
   "tailwind": "India room-AC market growing 15%+ p.a. (heat-wave driven) lifting R32/R410A volumes",
   "risk": "Distribution business — low margin by nature (FY26 OPM 13%); working-capital heavy (inventory ~134 days)",
   "updated": "2026-09-04",
-  "rank": 185,
-  "of": 228
+  "rank": 193,
+  "of": 242
  },
  "RAYMOND": {
   "q": 5.3,
@@ -3302,8 +3302,8 @@
   "tailwind": "Global aero-engine backlog (16,000+ aircraft) and China+1 sourcing — India aero-components market ~$1.5 bn to $4 bn in four years",
   "risk": "Execution risk on ₹1,000 Cr five-year capex and acquisition-led growth (₹248 Cr of warrant proceeds earmarked for M&A; further fund-raise under consideration 8-Sep-26)",
   "updated": "2026-09-04",
-  "rank": 195,
-  "of": 228
+  "rank": 203,
+  "of": 242
  },
  "SCODATUBES": {
   "q": 4.8,
@@ -3324,8 +3324,8 @@
   "tailwind": "Export ramp: exports +81.5% YoY to 46.6% of Q1 FY27 revenue across Europe/Americas",
   "risk": "Working-capital absorption: FY26 CFO -₹14 Cr, inventory days 217, debtor days 97, cash conversion cycle 211 days",
   "updated": "2026-09-04",
-  "rank": 213,
-  "of": 228
+  "rank": 224,
+  "of": 242
  },
  "RIR": {
   "q": 4.7,
@@ -3346,8 +3346,8 @@
   "tailwind": "India semiconductor mission / Odisha state subsidy support for SiC epitaxy (₹58 Cr received)",
   "risk": "₹618 Cr Odisha capex (Phase 2 ~₹400 Cr unfunded) vs ₹91 Cr revenue and ₹139 Cr net worth - funding, dilution and execution risk",
   "updated": "2026-09-04",
-  "rank": 216,
-  "of": 228
+  "rank": 227,
+  "of": 242
  },
  "OMINFRAL": {
   "q": 4.6,
@@ -3368,8 +3368,8 @@
   "tailwind": "India water and hydro infrastructure (PMKSY-AIBP dam projects)",
   "risk": "Currently -31% in portfolio — significant losses",
   "updated": "2026-06-25",
-  "rank": 217,
-  "of": 228
+  "rank": 228,
+  "of": 242
  },
  "HLEGLAS": {
   "q": 4.5,
@@ -3390,8 +3390,8 @@
   "tailwind": "India specialty chemical / CDMO / pharma capex revival (China+1, PLI); MD cites deferred projects moving to finalisation (10 Aug 2026)",
   "risk": "Q1 FY27 (Jun-26) EBITDA margin 7.5% vs 14.0% and PAT ₹2.1 Cr (-88.5%); FY26 margin 11.0% vs the 16% guided — two years of margin misses",
   "updated": "2026-09-04",
-  "rank": 220,
-  "of": 228
+  "rank": 231,
+  "of": 242
  },
  "JYOTICNC": {
   "q": 5.4,
@@ -3412,8 +3412,8 @@
   "tailwind": "India defence & aerospace indigenisation (A&D 38% of order book)",
   "risk": "Huron (France) export-control investigation and licence delays (~₹100 Cr revenue deferred)",
   "updated": "2026-09-04",
-  "rank": 186,
-  "of": 228
+  "rank": 194,
+  "of": 242
  },
  "LAKSELEC": {
   "q": 4.5,
@@ -3434,8 +3434,8 @@
   "tailwind": "Recovery in textile-machinery (spinning) capex via LMW",
   "risk": "Heavy revenue concentration on LMW / the textile cycle",
   "updated": "2026-09-04",
-  "rank": 221,
-  "of": 228
+  "rank": 232,
+  "of": 242
  },
  "KSB": {
   "q": 5.5,
@@ -3456,8 +3456,8 @@
   "tailwind": "India nuclear build-out; ₹1,235 Cr nuclear order book",
   "risk": "Margin pressure: OPM 8-12% in H1 CY26 vs 14% a year ago",
   "updated": "2026-09-04",
-  "rank": 173,
-  "of": 228
+  "rank": 180,
+  "of": 242
  },
  "SGIL": {
   "q": 3.6,
@@ -3478,8 +3478,8 @@
   "tailwind": "India wind capacity projected to rise from 51 GW (2026) to 107 GW by 2030 (GWEC Global Wind Report 2026); global 2025 installs 164.6 GW",
   "risk": "Q1 FY27 (13 Aug 2026) net loss ₹10.1 Cr: PBDIT margin 7.0% vs 15.4%, revenue -11% as production outpaced dispatches; inventory up to ₹82.5 Cr from ₹62.7 Cr",
   "updated": "2026-09-04",
-  "rank": 228,
-  "of": 228
+  "rank": 241,
+  "of": 242
  },
  "VASCONEQ": {
   "q": 3.8,
@@ -3500,8 +3500,8 @@
   "tailwind": "Pune real estate growth",
   "risk": "Currently -50% in portfolio — significant losses",
   "updated": "2026-06-25",
-  "rank": 226,
-  "of": 228
+  "rank": 239,
+  "of": 242
  },
  "WENDT": {
   "q": 3.8,
@@ -3522,8 +3522,8 @@
   "tailwind": "India aerospace & defence indigenisation (HAL, BrahMos, GTRE supply chains) needing qualified precision grinding",
   "risk": "Loss of the 3M/Wendt GmbH technology partner (OFS exit 15-16 May 2025); FY26 OPM halved to 13.6% from 23.4% on competition, OEM discounts and weaker export mix (ICRA 9 Jun 2026)",
   "updated": "2026-09-04",
-  "rank": 227,
-  "of": 228
+  "rank": 240,
+  "of": 242
  },
  "BEL": {
   "q": 8.0,
@@ -3545,7 +3545,7 @@
   "risk": "Order lumpiness (QRSAM approval timing) and PSU pricing oversight.",
   "updated": "2026-09-04",
   "rank": 10,
-  "of": 228
+  "of": 242
  },
  "IKS": {
   "q": 7.4,
@@ -3567,7 +3567,7 @@
   "risk": "Acquisition leverage & integration / US policy risk.",
   "updated": "2026-09-04",
   "rank": 20,
-  "of": 228
+  "of": 242
  },
  "IONEXCHANG": {
   "q": 6.0,
@@ -3588,8 +3588,8 @@
   "tailwind": "India water infra, ZLD & reuse mandates.",
   "risk": "Margin collapse, cash burn and governance watch.",
   "updated": "2026-09-04",
-  "rank": 126,
-  "of": 228
+  "rank": 130,
+  "of": 242
  },
  "INVPRECQ": {
   "q": 6.1,
@@ -3610,8 +3610,8 @@
   "tailwind": "Aerospace & defence import substitution.",
   "risk": "Working-capital intensity & small size.",
   "updated": "2026-09-04",
-  "rank": 121,
-  "of": 228
+  "rank": 125,
+  "of": 242
  },
  "VIPULORG": {
   "q": 5.6,
@@ -3632,8 +3632,8 @@
   "tailwind": "China+1 specialty-chemicals shift.",
   "risk": "Raw-material volatility & ramp risk.",
   "updated": "2026-09-04",
-  "rank": 164,
-  "of": 228
+  "rank": 171,
+  "of": 242
  },
  "RATNAVEER": {
   "q": 5.5,
@@ -3654,8 +3654,8 @@
   "tailwind": "Stainless demand & CCL localisation (ECMS/PLI).",
   "risk": "Dilution, cash burn and CCL execution risk.",
   "updated": "2026-09-04",
-  "rank": 174,
-  "of": 228
+  "rank": 181,
+  "of": 242
  },
  "INOXWIND": {
   "q": 5.3,
@@ -3676,8 +3676,8 @@
   "tailwind": "India wind additions 8-10 GW/yr; ALMM favours indigenised OEMs",
   "risk": "Execution/guidance credibility & working capital (debtor days 353, FY26 CFO -₹598 Cr)",
   "updated": "2026-09-04",
-  "rank": 196,
-  "of": 228
+  "rank": 204,
+  "of": 242
  },
  "LOKESHMACH": {
   "q": 5.1,
@@ -3698,8 +3698,8 @@
   "tailwind": "Defence localisation & CNC import substitution.",
   "risk": "High debt, weak returns, working capital.",
   "updated": "2026-09-04",
-  "rank": 206,
-  "of": 228
+  "rank": 216,
+  "of": 242
  },
  "AVTNPL": {
   "q": 6.2,
@@ -3720,8 +3720,8 @@
   "tailwind": "Natural/clean-label ingredient demand",
   "risk": "Crop-yield & FX volatility",
   "updated": "2026-09-04",
-  "rank": 107,
-  "of": 228
+  "rank": 111,
+  "of": 242
  },
  "BEPL": {
   "q": 5.7,
@@ -3742,8 +3742,8 @@
   "tailwind": "Engineering-plastics import substitution",
   "risk": "ABS-styrene spread cyclicality",
   "updated": "2026-09-04",
-  "rank": 156,
-  "of": 228
+  "rank": 162,
+  "of": 242
  },
  "CENTENKA": {
   "q": 5.2,
@@ -3764,8 +3764,8 @@
   "tailwind": "Technical-yarn diversification",
   "risk": "Commoditisation & imports",
   "updated": "2026-09-04",
-  "rank": 204,
-  "of": 228
+  "rank": 213,
+  "of": 242
  },
  "CYIENT": {
   "q": 6.4,
@@ -3786,8 +3786,8 @@
   "tailwind": "Global ER&D outsourcing ($80-100 bn market) and lifecycle-engineering/MRO shift ('Nothing Less' strategy, Investor Day 25 Aug 2026)",
   "risk": "DET growth stalled: cc revenue -0.5% QoQ / -0.9% YoY in Q1 FY27; mid-single-digit FY27 growth aim now 'very hard' (23 Jul 2026)",
   "updated": "2026-09-04",
-  "rank": 83,
-  "of": 228
+  "rank": 85,
+  "of": 242
  },
  "ELECON": {
   "q": 6.8,
@@ -3808,8 +3808,8 @@
   "tailwind": "Industrial capex + aftermarket",
   "risk": "Capex-cycle cyclicality",
   "updated": "2026-09-04",
-  "rank": 61,
-  "of": 228
+  "rank": 62,
+  "of": 242
  },
  "EPIGRAL": {
   "q": 6.8,
@@ -3830,8 +3830,8 @@
   "tailwind": "CPVC/ECH import substitution",
   "risk": "Chlor-alkali price cyclicality",
   "updated": "2026-09-04",
-  "rank": 62,
-  "of": 228
+  "rank": 63,
+  "of": 242
  },
  "GPPL": {
   "q": 6.7,
@@ -3852,8 +3852,8 @@
   "tailwind": "Concession extension + EXIM/DFC",
   "risk": "Concession terms & volume competition",
   "updated": "2026-09-04",
-  "rank": 69,
-  "of": 228
+  "rank": 70,
+  "of": 242
  },
  "LCL": {
   "q": 6.8,
@@ -3874,8 +3874,8 @@
   "tailwind": "Global packaging machinery demand",
   "risk": "Capex cyclicality (newly listed)",
   "updated": "2026-09-04",
-  "rank": 63,
-  "of": 228
+  "rank": 64,
+  "of": 242
  },
  "RAMRAT": {
   "q": 5.9,
@@ -3896,8 +3896,8 @@
   "tailwind": "Electrification, transformer and motor demand (Q1 FY27 winding-wire revenue +64% YoY)",
   "risk": "Thin conversion margins (OPM 4.8%) with copper pass-through; interest cost doubled to ₹32 Cr/quarter",
   "updated": "2026-09-04",
-  "rank": 138,
-  "of": 228
+  "rank": 142,
+  "of": 242
  },
  "RATNAMANI": {
   "q": 7.4,
@@ -3919,7 +3919,7 @@
   "risk": "Order lumpiness & metal prices",
   "updated": "2026-09-04",
   "rank": 21,
-  "of": 228
+  "of": 242
  },
  "RSYSTEMS": {
   "q": 6.5,
@@ -3940,8 +3940,8 @@
   "tailwind": "Product-engineering outsourcing",
   "risk": "Scale & client concentration",
   "updated": "2026-09-04",
-  "rank": 77,
-  "of": 228
+  "rank": 78,
+  "of": 242
  },
  "SIMPLEXCAS": {
   "q": 4.5,
@@ -3962,8 +3962,8 @@
   "tailwind": "Railway cast/fabricated bogie entry (200 bogies/month target; FY28 rail revenue >₹100 Cr guided)",
   "risk": "Sub-scale, historically volatile profitability (losses FY19/FY20/FY23)",
   "updated": "2026-09-04",
-  "rank": 222,
-  "of": 228
+  "rank": 233,
+  "of": 242
  },
  "TIMETECHNO": {
   "q": 6.2,
@@ -3984,8 +3984,8 @@
   "tailwind": "Composite cylinder/cascade adoption: HPCL 1,40,000-cylinder LPG order, ₹87.53 Cr PSU CNG-cascade order (31 Aug 2026), hydrogen Type-III/IV approvals",
   "risk": "Polymer (HDPE) price volatility: +25-30% spike in Mar-26 (West Asia conflict) cut Q1 FY27 OPM to 13% from 14%",
   "updated": "2026-09-04",
-  "rank": 108,
-  "of": 228
+  "rank": 112,
+  "of": 242
  },
  "TMCV": {
   "q": 7.3,
@@ -4007,7 +4007,7 @@
   "risk": "Deep CV-demand cyclicality",
   "updated": "2026-09-04",
   "rank": 29,
-  "of": 228
+  "of": 242
  },
  "ZENSARTECH": {
   "q": 6.3,
@@ -4028,8 +4028,8 @@
   "tailwind": "AI-led modernisation demand (largest-ever BFSI deal ramping through Q3-Q4 FY27)",
   "risk": "Discretionary-spend & macro sensitivity (FY26 cc growth only 1.7%)",
   "updated": "2026-09-04",
-  "rank": 94,
-  "of": 228
+  "rank": 96,
+  "of": 242
  },
  "AGI": {
   "q": 6.4,
@@ -4050,8 +4050,8 @@
   "tailwind": "Premiumisation of spirits/beer and beauty packaging (value-added ~25% of revenue)",
   "risk": "Energy and soda-ash cost cyclicality (West Asia escalation pressured Q1 FY27 costs)",
   "updated": "2026-09-04",
-  "rank": 84,
-  "of": 228
+  "rank": 86,
+  "of": 242
  },
  "ASAHIINDIA": {
   "q": 7.1,
@@ -4073,7 +4073,7 @@
   "risk": "Auto-cycle cyclicality and OEM concentration (Maruti Suzuki the largest customer)",
   "updated": "2026-09-04",
   "rank": 40,
-  "of": 228
+  "of": 242
  },
  "MMFL": {
   "q": 6.0,
@@ -4094,8 +4094,8 @@
   "tailwind": "Global CV and off-highway recovery: US CV strength and India CV/tractor/PV improvement cited for Q1 FY27",
   "risk": "Deep CV-cycle cyclicality; FY26 PAT -20% as interest (₹78 Cr) and depreciation (₹103 Cr) rose",
   "updated": "2026-09-04",
-  "rank": 127,
-  "of": 228
+  "rank": 131,
+  "of": 242
  },
  "BBOX": {
   "q": 5.9,
@@ -4116,8 +4116,8 @@
   "tailwind": "Hyperscale data-centre and AI-infrastructure capex cycle in the US",
   "risk": "Weak cash conversion and rising receivables/debt",
   "updated": "2026-09-04",
-  "rank": 139,
-  "of": 228
+  "rank": 143,
+  "of": 242
  },
  "SIGNATURE": {
   "q": 5.5,
@@ -4138,8 +4138,8 @@
   "tailwind": "Delhi NCR residential prices +24% YoY in Q2 2026 and launches +10% YoY in H1 2026",
   "risk": "Soft start to FY27: Q1 pre-sales -25% YoY and collections -28% YoY vs ₹10,000 Cr guidance",
   "updated": "2026-09-04",
-  "rank": 175,
-  "of": 228
+  "rank": 182,
+  "of": 242
  },
  "SOFTTECH": {
   "q": 5.4,
@@ -4160,8 +4160,8 @@
   "tailwind": "Recurring mix rising: SaaS 31% of Q1 FY27 revenue, recurring 41%",
   "risk": "Promoter holding collapsed to 18.9%; cause not confirmed",
   "updated": "2026-09-04",
-  "rank": 187,
-  "of": 228
+  "rank": 195,
+  "of": 242
  },
  "SUNDRMFAST": {
   "q": 6.9,
@@ -4183,7 +4183,7 @@
   "risk": "Input-cost inflation from the West Asia conflict compressing margins",
   "updated": "2026-09-04",
   "rank": 55,
-  "of": 228
+  "of": 242
  },
  "E2E": {
   "q": 5.9,
@@ -4204,8 +4204,8 @@
   "tailwind": "₹1,000 Cr binding sovereign-AI term sheet (31 Aug 2026) to Jun 2029",
   "risk": "Extreme valuation and volatility (P/E ~396x, stock ~3x in 2026)",
   "updated": "2026-09-04",
-  "rank": 140,
-  "of": 228
+  "rank": 144,
+  "of": 242
  },
  "LAURUSLABS": {
   "q": 7.0,
@@ -4227,7 +4227,7 @@
   "risk": "Capex escalation to ₹2,000 Cr in FY27 with FCF likely negative",
   "updated": "2026-09-04",
   "rank": 47,
-  "of": 228
+  "of": 242
  },
  "FORCEMOT": {
   "q": 6.3,
@@ -4248,8 +4248,8 @@
   "tailwind": "Shared-mobility, school-bus and ambulance demand with Traveller >70% segment share",
   "risk": "Q1 FY27 core earnings flat with EBITDA margin down 102 bps",
   "updated": "2026-09-04",
-  "rank": 95,
-  "of": 228
+  "rank": 97,
+  "of": 242
  },
  "HINDWAREAP": {
   "q": 4.5,
@@ -4270,8 +4270,8 @@
   "tailwind": "Turnaround signs: Q1 FY27 revenue +18%, return to profit, pipes volume +28%",
   "risk": "CARE downgrade to BBB+ (RWD) on 8 Apr 2026 with moderate DSCR and heavy FY27 repayments",
   "updated": "2026-09-04",
-  "rank": 223,
-  "of": 228
+  "rank": 234,
+  "of": 242
  },
  "KIRLOSENG": {
   "q": 6.0,
@@ -4292,8 +4292,8 @@
   "tailwind": "Data-centre power demand: first ~192 MW hyperscale genset order with 5-6 year O&M",
   "risk": "Margin compression: Q1 FY27 standalone EBITDA margin 11.2% vs 13.5%, PAT -20%",
   "updated": "2026-09-04",
-  "rank": 128,
-  "of": 228
+  "rank": 132,
+  "of": 242
  },
  "MAXESTATES": {
   "q": 6.2,
@@ -4314,8 +4314,8 @@
   "tailwind": "NCR luxury-residential demand: Estate 361 Phase-1 (The Terraces, Gurugram) sold out in its launch quarter (~₹500 Cr, Q1 FY27)",
   "risk": "Related-party land deal: ₹420.2 Cr share swap (70 lakh shares at ₹597.50) for nine promoter-owned land companies, EGM 24 Sep 2026 — valuation and dilution scrutiny",
   "updated": "2026-09-04",
-  "rank": 109,
-  "of": 228
+  "rank": 113,
+  "of": 242
  },
  "MCX": {
   "q": 7.5,
@@ -4337,7 +4337,7 @@
   "risk": "Turnover concentration: bullion + energy ~97.6% of Q4 FY26 F&O ADT and gold+silver 77% of Q1 FY27 futures turnover; futures ADT fell 34% QoQ in Q1 FY27",
   "updated": "2026-09-04",
   "rank": 19,
-  "of": 228
+  "of": 242
  },
  "SCHNEIDER": {
   "q": 5.7,
@@ -4358,8 +4358,8 @@
   "tailwind": "Record order intake ₹915 Cr and order backlog ₹2,169 Cr (+32.7% YoY) at Jun 2026 give roughly nine months of revenue cover",
   "risk": "Margin collapse: Q1 FY27 EBITDA margin 6.3% vs 11.8% a year earlier and PAT -70% to ₹12.4 Cr on fixed-price legacy orders and copper inflation (results 17 Aug 2026)",
   "updated": "2026-09-04",
-  "rank": 157,
-  "of": 228
+  "rank": 163,
+  "of": 242
  },
  "ANANTRAJ": {
   "q": 6.2,
@@ -4380,8 +4380,8 @@
   "tailwind": "Data-centre pivot: 28 MW IT load operational (Manesar, Panchkula), 307 MW targeted by FY32 with ~$2.1 bn planned capex; board approved the Ashok Cloud demerger/listing scheme on 21 Jul 2026",
   "risk": "Execution and competition risk in scaling data-centre capacity ~10x (28 MW to 307 MW) while hyperscalers and AdaniConneX, Sify, NTT and CtrlS expand in NCR",
   "updated": "2026-09-04",
-  "rank": 110,
-  "of": 228
+  "rank": 114,
+  "of": 242
  },
  "MARINE": {
   "q": 5.6,
@@ -4402,8 +4402,8 @@
   "tailwind": "Data-centre build-out: ~₹709 Cr of new power-distribution orders in five days — ₹398.81 Cr from Princeton Digital Group/Classic Electric (31 Aug 2026), ₹229.73 Cr from Digital Edge (01 Sep 2026) and ₹80.77 Cr from DXDC Chennai/Micron (04 Sep 2026)",
   "risk": "Working-capital intensity: debtor days 178 in FY26 (157 in FY25) and FY26 CFO -₹16 Cr against PAT ₹59 Cr",
   "updated": "2026-09-04",
-  "rank": 165,
-  "of": 228
+  "rank": 172,
+  "of": 242
  },
  "STYRENIX": {
   "q": 5.3,
@@ -4424,8 +4424,8 @@
   "tailwind": "India ABS capacity expansion commissioning in H2 (Q3/Q4 CY2026) with ABS+SAN output planned to at least double over the medium term (05 Aug 2026 call)",
   "risk": "Earnings quality: Q1 FY27 standalone volume 38.9 KT, down 26% YoY — the record PAT (₹138 Cr) is price-spread driven and can reverse as spreads normalise",
   "updated": "2026-09-04",
-  "rank": 197,
-  "of": 228
+  "rank": 205,
+  "of": 242
  },
  "BEML": {
   "q": 5.3,
@@ -4446,8 +4446,8 @@
   "tailwind": "Rail and metro capex: ~₹16,000 Cr order book (65% Rail & Metro), a ₹180.6 Cr Vande Bharat sleeper trainset order from ICF (02 Sep 2026) and a bid for 16 Mumbai-Ahmedabad high-speed-rail trainsets",
   "risk": "Working capital: debtor days 191 in FY26 (130 in FY24), inventory days 375, FY26 CFO ₹118 Cr vs PAT ₹141 Cr and FCF -₹208 Cr",
   "updated": "2026-09-04",
-  "rank": 198,
-  "of": 228
+  "rank": 206,
+  "of": 242
  },
  "KIRLOSBROS": {
   "q": 6.3,
@@ -4468,8 +4468,8 @@
   "tailwind": "Order visibility: pending order book ₹4,062 Cr at Jun 2026 (+21% YoY) with roughly two-thirds of the domestic book executable in FY27 (Aug 2026 call)",
   "risk": "Family dispute: the Supreme Court (order 11 Aug 2026) referred the 2009 Deed of Family Settlement dispute (KBL vs Atul Kirloskar & Ors) to a three-member arbitral tribunal; the company says the financial impact cannot presently be ascertained",
   "updated": "2026-09-04",
-  "rank": 96,
-  "of": 228
+  "rank": 98,
+  "of": 242
  },
  "ASHAPURMIN": {
   "q": 5.1,
@@ -4490,8 +4490,8 @@
   "tailwind": "Structural bauxite demand from new alumina refineries (four in China, +20-30 mn t demand estimated by management)",
   "risk": "Single-commodity, single-country concentration: Guinea bauxite ~84% of turnover with margins hostage to ocean freight",
   "updated": "2026-09-04",
-  "rank": 207,
-  "of": 228
+  "rank": 217,
+  "of": 242
  },
  "CHOLAHLDNG": {
   "q": 7.1,
@@ -4513,7 +4513,7 @@
   "risk": "Chola MS General Insurance combined ratio worsened to 120.4% with motor OD loss ratios above 80%",
   "updated": "2026-09-04",
   "rank": 41,
-  "of": 228
+  "of": 242
  },
  "GLENMARK": {
   "q": 6.1,
@@ -4534,8 +4534,8 @@
   "tailwind": "India formulations growing 1.5x IPM (18.1% in Q1 FY27 vs IPM 12.2%) with oncology and chronic respiratory launches",
   "risk": "Recurring exceptional charges FY24-FY26 with end-payer antitrust plaintiffs still pending",
   "updated": "2026-09-04",
-  "rank": 122,
-  "of": 228
+  "rank": 126,
+  "of": 242
  },
  "GMRP&UI": {
   "q": 4.3,
@@ -4556,8 +4556,8 @@
   "tailwind": "High thermal PLFs (Warora 90%, Kamalanga 87% in Q1 FY27) and falling plant-level net debt",
   "risk": "Promoter pledge of 60% of holding, with a fresh 3.27% pledge on 11 Jun 2026 against ₹1,400 Cr promoter-level debt at 0.19x cover",
   "updated": "2026-09-04",
-  "rank": 224,
-  "of": 228
+  "rank": 236,
+  "of": 242
  },
  "HAL": {
   "q": 7.0,
@@ -4579,7 +4579,7 @@
   "risk": "Tejas Mk1A delivery slippage: no aircraft handed to IAF as of 4 Sep 2026",
   "updated": "2026-09-04",
   "rank": 48,
-  "of": 228
+  "of": 242
  },
  "OBEROIRLTY": {
   "q": 7.2,
@@ -4601,7 +4601,7 @@
   "risk": "Concentration in MMR luxury residential (real estate 97% of FY26 revenue) with a single new NCR project",
   "updated": "2026-09-04",
   "rank": 36,
-  "of": 228
+  "of": 242
  },
  "SJS": {
   "q": 7.1,
@@ -4623,7 +4623,7 @@
   "risk": "Auto-cycle dependence: revenue closely tied to 2W and PV production volumes",
   "updated": "2026-09-04",
   "rank": 42,
-  "of": 228
+  "of": 242
  },
  "SMLMAH": {
   "q": 5.7,
@@ -4644,8 +4644,8 @@
   "tailwind": "Mahindra parentage: cross-selling, dealer network, sourcing scale and technical support after the 1 Aug 2025 acquisition",
   "risk": "Related-party dependence: RPT limit of ₹4,660 Cr (164% of FY26 turnover) incl. ₹3,100 Cr purchases and ₹330 Cr ICDs from parent",
   "updated": "2026-09-04",
-  "rank": 158,
-  "of": 228
+  "rank": 164,
+  "of": 242
  },
  "VIMTALABS": {
   "q": 6.3,
@@ -4666,8 +4666,8 @@
   "tailwind": "Outsourcing of analytical, clinical and biologics testing by Indian and US pharma",
   "risk": "Q1 FY27 growth of 13.7% fell short of the 20-25% target after Middle East disruption",
   "updated": "2026-09-04",
-  "rank": 97,
-  "of": 228
+  "rank": 99,
+  "of": 242
  },
  "SHRIPISTON": {
   "q": 6.6,
@@ -4688,8 +4688,8 @@
   "tailwind": "Record domestic auto demand post GST 2.0 across 2W, PV, CV and tractors (Q1 FY27 production volumes +22% YoY)",
   "risk": "ICE dependence with heavy 2W exposure, the first segment to electrify",
   "updated": "2026-09-04",
-  "rank": 73,
-  "of": 228
+  "rank": 74,
+  "of": 242
  },
  "M&M": {
   "q": 7.3,
@@ -4711,7 +4711,7 @@
   "risk": "Cyclical SUV and tractor demand with monsoon dependence; farm PBIT margin down 130 bps YoY in Q1 FY27",
   "updated": "2026-09-04",
   "rank": 30,
-  "of": 228
+  "of": 242
  },
  "WINDLAS": {
   "q": 5.8,
@@ -4732,8 +4732,8 @@
   "tailwind": "Outsourcing shift by Indian branded-generic majors to compliant CDMOs; CDMO vertical +29% YoY in Q1 FY27",
   "risk": "Margin compression: reported OPM 10-11% for three quarters vs 13%, with wage and ESOP costs rising",
   "updated": "2026-09-04",
-  "rank": 147,
-  "of": 228
+  "rank": 151,
+  "of": 242
  },
  "ELANTAS": {
   "q": 6.4,
@@ -4754,8 +4754,8 @@
   "tailwind": "Power T&D capex boom lifting transformer and magnet-wire demand for wire enamels and impregnating resins",
   "risk": "Q2 CY26 margin spike (OPM 29%) may normalise; crude-linked inputs and no guidance",
   "updated": "2026-09-04",
-  "rank": 85,
-  "of": 228
+  "rank": 87,
+  "of": 242
  },
  "WABAG": {
   "q": 6.4,
@@ -4776,8 +4776,8 @@
   "tailwind": "Record order book Rs 19,400 Cr (~4.9x FY26 revenue) at Jun-2026 after Rs 3,400 Cr+ Q1 FY27 intake",
   "risk": "Receivable-heavy EPC model: debtor days 234 and CFO of Rs 207 Cr vs PAT of Rs 370 Cr in FY26",
   "updated": "2026-09-04",
-  "rank": 86,
-  "of": 228
+  "rank": 88,
+  "of": 242
  },
  "IRIS": {
   "q": 5.4,
@@ -4798,8 +4798,8 @@
   "tailwind": "Regulators digitising supervisory reporting: new Qatar logos in H1 FY26 and UAE subsidiary incorporated 20 Aug 2026",
   "risk": "Core operations loss-making: RegTech and DataTech segment losses, consolidated OPM -5.1% in Q1 FY27",
   "updated": "2026-09-04",
-  "rank": 188,
-  "of": 228
+  "rank": 196,
+  "of": 242
  },
  "PURVA": {
   "q": 4.8,
@@ -4820,8 +4820,8 @@
   "tailwind": "Q1 FY27 operating rebound: presales Rs 1,439 Cr (+28%), collections Rs 1,199 Cr (+40%), realisation +18%",
   "risk": "Leverage: FY26 interest Rs 679 Cr vs operating profit Rs 691 Cr; borrowings Rs 5,595 Cr; Ind-Ra interest coverage 0.6x (FY25)",
   "updated": "2026-09-04",
-  "rank": 214,
-  "of": 228
+  "rank": 225,
+  "of": 242
  },
  "ERIS": {
   "q": 6.3,
@@ -4842,8 +4842,8 @@
   "tailwind": "Chronic/diabetes IPM growth ~11% with Eris DBF growing 14% in Q1 FY27",
   "risk": "Swiss Parenterals remediation and ~200 bps margin hit guided (29 Jul 2026)",
   "updated": "2026-09-04",
-  "rank": 98,
-  "of": 228
+  "rank": 100,
+  "of": 242
  },
  "ABREL": {
   "q": 6.2,
@@ -4864,8 +4864,8 @@
   "tailwind": "ITC sale (Rs 3,498 Cr, closed 1 Aug 2026) took net debt to near zero",
   "risk": "FY26 pre-sales flat and Q1 FY27 net bookings Rs 329 Cr after Niyaara cancellations",
   "updated": "2026-09-04",
-  "rank": 111,
-  "of": 228
+  "rank": 115,
+  "of": 242
  },
  "MAXIND": {
   "q": 4.8,
@@ -4886,8 +4886,8 @@
   "tailwind": "Antara Noida possession (340 units) drives Q2 FY27 revenue recognition",
   "risk": "Cash burn and ~USD 20 million further capital need (call 12 Aug 2026)",
   "updated": "2026-09-04",
-  "rank": 215,
-  "of": 228
+  "rank": 226,
+  "of": 242
  },
  "EXIDEIND": {
   "q": 6.2,
@@ -4908,8 +4908,8 @@
   "tailwind": "Auto OEM +25% for three straight quarters and GST cuts on auto/solar batteries",
   "risk": "Li-ion plant cost overrun and delay to Sep-2026 with no take-or-pay offtake",
   "updated": "2026-09-04",
-  "rank": 112,
-  "of": 228
+  "rank": 116,
+  "of": 242
  },
  "BIRLACABLE": {
   "q": 4.6,
@@ -4930,8 +4930,8 @@
   "tailwind": "OFC demand recovery (BharatNet, 5G backhaul, data centres) drove Q1 FY27 revenue +51%",
   "risk": "Price ~59% above 10:115 swap-implied value of ~Rs 238; merger completion pending NCLT",
   "updated": "2026-09-04",
-  "rank": 218,
-  "of": 228
+  "rank": 229,
+  "of": 242
  },
  "PENIND": {
   "q": 5.9,
@@ -4952,8 +4952,8 @@
   "tailwind": "PEB India order book Rs 1,008 Cr and US backlog above USD 100 million (Aug 2026 call)",
   "risk": "Leverage: TD/PBILDT 3.93x and FY26 borrowings up 43% to Rs 1,162 Cr",
   "updated": "2026-09-04",
-  "rank": 141,
-  "of": 228
+  "rank": 145,
+  "of": 242
  },
  "UNIPARTS": {
   "q": 6.8,
@@ -4974,8 +4974,8 @@
   "tailwind": "Construction-equipment demand accelerating and new business wins above Rs 225 Cr TTM",
   "risk": "US tariff exposure on 45-50% of revenue and 26% top-customer concentration",
   "updated": "2026-09-04",
-  "rank": 64,
-  "of": 228
+  "rank": 65,
+  "of": 242
  },
  "RISHABH": {
   "q": 5.5,
@@ -4996,8 +4996,8 @@
   "tailwind": "EEI revenue +34% in Q1 FY27 with domestic order bookings +20%",
   "risk": "Reported promoter exit exploration (20 Aug 2026) and loss-making Lumel Alucast",
   "updated": "2026-09-04",
-  "rank": 176,
-  "of": 228
+  "rank": 183,
+  "of": 242
  },
  "SUDEEPPHRM": {
   "q": 6.0,
@@ -5018,7 +5018,315 @@
   "tailwind": "PFN volume growth +31% with phosphate demand exceeding capacity; greenfield supplies from Q3 FY27",
   "risk": "Weak cash conversion (FY26 CFO 40% of PAT; CCC 372 days) and 82x valuation with 9-month listed history",
   "updated": "2026-09-04",
-  "rank": 129,
-  "of": 228
+  "rank": 133,
+  "of": 242
+ },
+ "ACE": {
+  "q": 6.9,
+  "tier": "Above-average",
+  "conf": "High",
+  "moat_class": "narrow",
+  "comp": {
+   "moat": 7.5,
+   "mgmt": 6.5,
+   "capital": 7.5,
+   "pricing": 6.5,
+   "growth": 6.5
+  },
+  "durability": "Stable",
+  "moat_txt": "63% mobile-crane and 60-65% tower-crane share with ROCE of 32-42% (FY24-26), built on dealer reach and cost in a relatively simple product.",
+  "bull": "Pricing power (7-8% hikes), defence (₹500 Cr+) and KATO heavy cranes can drive ~17-20% revenue CAGR to FY28 on a net-cash balance sheet (ICICI FY28E EPS ₹50.5).",
+  "bear": "A steel-led margin squeeze or capex slowdown at ~31x TTM earnings, after FY26 already showed a revenue decline and ROE drifting down.",
+  "tailwind": "Infra/defence capex, mechanisation, price hikes",
+  "risk": "Steel costs, cyclicality, valuation",
+  "updated": "2026-12-08",
+  "rank": 56,
+  "of": 242
+ },
+ "BANCOINDIA": {
+  "q": 6.5,
+  "tier": "Above-average",
+  "conf": "Moderate",
+  "moat_class": "narrow",
+  "comp": {
+   "moat": 6.5,
+   "mgmt": 6.5,
+   "capital": 7.5,
+   "pricing": 6,
+   "growth": 7
+  },
+  "durability": "Stable",
+  "moat_txt": "Domestic radiator leader (~21.8% share) with OEM approvals and NRF's European aftermarket reach, but commodity pass-through lags limit pricing power.",
+  "bull": "A 31%-ROCE, 3%+ yield market leader at ~20x earnings can compound if NRF aftermarket growth and 19-20%+ margins hold.",
+  "bear": "Margins are commodity/FX-driven (14.5%-24.7% range) and the ~68% payout leaves little buffer if Europe or aluminium turns.",
+  "tailwind": "Off-highway/CV demand and NRF range expansion",
+  "risk": "Aluminium and EUR volatility on ~78% overseas sales",
+  "updated": "2026-12-08",
+  "rank": 79,
+  "of": 242
+ },
+ "EMUDHRA": {
+  "q": 5.2,
+  "tier": "Average",
+  "conf": "Moderate",
+  "moat_class": "narrow",
+  "comp": {
+   "moat": 6.0,
+   "mgmt": 5.5,
+   "capital": 6.0,
+   "pricing": 5.0,
+   "growth": 5.5
+  },
+  "durability": "Stable",
+  "moat_txt": "CCA-licensed CA plus five owned PKI/eSign platforms give regulatory and integration stickiness, but the Oct-2026 key failure exposes control weakness at the trust layer.",
+  "bull": "Enterprise Solutions (+36% YoY, 66% of revenue) and Cryptas cross-sell compound once the ~1%-of-revenue TLS drag is excised; management targets doubling PAT by FY29.",
+  "bear": "MeitY/KPMG findings could widen into audit or licensing consequences while implied H2 growth stalls (~3%) and the stock trades ~32x FY27E PAT.",
+  "tailwind": "Post-quantum and machine-identity compliance mandates; international enterprise PKI demand",
+  "risk": "Regulatory and trust fallout from the weak-key incident",
+  "updated": "2026-12-08",
+  "rank": 214,
+  "of": 242
+ },
+ "ENNATURE": {
+  "q": 4.4,
+  "tier": "Below-average",
+  "conf": "Low",
+  "moat_class": "none",
+  "comp": {
+   "moat": 4.0,
+   "mgmt": 5.5,
+   "capital": 5.0,
+   "pricing": 4.0,
+   "growth": 6.5
+  },
+  "durability": "Stable",
+  "moat_txt": "Certified plants and a few patents/DMFs exist, but segment EBIT of 3.5% in FY26 and Q2 operating margin of 8.4% show no pricing power yet.",
+  "bull": "A debt-free carve-out trading near book value (₹526 Cr mcap vs ₹527.5 Cr net worth) with H1 revenue +50% as branded nutraceuticals scale.",
+  "bear": "Sub-scale, thin-margin and unproven standalone, with a ₹150–275 post-listing range and a promoter stake that is almost entirely free to sell.",
+  "tailwind": "Branded nutraceutical ingredients and nicotine NRT demand",
+  "risk": "Thin margins, new-listing volatility and promoter overhang",
+  "updated": "2026-12-08",
+  "rank": 235,
+  "of": 242
+ },
+ "FINCABLES": {
+  "q": 5.7,
+  "tier": "Average",
+  "conf": "Moderate",
+  "moat_class": "narrow",
+  "comp": {
+   "moat": 6,
+   "mgmt": 5.5,
+   "capital": 6,
+   "pricing": 5.5,
+   "growth": 7
+  },
+  "durability": "Stable",
+  "moat_txt": "Strong brand and distribution with copper/preform integration, but commodity pass-through and new entrants cap returns at ROCE ~16%.",
+  "bull": "A net-cash AA+ balance sheet at ~20x earnings with fibre capacity doubling and a possible resolution of the family dispute can re-rate toward peer multiples of 28-35x.",
+  "bear": "Q2 profit was flattered by copper pass-through and temporary ~30% OFC margins while the control dispute, UltraTech's entry and negative operating cash flow cap rerating.",
+  "tailwind": "Fibre and solar-cable capacity expansion",
+  "risk": "Control dispute and competitive pricing",
+  "updated": "2026-12-08",
+  "rank": 165,
+  "of": 242
+ },
+ "HEGAM": {
+  "q": 5.1,
+  "tier": "Average",
+  "conf": "Low",
+  "moat_class": "narrow",
+  "comp": {
+   "moat": 5.0,
+   "mgmt": 6.5,
+   "capital": 5.0,
+   "pricing": 4.5,
+   "growth": 6.5
+  },
+  "durability": "Stable",
+  "moat_txt": "Scarce debt-free hydro, 50 years of graphitisation know-how and ECMS-backed anode capacity are real assets, but anode and BESS returns are unproven and exposed to Chinese scale.",
+  "bull": "If Dewas anode (COD Jun 2027, 44,000 MT by Mar 2029) wins >100,000 MT of MOUs and BESS hits ₹2,000 Cr revenue with 8-10% EBITDA, mix shifts to higher-return battery materials funded by hydro cash flow.",
+  "bear": "A ₹5,500 Cr debt-funded build on a 0.8x-turnover, 35%-utilisation anode plant, with BESS at breakeven and a stock re-rated ~+25% in a week, leaves little margin for slippage.",
+  "tailwind": "ECMS support and non-China battery-materials localisation",
+  "risk": "Capex execution and funding vs unproven returns",
+  "updated": "2026-12-08",
+  "rank": 218,
+  "of": 242
+ },
+ "INTELLECT": {
+  "q": 5.8,
+  "tier": "Average",
+  "conf": "Moderate",
+  "moat_class": "narrow",
+  "comp": {
+   "moat": 6.5,
+   "mgmt": 6.0,
+   "capital": 6.0,
+   "pricing": 5.5,
+   "growth": 6.5
+  },
+  "durability": "Stable",
+  "moat_txt": "Embedded core-banking and GTB platforms with 500+ clients and a rising platform/subscription mix, but mid-sized against Oracle FSS and global core-banking vendors.",
+  "bull": "MSOCK delivery savings (management: ₹200-300 Cr by FY28) and >₹900 Cr/quarter revenue could lift margins toward 25%+ on a ₹1,216 Cr net-cash base at ~23x P/E.",
+  "bear": "Revenue has plateaued at ~₹845 Cr/quarter with ~8% ex-JV organic growth and ~20% margins, while AI pressures software vendor multiples.",
+  "tailwind": "AI-led platform deals and subscription mix",
+  "risk": "Flat sequential revenue and margin delivery",
+  "updated": "2026-12-08",
+  "rank": 152,
+  "of": 242
+ },
+ "KLBRENG": {
+  "q": 5.5,
+  "tier": "Average",
+  "conf": "Moderate",
+  "moat_class": "narrow",
+  "comp": {
+   "moat": 5.5,
+   "mgmt": 5.5,
+   "capital": 5.5,
+   "pricing": 5.5,
+   "growth": 6.5
+  },
+  "durability": "Stable",
+  "moat_txt": "Process-critical custom dryers with fertiliser/nuclear qualifications plus WHR and RF-drying add-ons; ROCE 23% but only ~3 years above 20%.",
+  "bull": "A ~₹4,000 Cr pipeline, ₹1,000 Cr+ capacity and a net-debt-free balance sheet support the 20-25% FY26-28 revenue CAGR if delayed orders (~₹250 Cr) close.",
+  "bear": "Standalone volumes and margin (17.9% vs 27%) are slipping, cash conversion is negative and guidance was already cut, at ~30x TTM earnings.",
+  "tailwind": "Fertiliser, carbon-black and data-centre capex",
+  "risk": "Order timing, margin, working capital",
+  "updated": "2026-12-08",
+  "rank": 184,
+  "of": 242
+ },
+ "MAZDA": {
+  "q": 5.3,
+  "tier": "Average",
+  "conf": "Low",
+  "moat_class": "narrow",
+  "comp": {
+   "moat": 5.0,
+   "mgmt": 5.5,
+   "capital": 6.0,
+   "pricing": 5.0,
+   "growth": 5.0
+  },
+  "durability": "Stable",
+  "moat_txt": "30-year vacuum/evaporator niche with repeat process-industry clients, but small scale and ROE of ~11.5% limit its depth.",
+  "bull": "Riyadh export execution and ~₹100 Cr of cash/investments could sustain high margins and re-rate from ~15x if Q2's ₹16 Cr PAT proves repeatable.",
+  "bear": "Q2's margin looks like an outlier in a business with a 7% 5-yr sales CAGR, 394 inventory days and negative CFO, with micro-cap liquidity and disclosure risk.",
+  "tailwind": "Export order execution, chemicals/pharma capex",
+  "risk": "Margin normalisation, working capital",
+  "updated": "2026-12-08",
+  "rank": 207,
+  "of": 242
+ },
+ "MUKANDLTD": {
+  "q": 3.9,
+  "tier": "Below-average",
+  "conf": "Moderate",
+  "moat_class": "none",
+  "comp": {
+   "moat": 3,
+   "mgmt": 6,
+   "capital": 4,
+   "pricing": 2.5,
+   "growth": 4.5
+  },
+  "durability": "Stable",
+  "moat_txt": "Wide grade range and OEM approvals exist, but sub-5% margins and ~4% ROCE show no excess-return moat.",
+  "bull": "Land monetisation (₹556 Cr+ booked, ₹506 Cr more pending) can fund deleveraging while the stock trades ~1.3x book with Bajaj-group backing.",
+  "bear": "Core steel earns <5% EBITDA margin and ~4% ROCE, so ex-land earnings are near zero while ₹1,649 Cr of debt leans on promoter guarantees.",
+  "tailwind": "Land-sale cash for deleveraging",
+  "risk": "Sub-5% steel margins and thin interest cover",
+  "updated": "2026-12-08",
+  "rank": 238,
+  "of": 242
+ },
+ "SYMBIOTEC": {
+  "q": 5.8,
+  "tier": "Average",
+  "conf": "Low",
+  "moat_class": "narrow",
+  "comp": {
+   "moat": 7.0,
+   "mgmt": 5.5,
+   "capital": 5.5,
+   "pricing": 6.5,
+   "growth": 6.5
+  },
+  "durability": "Stable",
+  "moat_txt": "Dominant corticosteroid/hormone API share (38.2%/23.8%) with 43 US DMFs and ~80% backward integration, but only ~11–13% ROE/ROCE so far.",
+  "bull": "Milestone-backed injectables, a 10-year take-or-pay fermentation CDMO deal and an API franchise at ~30% EBITDA margin could lift growth to ~20% a year.",
+  "bear": "At ~75x earnings with a pledge overhang and a milestone-led Q2, any slip in new-vertical approvals or API volume leaves little margin of safety.",
+  "tailwind": "DCV licensing and CDMO take-or-pay revenue from FY28",
+  "risk": "Valuation, pledge and execution on ₹1,000 Cr of new capex",
+  "updated": "2026-12-08",
+  "rank": 153,
+  "of": 242
+ },
+ "TALBROAUTO": {
+  "q": 6.3,
+  "tier": "Above-average",
+  "conf": "Moderate",
+  "moat_class": "narrow",
+  "comp": {
+   "moat": 6,
+   "mgmt": 6.5,
+   "capital": 6.5,
+   "pricing": 5.5,
+   "growth": 7.5
+  },
+  "durability": "Stable",
+  "moat_txt": "Gasket leadership and single-source OEM positions give sticky revenue, but forgings and JV products are contestable and scale is small.",
+  "bull": "Execution of >₹1,000 Cr orders and exports rising to ~35% supports 18-20% growth at 17-18% EBITDA margin at ~21x earnings.",
+  "bear": "After +47% in a year the stock needs flawless ramp-ups while Marelli's bankruptcy, QHT related-party volumes and input inflation remain open risks.",
+  "tailwind": "Order wins >₹1,000 Cr and rising exports",
+  "risk": "Marelli JV-parent bankruptcy and commodity inflation",
+  "updated": "2026-12-08",
+  "rank": 101,
+  "of": 242
+ },
+ "TIL": {
+  "q": 3.4,
+  "tier": "Below-average",
+  "conf": "Moderate",
+  "moat_class": "none",
+  "comp": {
+   "moat": 3.0,
+   "mgmt": 4.0,
+   "capital": 2.5,
+   "pricing": 3.5,
+   "growth": 5.0
+  },
+  "durability": "Stable",
+  "moat_txt": "No moat: sub-scale (₹323 Cr FY26 revenue), ROCE 3%, negative ROE; tie-ups and defence niche are not yet showing up in returns.",
+  "bull": "A Gainwell-backed turnaround (H1 FY27 EBITDA ₹24.7 Cr vs ₹4.3 Cr, ₹534 Cr order book, ₹199.5 Cr fresh equity) could deleverage and lift margins.",
+  "bear": "A qualified audit, ₹513 Cr debt against ~₹17 Cr quarterly EBITDA and promoter-affiliate dealings leave little cushion at 6.4x book on negative ROE.",
+  "tailwind": "Port, defence and CNG demand; aftermarket scale-up",
+  "risk": "Leverage, DTA/qualified audit, execution",
+  "updated": "2026-12-08",
+  "rank": 242,
+  "of": 242
+ },
+ "TRIVENIPT": {
+  "q": 6.3,
+  "tier": "Above-average",
+  "conf": "Low",
+  "moat_class": "narrow",
+  "comp": {
+   "moat": 7.0,
+   "mgmt": 7.0,
+   "capital": 6.5,
+   "pricing": 7.0,
+   "growth": 6.5
+  },
+  "durability": "Stable",
+  "moat_txt": "OEM-qualified high-speed gearboxes (14,000+ installations, 80+ countries) plus a 27% aftermarket stream support ~33–36% operating margins in a small global niche.",
+  "bull": "A ₹626 Cr order book, defence/marine ramp and export aftermarket could compound revenue >25% a year at 35%+ EBITDA margins with no debt.",
+  "bear": "At ~68x earnings, further margin compression, Triveni Turbine dependence and 188-day working capital leave little room for error.",
+  "tailwind": "Defence localisation, aftermarket growth and export OEM approvals",
+  "risk": "Valuation, margin compression and working capital",
+  "updated": "2026-12-08",
+  "rank": 102,
+  "of": 242
  }
 }

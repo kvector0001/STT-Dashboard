@@ -1,0 +1,436 @@
+{
+  "ACE": {
+    "name": "Action Construction Equipment Limited",
+    "sector": "Cranes / Construction Equipment",
+    "sector_group": "Capital Goods / Engineering",
+    "moat_type": "Narrow",
+    "moat_class": "narrow",
+    "conviction": 7,
+    "moat": "ACE holds ~63% of India's mobile-crane market and 60-65% of tower cranes (ICRA 15-Jan-26; company May-26), and is a top-3 forklift maker. A dealer/service network and scale cost position delivered FY26 EBITDA margin of 15.4% and ROCE of 32% (42% in FY24) with net-negative debt. The 50:50 KATO Works JV (heavy cranes, ~₹150 Cr FY28 revenue target) and a ₹500 Cr+ defence order book extend the franchise, but cranes/CE are ~93% of revenue and cyclical.",
+    "leadership": "Clear #1 in Indian pick-and-carry/tower cranes. Q2 FY27 (Sep-26, reported 12-Nov-26): revenue ₹885 Cr (+19%), operating EBITDA ₹134 Cr (15.1%), PBT before exceptional ₹167 Cr (+35%), PAT ₹164 Cr (+82%, incl. a ₹50 Cr exceptional JV slump-sale gain). FY26: revenue ₹3,280 Cr (-1.4%), PAT ₹415 Cr.",
+    "non_rep": "The barrier is distribution, service reach and cost at ~10,850 core units/yr (FY26) rather than IP. Pick-and-carry cranes are relatively simple, so a well-funded rival could erode share slowly, but nobody has matched the 60%+ share for a decade.",
+    "tailwinds": [
+      "Infra and defence capex (defence order book ₹500 Cr+)",
+      "7-8% price hikes realised by Sep-26, another 3-4% flagged for Jan-27",
+      "ACE-KATO heavy-crane JV (₹150 Cr FY28 target)",
+      "FY27 revenue guide +18-20% maintained; capacity for ₹5,500-6,000 Cr"
+    ],
+    "risks": [
+      "Steel up to ₹66-67/kg from ₹48-50 (margin squeeze)",
+      "Cyclical infra demand; FY26 revenue fell vs earlier ₹4,400 Cr plan",
+      "Agri volumes -17% YoY in Q2; tractor demand weak",
+      "~31x TTM P/E; ROE slid to ~23% from 27% 3-yr avg"
+    ],
+    "track": [
+      "Crane/CE volumes (Q2: 2,812 units, +20%) and price realisation",
+      "EBITDA margin vs steel cost (Q2 15.1%)",
+      "CFO/PAT, defence execution, ACE-KATO ramp"
+    ],
+    "mcap_cr": 15890,
+    "pe": 31.1,
+    "change_remark": "Initial analysis (8 Dec 2026): Q2 FY27 (reported 12-Nov-26) showed revenue +19% and PBT before exceptional +35%, but headline PAT +82% includes a ₹50 Cr JV slump-sale gain; ICRA AA/Stable (15-Jan-26) and no promoter pledge."
+  },
+  "BANCOINDIA": {
+    "name": "Banco Products (India) Limited",
+    "sector": "Auto Components / Thermal Systems",
+    "sector_group": "Auto Components & Mobility",
+    "moat_type": "Narrow",
+    "moat_class": "narrow",
+    "conviction": 6,
+    "moat": "Domestic radiator market leader (~21.8% share, CARE 6-Jul-26) with 3.33 mn radiators/yr capacity, plus NRF, a 15,000-SKU thermal aftermarket platform across Europe/80+ countries. ROCE 31% and ROE ~30% (FY26) on consolidated turnover of ₹3,867 Cr (+21%) show scale-led returns. The edge is OEM approvals and integration rather than pricing power: PBILDT margin swung 14.5%-24.7% by quarter and ~78% of sales are overseas/FX-exposed.",
+    "leadership": "No.1 in Indian radiators with NRF as a scaled European aftermarket brand (gaskets sit in Banco Gaskets India, >100 mn/yr). Q2 FY27 (6-Nov-26): revenue ₹1,265 Cr (+21.8% YoY), operating profit ₹263 Cr (20.8% margin vs 14.4%), PAT ₹165 Cr (+19%); FY26 PAT ₹482 Cr.",
+    "non_rep": "Hard: decades of OEM approvals (JCB, M&M, Cummins, TAFE, Deere), in-house radiator-core plus aluminium-strip sourcing and NRF's pan-European distribution/TecDoc data take years to rebuild. Easier: commodity-linked cost base and low-cost Asian rivals cap pricing power.",
+    "tailwinds": [
+      "Strong auto/CV/off-highway volumes (Q2 FY27 industry +18% YoY)",
+      "NRF range growth 13,000 to 15,000 SKUs, +5,000/yr from 2026",
+      "EV, rail and data-centre thermal products via Banco New Energy Cooling",
+      "Margin recovery to 20.8% in Q2 FY27 from 14.4%"
+    ],
+    "risks": [
+      "Aluminium spike (₹3.63 L/t Apr-26 vs ₹2.39 L/t Apr-25)",
+      "~78% overseas sales: EUR/FX and EU aftermarket cyclicality",
+      "Margin volatility and 263 inventory days",
+      "~68% dividend payout and thin cash (₹141 Cr)"
+    ],
+    "track": [
+      "Consolidated EBITDA margin vs CARE 19% upgrade trigger",
+      "CFO/EBITDA and inventory+receivable days",
+      "NRF growth and dividend payout vs net debt"
+    ],
+    "mcap_cr": 10106,
+    "pe": 19.5,
+    "change_remark": "Initial analysis (8 Dec 2026): Q2 FY27 (6-Nov-26) revenue +21.8% and PAT +19% with CARE AA/Stable (6-Jul-26), zero promoter pledge and 67.88% promoter stake, offset by margin volatility and heavy NRF/FX dependence."
+  },
+  "EMUDHRA": {
+    "name": "eMudhra Limited",
+    "sector": "Digital Trust / PKI Software",
+    "sector_group": "IT / Software / Tech",
+    "moat_type": "Narrow",
+    "moat_class": "narrow",
+    "conviction": 4,
+    "moat": "Licensed Certifying Authority in India plus five owned platforms (emCA, CertiNext, emSigner, SecurePass, PrivaTrust). Enterprise Solutions was 66% of Q2 FY27 revenue (+36% YoY), international 66%, direct sales 62%. The moat was dented in Oct-2026: the emSign ECC Root G3 was distrusted by Mozilla, Chrome and Apple after weak intermediate keys. eMudhra is exiting public TLS (~1% of revenue) and guides a ₹20-25 Cr FY27 income hit.",
+    "leadership": "Leading Indian DSC/eSign CA, expanding in the EU (Cryptas), Middle East, Africa and CIS. Q2 FY27 (4 Nov 2026): total income ₹209.3 Cr (+19.6% YoY), EBITDA margin 24.5%, PAT ₹33.4 Cr (+26.3%). On 2 Dec 2026 it cut the FY27 PAT outlook to ~₹125 Cr from ₹137 Cr.",
+    "non_rep": "Hard to copy: regulator-licensed CA roots, audited key ceremonies and multi-country PKI/eSign deployments with long sales cycles. Easier to copy: commodity TLS/DSC issuance, where larger CAs compete. The incident shows trust, once lost, is slow to rebuild.",
+    "tailwinds": [
+      "Post-quantum and machine-identity compliance mandates",
+      "Enterprise Solutions +36% YoY; first wins in Kazakhstan and Nigeria",
+      "Cryptas cross-sell (3 more EU enterprise clients in Q2)",
+      "UAE trust-services licence pending (upside)"
+    ],
+    "risks": [
+      "MeitY probe and KPMG review outcome pending",
+      "Guide implies H2 FY27 income only ~+3% YoY (~₹398 Cr vs ₹387.6 Cr)",
+      "H1 FY27 CFO only 66% of PAT; receivables +21% in 6 months",
+      "~32x FY27E PAT after ~+40% rebound since 1 Dec"
+    ],
+    "track": [
+      "KPMG/MeitY/CCA outcome and Mozilla root-cause report",
+      "H2 FY27 income vs ~₹398 Cr implied; Enterprise Solutions growth",
+      "CFO/PAT conversion and DSO (~100 days)"
+    ],
+    "mcap_cr": 4009,
+    "pe": 33,
+    "change_remark": "Initial analysis (8 Dec 2026): Oct-2026 weak-key incident (root distrusted 20 Oct, stock -40% in 3 sessions) and the 2 Dec guidance cut to ~₹125 Cr PAT offset a solid Q2 FY27 (+19.6% income, 4 Nov 2026)."
+  },
+  "ENNATURE": {
+    "name": "Ennature Bio Pharma Limited",
+    "sector": "Pharma API / Nutraceutical Ingredients",
+    "sector_group": "Pharma / API / CDMO",
+    "moat_type": "None",
+    "moat_class": "none",
+    "conviction": 3,
+    "moat": "No demonstrated moat yet: FY26 net revenue ₹246 Cr, gross margin 40.1%, EBITDA ₹29 Cr (11.9%), while India Glycols reported the biopharma segment's FY26 EBIT at only ₹7 Cr (3.5%) on ₹208 Cr. Assets are EU-GMP/USFDA(dietary)/NSF-certified plants (Dehradun 1,600 MT, Kashipur 24,000 MT), 2 CEPs approved, 2 US DMFs, 9 patents filed/5 granted and five branded ingredients (17% of sales, 83% export).",
+    "leadership": "Mainboard company demerged from India Glycols (listed 4 Nov 2026 on NSE/BSE; 1 share per 3 IGL shares). Mix: APIs 67%, guar 16%, nutraceuticals 17%. Q2 FY27 (Sep-26, reported 14 Nov 2026): revenue ₹78.5 Cr (+45% YoY, −13% QoQ), EBITDA ₹10.3 Cr including other income (operating profit ex-other income ₹6.6 Cr, 8.4%), PAT ₹4.9 Cr versus a ₹1.3 Cr loss.",
+    "non_rep": "Hard: ~15 years of phytochemistry know-how, India's largest supercritical-fluid-extraction plant, 20 clinical trials and CEP/DMF filings. Easy: botanical extracts, guar gum and nicotine are contestable commodity-like products with limited pricing power so far (FY26 segment EBIT 3.5%).",
+    "tailwinds": [
+      "Branded nutraceutical push: 5 flagship ingredients, 2–3 more planned, US office set up",
+      "H1 FY27 revenue ₹168.9 Cr (+50% YoY) and PAT ₹9.5 Cr versus a ₹1.7 Cr loss",
+      "IM shows nil borrowings at 30 Jun 2026; net worth ₹527.5 Cr (~1x price/book)",
+      "Plan to add one new API a year and enter nicotine NRT in the pharma channel"
+    ],
+    "risks": [
+      "New listing: price ₹275 (4 Nov) to ₹150.7 (30 Nov) and back near ₹221–235; only 5.47% of promoter shares locked in",
+      "Thin margins: Q2 operating margin 8.4% ex other income; IGL cited low nicotine sales and costly Gloriosa seed in FY26",
+      "Carve-out perimeter differences (FY26 revenue ₹246 Cr vs IGL's ₹208 Cr segment) and one quarter of standalone history",
+      "Director-level litigation disclosed: cheque-dishonour impleadments and Texan Minerals award enforcement against IGL and U.S. Bhartia"
+    ],
+    "track": [
+      "Operating margin ex other income (8.4% in Q2) and nutraceutical share of sales (17%)",
+      "Promoter holding and overhang (59.63%, 0% pledged, 5.47% locked)",
+      "First standalone annual report: cash flow vs PAT, receivables and inventory"
+    ],
+    "mcap_cr": 526,
+    "pe": 27.5,
+    "change_remark": "Initial analysis (8 Dec 2026): demerged from India Glycols and listed 4 Nov 2026, with Q2 FY27 (reported 14 Nov 2026) revenue ₹78.5 Cr and PAT ₹4.9 Cr but only 8.4% operating margin ex other income and a ₹150.7–275 price range since listing."
+  },
+  "FINCABLES": {
+    "name": "Finolex Cables Limited",
+    "sector": "Cables & Wires",
+    "sector_group": "Cables & Wires",
+    "moat_type": "Narrow",
+    "moat_class": "narrow",
+    "conviction": 5,
+    "moat": "Top-tier organised wires & cables brand with ~2.15 lakh retailers, 5,000 channel partners and ~800 distributors (CRISIL 26-Nov-26), in-house copper-rod integration and a net-cash balance sheet (cash/liquid investments >₹2,000 Cr vs borrowings ₹27 Cr). Returns are modest, though: ROCE 16% and ROE ~12% (FY26) on 10-11% structural EBITDA margins vs Polycab ROCE 33%. Q2 FY27 EBITDA margin of 13.7% was lifted by optic-fibre EBIT margins near 30% that management says will normalise to mid-teens.",
+    "leadership": "One of India's leading listed wires & cables makers with ~87% electrical cables and a growing optic-fibre arm. Q2 FY27 (7-Nov-26): revenue ₹2,269 Cr (+65%), EBITDA ₹311 Cr (+113%), PAT ₹273 Cr (+68%); FY26 revenue ₹6,327 Cr (+19%), PAT ₹714 Cr.",
+    "non_rep": "Hard: brand trust and a 215k-retailer/800-distributor network built over decades, plus copper-rod and now preform backward integration. Easier: wires are largely price/copper-driven and well-funded entrants (UltraTech's ₹1,800 Cr Ultravolt, Sep-26) can buy share.",
+    "tailwinds": [
+      "OFC fibre draw to 8 mn fkm (~7-8 months), preform Phase 1 live",
+      "Solar/agri cable volumes more than doubled, auto +70% (Q2 FY27)",
+      "Solar cable capacity 5,000 to 10,000 km/month from Apr-27",
+      "Strong export OFC demand; Bharti contract picking up"
+    ],
+    "risks": [
+      "Chhabria family control dispute (sub judice)",
+      "Copper (70-75% of RM) and 30% OFC margins normalising",
+      "UltraTech Ultravolt and Polycab/KEI/RR Kabel price competition",
+      "Negative H1 CFO (-₹106 Cr) on ₹460 Cr inventory build"
+    ],
+    "track": [
+      "Electrical-cable volume growth ex-copper pricing and building-wire volumes",
+      "Segment EBIT margin for communication cables vs mid-teens normal",
+      "Operating cash flow/inventory days and NCLT/High Court dispute rulings"
+    ],
+    "mcap_cr": 18152,
+    "pe": 19.9,
+    "change_remark": "Initial analysis (8 Dec 2026): Q2 FY27 (7-Nov-26) revenue +65% and PAT +68% with CRISIL AA+/Stable (26-Nov-26), tempered by the sub judice Chhabria control dispute (NCLAT 21-Jul-26) and negative H1 operating cash flow."
+  },
+  "HEGAM": {
+    "name": "HEG Advanced Materials Limited",
+    "sector": "Battery Materials / Hydro Power",
+    "sector_group": "Chemicals & Specialty",
+    "moat_type": "Narrow",
+    "moat_class": "narrow",
+    "conviction": 4,
+    "moat": "The electrode business was demerged on 1 Sep 2026 into HEG Ltd (NSE: HEGRAPHITE, BSE 544896, listed 27 Nov 2026). HEGAM retains four businesses. (1) 278 MW debt-free Himachal hydro (86 MW Malana + 192 MW AD Hydro) plus 14 MW wind, generating >₹300 Cr/yr. (2) TACC anode: 20,000 MT at Dewas is 61% built (COD Jun 2027), ₹609.5 Cr ECMS incentive, 44,000 MT by Mar 2029. (3) Graphene, 500 MT planned. (4) REPLUS BESS, 1 GWh growing to 6 GWh. Only hydro earns real money today; the anode and BESS moats are unproven.",
+    "leadership": "Post-scheme (effective 1 Sep 2026) holding of advanced materials, BESS and green power, with the merged Bhilwara Energy; Riju Jhunjhunwala is Chairman/MD/CEO. Q2 FY27 (3 Nov 2026) continuing ops: revenue ₹429.9 Cr (vs ₹175.9 Cr restated), EBITDA ₹312.8 Cr incl. ₹116.7 Cr other income, PAT ₹208.9 Cr. Cash ₹1,322.8 Cr vs borrowings ₹1,131 Cr at 30 Sep 2026 (net cash ~₹192 Cr).",
+    "non_rep": "Hard: 50+ years of graphitisation know-how, the 100+ acre Dewas site, ECMS DVA >70% support and scarce Himachal hydro licences. Easy: BESS integration (70-80% EPC) and commodity anode against Chinese scale. The real moat is unproven until commercial production from Jun 2027.",
+    "tailwinds": [
+      "ECMS ₹609.5 Cr incentive (11 Nov 2026) for the 20,000 MT Dewas anode plant",
+      "Non-China anode demand >1 Mn t by 2030 (company estimate); >100,000 MT of MOUs in advanced discussions",
+      "REPLUS: 200 MWh Gujarat BESS (64% done) and a non-binding EKA Mobility 3 GWh MoU (1 Dec 2026)",
+      "Debt-free hydro cash flows >₹300 Cr/yr support capex"
+    ],
+    "risks": [
+      "₹5,500 Cr capex vs ₹2,510 Cr equity; ~₹3,400 Cr debt planned",
+      "Anode COD Jun 2027; guided 35% first-year utilisation, 0.8x asset turnover",
+      "Q2 EBITDA includes ₹116.7 Cr other income with one-offs; BESS ~breakeven; 75% of hydro generation in H1",
+      "Stock ~+25% in a week on a non-binding MoU; ~4.9x book vs ROE 7.4%"
+    ],
+    "track": [
+      "Anode Phase-1 progress (61% at Nov-26) vs Jun-2027 COD; offtake MOU-to-contract conversion",
+      "REPLUS revenue and EBITDA vs ₹2,000 Cr FY28 and 8-10% margin targets",
+      "Net debt, interest cover and Ind-Ra Rating Watch resolution"
+    ],
+    "mcap_cr": 12264,
+    "pe": null,
+    "change_remark": "Initial analysis (8 Dec 2026): scheme effective 1 Sep 2026 left HEGAM with anode/BESS/hydro and moved electrodes to HEG Ltd (NSE: HEGRAPHITE, listed 27 Nov); Q2 FY27 continuing PAT ₹208.9 Cr (3 Nov), ECMS ₹609.5 Cr (11 Nov) and the 1 Dec EKA MoU drove the rally."
+  },
+  "INTELLECT": {
+    "name": "Intellect Design Arena Limited",
+    "sector": "Banking Software / SaaS",
+    "sector_group": "IT / Software / Tech",
+    "moat_type": "Narrow",
+    "moat_class": "narrow",
+    "conviction": 5,
+    "moat": "Product platforms (eMACH.ai, iGTB, Purple Fabric, MSOCK) with 500+ customers in 62 countries. License-linked revenue was 52% of Q2 FY27 income (₹457 Cr); LTM platform revenue ₹591 Cr (+51%), AMC ₹603 Cr (+12%). Pipeline ₹13,125 Cr (+9% YoY, 103 destiny deals). Bank-system switching costs are high, but Oracle FSS is far larger (FY26 sales ₹7,672 Cr, ROCE 45%).",
+    "leadership": "Mid-cap BFSI product vendor: 59 FY26 deal wins and 91 go-lives. Q2 FY27 (30 Oct 2026): operating revenue ₹846.7 Cr (+11.7% YoY, flat QoQ), PAT ₹104.1 Cr (+1.8% YoY); LTM income ₹3,388 Cr (+17%), LTM EBITDA ₹736 Cr (21.7%).",
+    "non_rep": "Core-banking and GTB platforms embed for years (18-24 month programmes; AMC ~20% of licence) and need domain and regulatory depth. Barriers are eroding as AI-native modernisation tools lower rivals' delivery cost; organic growth ex-JV is only ~8%.",
+    "tailwinds": [
+      "AI-led deals (7 of 21 Q2 wins) and MSOCK delivery acceleration (25 go-lives vs 16 in Q1 on flat cost)",
+      "Platform/subscription mix shift: LTM platform revenue +51%",
+      "Americas/Europe: 9 of 21 Q2 wins incl. a large Mexican bank and a Nordic bank",
+      "Net cash (₹1,216 Cr cash vs ₹92 Cr debt); CRISIL A+/Positive (24 Jun 2026)"
+    ],
+    "risks": [
+      "Revenue plateau ~₹845 Cr/quarter for Q4 FY26-Q2 FY27; ex-JV organic YoY ~+7.7%",
+      "Large credit-union client migrated away (Q2 SaaS dip)",
+      "~42% of LTM R&D capitalised (₹170 Cr vs ₹230 Cr expensed); D&A +67% vs FY24",
+      "Lumpy licence revenue, DSO 111 days ex-not-due; AI de-rating of software"
+    ],
+    "track": [
+      "Q3/Q4 FY27 revenue vs management's '>₹900 Cr/quarter' claim",
+      "EBITDA margin vs 25-30% ambition; R&D capitalisation share",
+      "DSO, pipeline conversion and related-party JV revenue"
+    ],
+    "mcap_cr": 8345,
+    "pe": 23.7,
+    "change_remark": "Initial analysis (8 Dec 2026): Q2 FY27 (30 Oct 2026) revenue +11.7% YoY but PAT +1.8% and flat QoQ drove a 17% one-day fall; ₹31.45 Cr JV licence revenue and ~42% R&D capitalisation flagged."
+  },
+  "KLBRENG": {
+    "name": "Kilburn Engineering Limited",
+    "sector": "Process Equipment / Industrial Dryers",
+    "sector_group": "Capital Goods / Engineering",
+    "moat_type": "Narrow",
+    "moat_class": "narrow",
+    "conviction": 5,
+    "moat": "Custom drying systems (rotary dryers, coolers, calciners) with 50+ years of process know-how: FY26 revenue ₹629 Cr (+48%), EBITDA margin 23% and ROCE 23%. It is now a three-company thermal group after buying M E Energy (₹98.7 Cr, Feb-24) and Monga Strayfield (₹123 Cr, Jan-25). The moat rests on customer qualifications in fertiliser, carbon black and nuclear, not patents, and H1 FY27 EBITDA margin fell to 18.9% from 27.2%.",
+    "leadership": "Niche leader in custom industrial dryers. Q2 FY27 (Sep-26, reported 12-Nov-26): revenue ₹153.1 Cr (flat), EBITDA ₹27.9 Cr (17.9% vs 27.1%), PAT ₹16.5 Cr (-39%); order book ₹471 Cr. FY26: revenue ₹629 Cr, PAT ₹96 Cr (registered office Kolkata; plants near Mumbai).",
+    "non_rep": "Process-critical, customised equipment needs application engineering and customer qualification (fertiliser, nuclear), and now adds WHR and RF-drying capabilities that are hard to assemble quickly. Replicable by well-funded engineering groups, and standalone order conversion is lumpy.",
+    "tailwinds": [
+      "~₹4,000 Cr group enquiry pipeline (fertiliser, carbon black, ferro-alloy)",
+      "Subsidiaries (M E Energy, Monga Strayfield) growing strongly per management",
+      "Data-centre/precision-enclosure entry (₹25 Cr capex approved)",
+      "Net-debt-free after ~₹194 Cr warrant raise; capacity build for ₹1,000 Cr+ revenue"
+    ],
+    "risks": [
+      "FY27 revenue guide cut to ₹600-650 Cr from ~₹700 Cr; YTD inflow >₹300 Cr vs ₹800 Cr target",
+      "Gross margin 42.9% vs 51.2% YoY; EBITDA margin below 20% aim",
+      "CFO -₹9 Cr FY25 and -₹18 Cr FY26; receivables ₹233 Cr (Sep-26)",
+      "Promoter stake down to 44.9%; small pledge by two promoter entities (30-Sep-26)"
+    ],
+    "track": [
+      "Order inflow vs ₹800 Cr FY27 target; order book (₹471 Cr)",
+      "Group EBITDA margin vs ~20% aspiration",
+      "CFO/PAT and receivable days (117 in FY26)"
+    ],
+    "mcap_cr": 2352,
+    "pe": 30.3,
+    "change_remark": "Initial analysis (8 Dec 2026): Q2 FY27 (reported 12-Nov-26) showed flat revenue, EBITDA margin down to 17.9% from 27.1% and a FY27 revenue guide cut to ₹600-650 Cr; promoters bought in the market in Nov-26 but two promoter entities pledged 5 lakh shares on 30-Sep-26."
+  },
+  "MAZDA": {
+    "name": "Mazda Limited",
+    "sector": "Process Equipment / Vacuum Systems",
+    "sector_group": "Capital Goods / Engineering",
+    "moat_type": "Narrow",
+    "moat_class": "narrow",
+    "conviction": 5,
+    "moat": "A 30-year vacuum/evaporator specialist with repeat customers (Siemens, SRF, Triveni Turbine, Lupin) and a technical tie with Croll Reynolds; ICRA A/Stable (28-Nov-25). It has no debt and ~₹100 Cr of investments plus cash (Sep-26) against a ₹582 Cr market cap. Scale is small (revenue ₹150-250 Cr for 5 years; FY26 ₹212 Cr) with ROCE 15.6% and ROE 11.5%, so the moat is narrow.",
+    "leadership": "Established niche player in industrial vacuum/evaporator systems. Q2 FY27 (Sep-26, reported 4-Nov-26): revenue ₹83.2 Cr (+64%), PBT ₹21.6 Cr, PAT ₹16.2 Cr (+113%) on a ~26% operating margin; Engineering ₹70.4 Cr of revenue, Food ₹12.8 Cr. FY26: revenue ₹212 Cr, PAT ₹27.5 Cr (+11%).",
+    "non_rep": "Application engineering and 30 years of project credentials are hard for new entrants to copy. The market is fragmented and larger or foreign players compete on high-end projects, so the barrier is moderate rather than high.",
+    "tailwinds": [
+      "₹92 Cr King Salman Park (Riyadh) export order, the largest in its history",
+      "Order book ~₹240 Cr (Sep-25, ICRA); H1 FY27 revenue +63%",
+      "Debt-free with ~₹100 Cr treasury to fund growth",
+      "Chemicals, pharma and power demand for vacuum/evaporator systems; food division scaling"
+    ],
+    "risks": [
+      "Q2 operating margin ~26% vs 9% in Q1 and ~16% FY26, driver undisclosed",
+      "Inventory days 394, debtor days 102; CFO -₹19 Cr FY26",
+      "Small, lumpy order flow; 5-yr sales CAGR 7%",
+      "Thin disclosure (no concalls since Sep-24); Croll Reynolds sold 2.95% in Sep-26"
+    ],
+    "track": [
+      "Order book and Riyadh export execution",
+      "Engineering segment margin (Q2 34.8% vs Q1 17.2%)",
+      "CFO vs PAT and inventory days"
+    ],
+    "mcap_cr": 582,
+    "pe": 15.1,
+    "change_remark": "Initial analysis (8 Dec 2026): Q2 FY27 (reported 4-Nov-26) showed revenue +64% and PAT +113% on a ~26% operating margin whose driver is undisclosed; debt-free with ICRA A/Stable, but Croll Reynolds sold 2.95% in Sep-26."
+  },
+  "MUKANDLTD": {
+    "name": "Mukand Limited",
+    "sector": "Alloy & Stainless Steel",
+    "sector_group": "Steel / Metals / Materials",
+    "moat_type": "None",
+    "moat_class": "none",
+    "conviction": 3,
+    "moat": "Specialty alloy/stainless long-steel maker with ~570k TPA capacity, ~650 grades and Bajaj-group backing, but no demonstrated pricing power: group operating margin ranged -3% to +6% over FY23-FY26 (CRISIL) and was 3.3% in FY26. EBITDA/t is ~₹3,368 vs Kalyani Steels ₹14,456 and Vardhman ₹9,255, and ROCE is ~4%. Reported profits come from land monetisation (₹535.6 Cr surplus in FY26).",
+    "leadership": "A mid-sized Indian specialty-steel producer (FY26 output 510,715 t, revenue ₹4,890 Cr) with a stretched balance sheet. Q2 FY27 (12-Nov-26): revenue ₹1,315 Cr (+13% YoY), EBITDA ₹60.6 Cr (4.6% vs 6.0%), PAT ₹4.3 Cr (-56%); FY26 PAT ₹604 Cr was land-sale driven.",
+    "non_rep": "Moderately hard: 650 grades, auto/aerospace approvals and the Hospet/Thane asset base are costly to rebuild, but steel is commodity-priced and better-run specialty peers earn 3-5x the EBITDA per tonne, so the assets confer little excess return.",
+    "tailwinds": [
+      "Land monetisation (₹535.6 Cr FY26; pending ₹506 Cr Kalwa term sheet) funds deleveraging",
+      "Auto and industrial demand with 7-8% export mix",
+      "Industrial machinery ramp via Mukand Heavy Engineering",
+      "Promoter funding support and JSPL guarantee"
+    ],
+    "risks": [
+      "Sub-5% operating margins; RM 75-85% of cost",
+      "ROCE ~4% below borrowing cost; interest ₹147 Cr vs EBITDA ₹122 Cr TTM",
+      "Debt/equity 1.07x with ₹1,400 Cr short-term WCDL on promoter guarantee",
+      "Land gains non-recurring; effective tax volatile (68% in Q2)"
+    ],
+    "track": [
+      "Core operating margin vs CRISIL 5.5% upgrade trigger",
+      "Completion and cash receipt of Kalwa land sale; debt reduction",
+      "Inventory days (278 at FY26) and operating cash flow"
+    ],
+    "mcap_cr": 1960,
+    "pe": null,
+    "change_remark": "Initial analysis (8 Dec 2026): Q2 FY27 (12-Nov-26) PAT fell to ₹4.3 Cr as land-sale gains faded (FY26 surplus ₹535.6 Cr), with CRISIL BBB+/Stable (14-Aug-26) and 1.07x debt/equity; trailing P/E of 3.1 is not meaningful."
+  },
+  "SYMBIOTEC": {
+    "name": "Symbiotec Pharmalab Limited",
+    "sector": "Pharma API / Steroids & Hormones",
+    "sector_group": "Pharma / API / CDMO",
+    "moat_type": "Narrow",
+    "moat_class": "narrow",
+    "conviction": 5,
+    "moat": "World's largest corticosteroid API supplier (38.2% of global volume) and 23.8% of steroidal hormones, and the only company across the top-10 APIs in both (F&S via RHP, Aug 2026). It has 60+ APIs, 43 US DMFs, 23 CEPs, ~80% backward integration and up to ~400 validated synthesis steps, and top-5/top-10 customers average 10+ years. The pool is only ~₹6,350 Cr growing 1–3% a year, and FY26 ROE was 11.2% and ROCE 12.7%, so leadership has not yet turned into high returns.",
+    "leadership": "Global #1 in corticosteroid APIs. Q2 FY27 (Sep-26, reported 5 Nov 2026): revenue ₹280 Cr (+43%), EBITDA ₹91.5 Cr (32.7%), PAT ₹51.7 Cr (+169%), lifted by a ₹53 Cr complex-injectable milestone; API revenue ₹227 Cr (+16%) at ~30% segment EBITDA margin. Q1 FY27 PAT had halved to ₹14.1 Cr.",
+    "non_rep": "Hard: decades of validated multi-step steroid synthesis, DMF/CEP filings and in-house key starting materials (>80% of revenue) take 10+ years and heavy capex. Easier: price competition from Chinese suppliers, and the new injectables and fermentation lines (commissioned Mar-26) are still unproven.",
+    "tailwinds": [
+      "FY27 guide ~20% revenue / ~25% EBITDA growth (±5pp) held on 6 Nov 2026",
+      "US Dual Chamber Vial licence for 2 products (~$300M US market) with milestones",
+      "10-yr take-or-pay European fermentation CDMO deal (750 KL Phase 1)",
+      "US API sales rose from ₹30 Cr to ₹114 Cr in FY26"
+    ],
+    "risks": [
+      "P/E ~75x versus ~52–58x at IPO, with ROE ~11%",
+      "10.45% equity pledge re-created 11 Sep 2026; promoter excess-share lock-in ends ~Feb 2027",
+      "₹1,000 Cr (61%) of gross capex is in new businesses not yet earning; subsidiaries lost ₹28.5 Cr in FY26",
+      "Top-5 APIs are 60–63% of revenue and top-10 customers 56–62%; the API market grows only 1–3% a year"
+    ],
+    "track": [
+      "API revenue growth and gross margin (>60%) versus +11% in H1 FY27",
+      "Milestone revenue, DCV ANDA progress and receivables (₹268 Cr vs ₹197 Cr in Jun-26)",
+      "Promoter pledge, NCD covenant and net debt (₹314 Cr at Sep-26)"
+    ],
+    "mcap_cr": 9770,
+    "pe": 75,
+    "change_remark": "Initial analysis (8 Dec 2026): the Q2 FY27 profit spike (PAT ₹51.7 Cr, reported 5 Nov 2026) rests on a ₹53 Cr milestone, and promoters re-pledged 10.45% of equity on 11 Sep 2026, ahead of the Feb 2027 lock-in expiry for promoter excess shares."
+  },
+  "TALBROAUTO": {
+    "name": "Talbros Automotive Components Limited",
+    "sector": "Auto Components / Gaskets",
+    "sector_group": "Auto Components & Mobility",
+    "moat_type": "Narrow",
+    "moat_class": "narrow",
+    "conviction": 6,
+    "moat": "Indian gasket leader (management claims ~50% share, ~3x the nearest rival, 21-May-26) and single-source supplier to 5 key OEMs, plus forgings (presses up to 2,500t, 57% exports) and two 50% JVs (Marelli chassis, Marugo rubber). Consolidated ROCE 18%, FY26 EBITDA margin 17.5% and borrowings of only ₹59 Cr vs equity ₹874 Cr (Sep-26). New orders of >₹1,000 Cr (₹700 Cr export, ₹100 Cr EV) add visibility; the moat is qualification/switching-cost based and sub-scale vs larger tier-1s.",
+    "leadership": "Leading Indian gasket/heat-shield maker with 11 plants across group and JVs. Q2 FY27 (11-Nov-26): income from operations ₹267.5 Cr (+23%), EBITDA ₹47.2 Cr (17.6%), PAT ₹32.9 Cr (+43%); FY26 revenue ₹889 Cr (+5%), PAT ₹104 Cr (+10%).",
+    "non_rep": "Hard: OEM part-number approvals, 70-yr gasket know-how with Nippon Leakless/Sanwa tech partners and JV links to Marelli/Marugo take years to replicate; single-source status with sticky customers. Easier: forgings and rubber hoses face many capable domestic and Chinese competitors.",
+    "tailwinds": [
+      "Orders >₹1,000 Cr over 5 yrs (₹700 Cr export, ₹100 Cr EV)",
+      "European OEMs shifting to India suppliers (JLR, JCB, Stellantis)",
+      "Data-centre gensets (Cummins, Kirloskar) ₹50-60 Cr FY28 guided",
+      "Industry volumes record Q2 FY27 (+18% YoY)"
+    ],
+    "risks": [
+      "Marelli parent in US bankruptcy; JV ownership update pending",
+      "Steel/aluminium/freight inflation (50-70% recovered)",
+      "Maruti ~20% and Tata ~9% of revenue",
+      "Receivable days 118 and working-capital days 71"
+    ],
+    "track": [
+      "Revenue growth vs 18-20% FY27 guidance and 17-18% EBITDA margin",
+      "Export share (26.5% H1 to ~35% by FY28 Q4)",
+      "MTCS/Marelli stake outcome and QHT related-party volumes"
+    ],
+    "mcap_cr": 2601,
+    "pe": 21.4,
+    "change_remark": "Initial analysis (8 Dec 2026): Q2 FY27 (11-Nov-26) revenue +23%, PAT +43% and 18-20% FY27 growth guidance on track; watch QH Talbros related-party volumes and the Marelli JV-parent bankruptcy update."
+  },
+  "TIL": {
+    "name": "TIL Limited",
+    "sector": "Cranes / Material Handling Equipment",
+    "sector_group": "Capital Goods / Engineering",
+    "moat_type": "None",
+    "moat_class": "none",
+    "conviction": 3,
+    "moat": "No durable moat yet. FY26 consolidated core revenue was ₹323 Cr (ACE ₹3,280 Cr), EBITDA ₹17.9 Cr (5.3%), net loss ₹30.8 Cr, ROCE 3%, ROE -26% and CFO -₹88 Cr. Technical alliances (Manitowoc/Groves, Hyster), a ~50% share in a primary crane category (Screener extraction of the Aug-26 call; category unverified) and defence/ReachStacker niches are real assets but are not yet producing returns.",
+    "leadership": "Legacy crane and port-equipment maker (est. 1944) under Gainwell Group control since Jan-2024. Q2 FY27 (Sep-26, reported 14/16-Nov-26): consolidated revenue ₹198 Cr (+143%, Tulip consolidated from 8-May-26), EBITDA ₹17.4 Cr (8.8%), PAT -₹1.3 Cr. Standalone revenue ₹101 Cr (+29%), net loss ₹1.7 Cr; order book ₹534 Cr.",
+    "non_rep": "The 80-year installed base, defence qualifications (BEL, BEML, Army, IAF) and OEM tie-ups are hard to copy. The franchise has been eroded, though: revenue fell from ₹377 Cr (FY20) to ₹67 Cr (FY24) after a liquidity failure, and better-funded rivals can match the products.",
+    "tailwinds": [
+      "Consolidated order book ₹534 Cr (TIL ₹175 Cr)",
+      "20 ReachStackers delivered in Q2 (+120% QoQ)",
+      "Defence AMC and aftermarket wins",
+      "Tulip CNG compressors: ~₹359 Cr order book (₹534 Cr less TIL ₹175 Cr)"
+    ],
+    "risks": [
+      "Debt ₹513 Cr (Sep-26) vs quarterly EBITDA ₹17 Cr and interest ₹15 Cr",
+      "DTA ₹105 Cr + goodwill ₹88 Cr = ~60% of ₹319 Cr net worth",
+      "Debtor days 239; CFO -₹88 Cr FY26",
+      "FX/logistics costs and reliance on Gainwell group support"
+    ],
+    "track": [
+      "Standalone EBITDA margin (Q2 12%) and cash profit",
+      "Net debt, interest cover and call-money receipts",
+      "Order-book conversion and ReachStacker units"
+    ],
+    "mcap_cr": 1882,
+    "pe": null,
+    "change_remark": "Initial analysis (8 Dec 2026): Q2 FY27 (reported 14/16-Nov-26) showed standalone revenue +29% and a first cash profit, but the FY26 audit opinion was qualified on a ₹106.7 Cr DTA, and Tulip (₹119 Cr) was bought from a Gainwell affiliate."
+  },
+  "TRIVENIPT": {
+    "name": "Triveni Power Transmission Limited",
+    "sector": "Industrial Gears / Gearboxes",
+    "sector_group": "Capital Goods / Engineering",
+    "moat_type": "Narrow",
+    "moat_class": "narrow",
+    "conviction": 5,
+    "moat": "Engineered-to-order high-speed gearboxes for turbines, compressors and pumps, with 14,000+ installations in 80+ countries, ~50 GW installed gear capacity, API-standard manufacture and ADNOC vendor approval. Aftermarket is ~27% of revenue (+29% in H1 FY27), mostly on third-party gearboxes, and H1 FY27 operating margin was 33.4% (ICRA) with no debt. The global niche is only ~$1.1B growing 6–7% with 7–9 rivals (largest ~15% share), RENK now builds in Hosur, and ~25% of FY26 revenue (₹86.7 Cr of ₹339.9 Cr) came from sister company Triveni Turbine.",
+    "leadership": "Leading Indian high-speed gearbox maker, demerged from Triveni Engineering (scheme effective 19 May 2026; listed 12 Oct 2026). Q2 FY27 (Sep-26, reported 23 Oct 2026): revenue ₹116 Cr (+5.7% YoY), EBITDA ₹42 Cr (36.1% vs ~45% a year ago), PAT ₹26 Cr (−21%); H1 revenue ₹189 Cr (+17.8%), PAT ₹41 Cr; order book ₹626 Cr (+57% YoY) at 30 Sep 2026.",
+    "non_rep": "Hard: decades of OEM qualification, in-house design of gears up to 2,800 mm with 90 MW test capability, a ~₹340 Cr capacity programme now almost complete, and domestic marine-gearbox technology (Lufkin tie-up). Easier: standard industrial gears are contestable by Elecon, Shanthi Gears and global entrants, and order timing is lumpy.",
+    "tailwinds": [
+      "Order book ₹626 Cr (1.8x revenue); H1 order intake ₹330 Cr (+95%), incl. ~₹135 Cr defence",
+      "Defence/marine revenue 3.3x in Q2; India defence capital outlay ₹2.19 lakh Cr (+21.8%)",
+      "Aftermarket +41% YoY in Q2; export product orders ₹12 Cr to ₹36 Cr QoQ",
+      "Debt-free, ICRA AA-(Stable) assigned 1 Dec 2026; capex programme largely done"
+    ],
+    "risks": [
+      "Valuation ~68x annualised H1 PAT and ~12x book; free float only ~28%",
+      "Profit slippage: EBITDA margin ~45% to 36%, Q2 PAT −21%; Middle East orders delayed",
+      "Working capital 188 core days (Sep-26), NWC/OI 47.9% in FY26, H1 FCF only ₹13 Cr vs PAT ₹41 Cr",
+      "Triveni Turbine ~25% of FY26 revenue; TEIL's ~29% stake overhang (20% locked 3 years); single Mysuru site"
+    ],
+    "track": [
+      "Operating margin vs the 33–36% band and YoY PAT growth",
+      "Defence order conversion (~60% of order book is long-duration) and product revenue timing",
+      "Core working-capital days, CFO/PAT and Triveni Turbine share of revenue"
+    ],
+    "mcap_cr": 5564,
+    "pe": 68,
+    "change_remark": "Initial analysis (8 Dec 2026): demerged from Triveni Engineering (effective 19 May 2026, record date 22 Jul 2026, listed 12 Oct 2026); Q2 FY27 (reported 23 Oct 2026) shows ~36% EBITDA margin, not -11.9%, but PAT fell 21% YoY and the stock sits at ~68x annualised earnings."
+  }
+}
