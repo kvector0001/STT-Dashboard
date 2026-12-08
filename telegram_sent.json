@@ -1,17 +1,5 @@
 [
  {
-  "tk": "SHILPAMED",
-  "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOWxvRTZOaFloOUtfMVdXOWxfVmQ5a1hxV2E0d1R0RWZNWkhCY2hYd1BTZlQzUmdhS243blhiT2tpaEY2Z3dTcXZNNFRlNzJsYUxWWVJpWldlNzVkblpEZmFheTloUVhHdVBXRTRGV0NYYUUyNUs3ZlJnVUhjWmU4VzFFTTRfOXphZDk2ZTN5aWxBdkdhRDRrWURQdTVGSU9mSjJtOFNiTjVaVUE?oc=5",
-  "t": "Shilpa Medicare Q2FY27 net profit rises 80% YoY to ₹79 crore",
-  "d": "2026-11-23"
- },
- {
-  "tk": "INTELLECT",
-  "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVEwxZ2dxOHp3MGJmTEJ0U0M5OVBWSjFvRzBXcTN1ODVWbEtySU9kc0YzVGZHUzZhZEJpLWZVOTJGWmJmc3BtaUZPSXR4XzJhU2JXbEYwVWVaYTlXWG1iSk9BNmU0dVN6bDNHTGNsU2hXNGhfNG9LdXE1Zjl6d25WY0Y5X3hQSjlKOTlmZWpoVGdvOUNK?oc=5",
-  "t": "Intellect Design Arena Launches Cloud Banking Platform in Asia",
-  "d": "2026-11-23"
- },
- {
   "tk": "RATNAVEER",
   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd1pNSW84OVMtMGFOQmVtektLNGExTllkUjNCRVNtR0s5TThRWWgyWjNIcmkzSzVLX0o4cG9UNHJhdHVEZUVwblJQV3JRZ0dfRTU1cDJOUmltZXo3Q0JzSGlDUFFnTk12X3dtT29fd05sX3FCSElVb05hUTlXcENncU5mZGRwM3h2X0dHMU43a0V2N0ItbmRZUXlVOTRTUUxGNUVicjI1SzFPTlhlQmdpa0EzVTV2QjRfNnRucGl0b1Vnbl81WVd2OWhuYmhmcU5PUEczdNIB2gFBVV95cUxNQmNaX3FEN3BuMF9wb195RG5PRUpxSU1wSm5Kcms4VlZyQzcwZzNLbFZoTmFVYWllazUtRV9teXFrcm9XWlRKemk5NkhYNUZlMHdTMjRNNFR0LVNCVFV0b1cweWtFTjNFR0otelpsOUl4R0ljYVdFU0IwWHg2elE3MmwyU3NsN2VwTWx2RTFLWk1sdGF1dndtbjhVQUt1TG1OZHJONThfOXJGWE1WOVNyU05qYVZhdVpCSmoyaHc0MWFuRl8yS2N6Wk9vQmt3d3ZkNWpIZkdiTC1ydw?oc=5",
   "t": "Ratnaveer Precision surges 10% on huge volume; zooms 215% thus far in FY27",
@@ -856,5 +844,47 @@
   "u": "https://nsearchives.nseindia.in/corporate/INTELLECT_07122026130617_OBM30102026.pdf",
   "t": "On filing the Financial Results - Q3 FY 2026-27 in Machine Readable Form / Legible copy",
   "d": "2026-12-07"
+ },
+ {
+  "tk": "DATAPATTNS",
+  "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOG54cUFVSi1QeEU2MXdhbE9HejVtdFBBV1IwSFNJbEdvU25KN2Iyd25ETDZFbnlwNUlQV04wTW1nYlA3NWs5MHRQMV84NWdJcXJOa21YOTFjVHVtTFlJWjhEQmV1X2RyRVFmazNyUXZLX2NadW9RRnpDcHlKdF93akZaZTZHX1F2YUtZY0Q2TXBEbHZ0by1TRVkxR2xqdTIxU0N1aXpleGNoU2tSRkNIQl96aUM0SXpsSXhUQzk0b0VpbDVVYXJHZkx2Qi16LUtGTV8tOGhrWTl5NFgwMC00eVhDUTJFbEFn?oc=5",
+  "t": "BEML, Bharat Forge, Data Patterns in focus after ₹15,000 crore AMCA project win; other key updates",
+  "d": "2026-12-08"
+ },
+ {
+  "tk": "DATAPATTNS",
+  "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1VnZBZ0ZfQVJMbmMtblREUG1sVnZkVzFKZnpjMzBVU05XV2JEOFhoR08tcVhmOHJIUDhFc194ajkzUnFXOFFZRTV3ZWJSOW9PUVdj?oc=5",
+  "t": "Bharat Forge, BEML, Data Patterns Win Race to Build India’s First Stealth Fighter Jet: Report",
+  "d": "2026-12-08"
+ },
+ {
+  "tk": "INVPRECQ",
+  "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOa3phVnpEZ2ZpV0NiajdiRFc3azR2elowdTJyWHFfU3FYTWFCSVZGcm9FaS0wVWQyaUNpT0tsdU9fZzlzRFY3dGp4cWFhendfZjFNVUUyWEtDbDJ1RlhncVFNOGRhdVVQdXEyMHdlTFNiaG1mNmRveWNKTHBpUVlVS2swbnlrT1Rkenc0Ukd5dzNCdjhxSXRyRXNEQjFQWnhWMmFxVHNSRThFd3hHM0VtQy1hU0NmTVM1R0xVa3ctdFU?oc=5",
+  "t": "Investment & Precision Castings schedules investor meetings for Dec 9-12",
+  "d": "2026-12-08"
+ },
+ {
+  "tk": "BBOX",
+  "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVkFSWERIUnpEekhpdjVibWJaQU9EVVpTRlJ5TFJpMFdZS1pIeGxLaktzTHJrQjVSc1lkZTNWeG9LQVRDX0oweWhHc0JWRnMwZHk1TlVkOFNkM05xY1ZTMFpXTTExcWlkeU9yVmh3VXBKajEyN0dJeTFMOXRNOHc3NlNDVW55X0lraFBTejJpYjlVbG1rLUxYNFo5bHdCNFZBUWFBMUVEeDY0UlRaczgtR2hENFczT3J6a1NjMTRObHhMbmZCcFlRX19wb3NaMGNsTmdVd3JZLUNoajEweE5CZDdrd0podXFXZFZ5ZWMtSUU?oc=5",
+  "t": "Black Box shares surge 15% after Rs 74 crore block deal; biggest single-day gain in over 3 years",
+  "d": "2026-12-08"
+ },
+ {
+  "tk": "BLUEJET",
+  "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbTlSREE1Ym1FN3JsVnpEUnI5ZWxhWVgzMFplTXBwZmlJcmZfUGJJZ09LOUZHVVdidUZJYkU3X25jdlBQODhvS09yT19kWmgwNFI5WERsaEpVUTNrNEdLaU5Fa3BLekRyblB3WFRraTVpRkFrUExhR2JYUDRKc2N3YVpDNUVzbU9BQ25GRWFtLS11dE4xRTY4SzBGLWwwZXFXVmtZYmJfbzRCTlhrUVE?oc=5",
+  "t": "Blue Jet Healthcare approves fund raising via equity",
+  "d": "2026-12-08"
+ },
+ {
+  "tk": "BLUEJET",
+  "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYmpNcVJCYUFLMUtnR1FSVlhQMnhPejh0RDdBd1YyS0ctTkhrSmRJVWpReXVpbGU0ZDVUeDlIcjJnbG5LV3BibEZVVVRnOC1fTmZrdWtibFltNmQ3UzhKcUxqZEFCa082ZndnaG9xOUlEYnFydHRkSXFPVmNLV3NQSUxqakdFSWI0RXQyWElZNWhxcnFLU0hDUU1kbFVRV0lZbU9iblRaS0RwZWN5LWhzMlE1Wklfb3FNYlNtSWlvb2I5R1JpSm1Hbzln?oc=5",
+  "t": "Blue Jet Healthcare reports Q1FY27 revenue of ₹2,930M, outlines Vizag expansion plans",
+  "d": "2026-12-08"
+ },
+ {
+  "tk": "WOCKPHARMA",
+  "u": "https://nsearchives.nseindia.in/corporate/WOCKPHARMA_07122026180429_Covering_Letter_regulation_30.pdf",
+  "t": "Pursuant to the applicable provisions of SEBI(Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Company has identified a cybersecurity incident involving a ransomware attack. upon detection, the Company initiated its established cybersecurity incident response protocols and is taking necessary measures",
+  "d": "2026-12-08"
  }
 ]
