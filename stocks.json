@@ -10580,5 +10580,27 @@
     "pat_cagr": -45.3,
     "rev_cagr": -0.3,
     "mcap_3y": null
+  },
+  {
+    "ticker": "3BBLACKBIO",
+    "name": "3B Blackbio Dx Limited",
+    "sector": "Healthcare",
+    "nse_symbol": "3BBLACKBIO",
+    "buy_avg": 1269.5,
+    "moat_type": "Pending",
+    "moat_class": "pending",
+    "conviction": 0,
+    "moat": "Analysis pending — add manually or re-run Claude.ai analysis",
+    "leadership": "Pending",
+    "non_rep": "Pending",
+    "tailwinds": [
+      "Pending analysis"
+    ],
+    "risks": [
+      "Pending analysis"
+    ],
+    "track": [
+      "Add tracking KPIs"
+    ]
   }
 ]
