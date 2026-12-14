@@ -37,7 +37,7 @@
   "ANURAS": "",
   "ARE&M": "",
   "ASAHIINDIA": "",
-  "AVTNPL": "",
+  "AVTNPL": "⏫",
   "BEPL": "",
   "BIOCON": "",
   "BLUEJET": "",
@@ -134,7 +134,7 @@
   "GMDCLTD": "",
   "INOXWIND": "⏬",
   "KAMDHENU": "",
-  "LAXMIDENTL": "🔎",
+  "LAXMIDENTL": "",
   "MOSCHIP": "",
   "PITTIENG": "",
   "QUESS": "",
@@ -217,12 +217,12 @@
   "SYMBIOTEC": "",
   "ENNATURE": "",
   "HEGRAPHITE": "",
-  "BANCOINDIA": "⏫",
+  "BANCOINDIA": "",
   "TALBROAUTO": "",
   "MAZDA": "",
   "KLBRENG": ""
  },
- "last_eval": "2026-12-11",
+ "last_eval": "2026-12-14",
  "events": [
   {
    "date": "2026-10-15",
@@ -4409,6 +4409,48 @@
    "ret_1d": -2.0,
    "ret_1w": -0.07,
    "ret_1m": 10.75
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "AVTNPL",
+   "name": "AVTNPL",
+   "from": "—",
+   "to": "ADD",
+   "reversal_tf": "",
+   "setup": "BUY",
+   "alloc": "🏆",
+   "ltp": 104.39,
+   "ret_1d": -0.64,
+   "ret_1w": -1.77,
+   "ret_1m": 8.04
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "BANCOINDIA",
+   "name": "BANCOINDIA",
+   "from": "ADD",
+   "to": "—",
+   "reversal_tf": "",
+   "setup": "ACCUMULATE",
+   "alloc": "🏆",
+   "ltp": 771.5,
+   "ret_1d": -1.59,
+   "ret_1w": 10.16,
+   "ret_1m": 13.36
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "LAXMIDENTL",
+   "name": "LAXMIDENTL",
+   "from": "REVERSAL",
+   "to": "—",
+   "reversal_tf": "",
+   "setup": "BOUNCE",
+   "alloc": "🌱",
+   "ltp": 205.82,
+   "ret_1d": -3.14,
+   "ret_1w": 9.85,
+   "ret_1m": 0.89
   }
  ]
 }
