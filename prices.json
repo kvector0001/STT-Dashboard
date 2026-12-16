@@ -73,7 +73,11 @@
     "ret_1w": -6.5,
     "ret_1m": -5.44,
     "ret_6m": -27.51,
-    "ret_1y": -43.47
+    "ret_1y": -43.47,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "ASTERDM": {
     "ltp": 872.85,
@@ -351,7 +355,9 @@
     "ret_6m": 20.26,
     "ret_1y": 132.07,
     "ret_2y": 139.35,
-    "ret_3y": 336.77
+    "ret_3y": 336.77,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "AVANTEL": {
     "ltp": 147.63,
@@ -425,7 +431,10 @@
     "ret_1m": -8.21,
     "ret_6m": -12.86,
     "ret_1y": 3.7,
-    "ret_2y": -11.48
+    "ret_2y": -11.48,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "BBOX": {
     "ltp": 1039.45,
@@ -829,7 +838,13 @@
     "insider_pct": 0.0,
     "ret_1d": 1.49,
     "ret_1w": -4.05,
-    "ret_1m": 39.02
+    "ret_1m": 39.02,
+    "ret_6m": null,
+    "ret_1y": null,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "FINCABLES": {
     "ltp": 1101.2,
@@ -1389,7 +1404,10 @@
     "ret_1m": 21.07,
     "ret_6m": 29.61,
     "ret_1y": 111.68,
-    "ret_2y": 110.53
+    "ret_2y": 110.53,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "INTELLECT": {
     "ltp": 519.7,
@@ -2365,7 +2383,9 @@
     "ret_6m": 0.79,
     "ret_1y": 42.91,
     "ret_2y": 49.41,
-    "ret_3y": 10.81
+    "ret_3y": 10.81,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "RSYSTEMS": {
     "ltp": 265.35,
@@ -2652,7 +2672,8 @@
     "ret_1y": 110.83,
     "ret_2y": 182.16,
     "ret_3y": 191.5,
-    "ret_4y": 436.31
+    "ret_4y": 436.31,
+    "ret_5y": null
   },
   "TATACOMM": {
     "ltp": 1839.5,
@@ -2995,7 +3016,9 @@
     "ret_6m": 31.14,
     "ret_1y": 54.5,
     "ret_2y": 75.92,
-    "ret_3y": 167.2
+    "ret_3y": 167.2,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "ZENSARTECH": {
     "ltp": 555.0,
@@ -3191,7 +3214,9 @@
     "ret_6m": -2.21,
     "ret_1y": 166.81,
     "ret_2y": 108.05,
-    "ret_3y": 195.84
+    "ret_3y": 195.84,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "ANURAS": {
     "ltp": 1425.3,
@@ -3800,7 +3825,9 @@
     "ret_6m": -6.87,
     "ret_1y": -13.18,
     "ret_2y": -6.2,
-    "ret_3y": 24.34
+    "ret_3y": 24.34,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "BOROSCI": {
     "ltp": 113.85,
@@ -3881,7 +3908,10 @@
     "ret_1m": -0.04,
     "ret_6m": -26.56,
     "ret_1y": -6.31,
-    "ret_2y": -36.77
+    "ret_2y": -36.77,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "CARBORUNIV": {
     "ltp": 1093.2,
@@ -4266,7 +4296,9 @@
     "ret_6m": 79.04,
     "ret_1y": 99.49,
     "ret_2y": 21.07,
-    "ret_3y": 29.44
+    "ret_3y": 29.44,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "DEEDEV": {
     "ltp": 549.7,
@@ -4349,7 +4381,10 @@
     "ret_1m": -4.34,
     "ret_6m": -23.94,
     "ret_1y": 167.87,
-    "ret_2y": 62.13
+    "ret_2y": 62.13,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "DIFFNKG": {
     "ltp": 479.2,
@@ -4443,7 +4478,10 @@
     "ret_1m": 10.44,
     "ret_6m": 29.09,
     "ret_1y": 69.72,
-    "ret_2y": 44.74
+    "ret_2y": 44.74,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "ECOSMOBLTY": {
     "ltp": 106.99,
@@ -4522,7 +4560,10 @@
     "ret_1m": -17.56,
     "ret_6m": -17.36,
     "ret_1y": -52.52,
-    "ret_2y": -67.37
+    "ret_2y": -67.37,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "EIHOTEL": {
     "ltp": 375.0,
@@ -4998,7 +5039,8 @@
     "ret_1y": 6.61,
     "ret_2y": -27.35,
     "ret_3y": 41.08,
-    "ret_4y": 100.27
+    "ret_4y": 100.27,
+    "ret_5y": null
   },
   "ENRIN": {
     "ltp": 3405.0,
@@ -5087,7 +5129,11 @@
     "ret_1w": 0.89,
     "ret_1m": 12.69,
     "ret_6m": -5.65,
-    "ret_1y": 12.45
+    "ret_1y": 12.45,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "ENTERO": {
     "ltp": 1700.8,
@@ -5182,7 +5228,10 @@
     "ret_1m": -13.52,
     "ret_6m": 52.31,
     "ret_1y": 67.47,
-    "ret_2y": 20.94
+    "ret_2y": 20.94,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "EPIGRAL": {
     "ltp": 1010.4,
@@ -5454,7 +5503,10 @@
     "ret_1m": 11.84,
     "ret_6m": 33.2,
     "ret_1y": 97.14,
-    "ret_2y": 34.04
+    "ret_2y": 34.04,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "GESHIP": {
     "ltp": 1543.8,
@@ -6001,7 +6053,10 @@
     "ret_1m": -3.7,
     "ret_6m": 35.43,
     "ret_1y": 75.08,
-    "ret_2y": 64.19
+    "ret_2y": 64.19,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "HEGAM": {
     "ltp": 334.65,
@@ -6261,7 +6316,11 @@
     "ret_1w": -5.33,
     "ret_1m": -4.74,
     "ret_6m": -5.4,
-    "ret_1y": -2.63
+    "ret_1y": -2.63,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "INDGN": {
     "ltp": 683.35,
@@ -6356,7 +6415,10 @@
     "ret_1m": 5.33,
     "ret_6m": 33.12,
     "ret_1y": 29.81,
-    "ret_2y": 8.1
+    "ret_2y": 8.1,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "INVPRECQ": {
     "ltp": 1543.7,
@@ -6543,7 +6605,10 @@
     "ret_1m": -11.66,
     "ret_6m": -35.96,
     "ret_1y": 47.0,
-    "ret_2y": -48.04
+    "ret_2y": -48.04,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "KENNAMET": {
     "ltp": 3282.9,
@@ -6724,7 +6789,13 @@
     "insider_pct": 63.41,
     "ret_1d": -1.96,
     "ret_1w": -4.86,
-    "ret_1m": -0.41
+    "ret_1m": -0.41,
+    "ret_6m": null,
+    "ret_1y": null,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "KPIGREEN": {
     "ltp": 292.1,
@@ -6982,7 +7053,9 @@
     "ret_6m": 2.76,
     "ret_1y": -14.59,
     "ret_2y": -33.77,
-    "ret_3y": -42.6
+    "ret_3y": -42.6,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "LOKESHMACH": {
     "ltp": 364.15,
@@ -7701,7 +7774,12 @@
     "ret_1d": 0.53,
     "ret_1w": 0.47,
     "ret_1m": 2.04,
-    "ret_6m": -8.3
+    "ret_6m": -8.3,
+    "ret_1y": null,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "NETWEB": {
     "ltp": 4370.7,
@@ -7792,7 +7870,9 @@
     "ret_6m": -10.46,
     "ret_1y": 39.82,
     "ret_2y": 52.68,
-    "ret_3y": 433.94
+    "ret_3y": 433.94,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "NLCINDIA": {
     "ltp": 220.07,
@@ -7978,7 +8058,12 @@
     "ret_1w": -1.58,
     "ret_1m": -2.62,
     "ret_6m": -13.4,
-    "name": "Park Medi World Limited"
+    "name": "Park Medi World Limited",
+    "ret_1y": null,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "POWERICA": {
     "ltp": 450.6,
@@ -8069,7 +8154,12 @@
     "ret_1d": -2.72,
     "ret_1w": -4.73,
     "ret_1m": -8.9,
-    "ret_6m": -7.52
+    "ret_6m": -7.52,
+    "ret_1y": null,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "RAMCOSYS": {
     "ltp": 586.05,
@@ -8425,7 +8515,9 @@
     "ret_6m": 210.74,
     "ret_1y": 219.14,
     "ret_2y": 100.95,
-    "ret_3y": 342.37
+    "ret_3y": 342.37,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "RAYMOND": {
     "ltp": 1087.3,
@@ -8606,7 +8698,10 @@
     "ret_1m": 0.0,
     "ret_6m": -4.17,
     "ret_1y": 94.18,
-    "ret_2y": 56.63
+    "ret_2y": 56.63,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "RUBICON": {
     "ltp": 2130.8,
@@ -8688,7 +8783,11 @@
     "ret_1w": 7.74,
     "ret_1m": 26.54,
     "ret_6m": 57.8,
-    "ret_1y": 246.7
+    "ret_1y": 246.7,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "SALZERELEC": {
     "ltp": 488.05,
@@ -9045,7 +9144,11 @@
     "ret_1w": -4.45,
     "ret_1m": -2.61,
     "ret_6m": 89.32,
-    "ret_1y": 166.07
+    "ret_1y": 166.07,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "SIMPLEXCAS": {
     "ltp": 113.7,
@@ -9227,7 +9330,11 @@
     "ret_1w": -1.02,
     "ret_1m": 14.7,
     "ret_6m": 11.14,
-    "ret_1y": 2.95
+    "ret_1y": 2.95,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "SOFTTECH": {
     "ltp": 412.05,
@@ -9580,7 +9687,13 @@
     "insider_pct": 53.28,
     "ret_1d": -3.19,
     "ret_1w": 7.44,
-    "ret_1m": 4.88
+    "ret_1m": 4.88,
+    "ret_6m": null,
+    "ret_1y": null,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "THERMAX": {
     "ltp": 2687.2,
@@ -9760,7 +9873,11 @@
     "ret_1w": -1.85,
     "ret_1m": -7.15,
     "ret_6m": 1.75,
-    "ret_1y": 12.16
+    "ret_1y": 12.16,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "TREL": {
     "ltp": 29.01,
@@ -9843,7 +9960,9 @@
     "ret_6m": 10.43,
     "ret_1y": 18.12,
     "ret_2y": -25.21,
-    "ret_3y": -37.36
+    "ret_3y": -37.36,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "TRITURBINE": {
     "ltp": 474.0,
@@ -10119,7 +10238,11 @@
     "ret_1w": 3.17,
     "ret_1m": 19.3,
     "ret_6m": 49.64,
-    "ret_1y": 48.9
+    "ret_1y": 48.9,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "VIPULORG": {
     "ltp": 207.0,
@@ -10445,7 +10568,11 @@
     "ret_1w": 1.09,
     "ret_1m": 1.41,
     "ret_6m": 9.33,
-    "ret_1y": -10.16
+    "ret_1y": -10.16,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "ASHIANA": {
     "ltp": 356.05,
@@ -10844,7 +10971,15 @@
     "price_to_book": 10.06,
     "week52_high": 720.0,
     "week52_low": 410.1,
-    "insider_pct": 74.84
+    "insider_pct": 74.84,
+    "ret_1w": null,
+    "ret_1m": null,
+    "ret_6m": null,
+    "ret_1y": null,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "WELCORP": {
     "ltp": 2189.2,
@@ -11013,7 +11148,8 @@
     "ret_1y": -25.42,
     "ret_2y": -63.79,
     "ret_3y": -57.21,
-    "ret_4y": 1.14
+    "ret_4y": 1.14,
+    "ret_5y": null
   },
   "KIRLPNU": {
     "ltp": 684.45,
@@ -11104,7 +11240,9 @@
     "ret_6m": -16.46,
     "ret_1y": 31.65,
     "ret_2y": -18.79,
-    "ret_3y": 141.17
+    "ret_3y": 141.17,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "LCL": {
     "ltp": 469.4,
@@ -11188,7 +11326,13 @@
     "insider_pct": 68.66,
     "ret_1d": -2.32,
     "ret_1w": -3.39,
-    "ret_1m": -6.34
+    "ret_1m": -6.34,
+    "ret_6m": null,
+    "ret_1y": null,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "MSTCLTD": {
     "ltp": 601.35,
@@ -11498,7 +11642,7 @@
     "ret_2y": -9.8,
     "ret_3y": 133.27,
     "ret_4y": 289.85,
-    "ret_5y": 420.32
+    "ret_5y": 420.31
   },
   "WHIRLPOOL": {
     "ltp": 807.45,
@@ -11654,7 +11798,12 @@
     "ret_1d": -0.6,
     "ret_1w": -0.49,
     "ret_1m": 0.16,
-    "ret_6m": -2.73
+    "ret_6m": -2.73,
+    "ret_1y": null,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "DATAPATTNS": {
     "ltp": 5049.0,
@@ -12136,7 +12285,11 @@
     "ret_1w": 0.68,
     "ret_1m": 3.81,
     "ret_6m": -8.99,
-    "ret_1y": -22.26
+    "ret_1y": -22.26,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "MAZDA": {
     "ltp": 280.8,
@@ -12291,7 +12444,11 @@
     "ret_1w": -3.63,
     "ret_1m": -4.72,
     "ret_6m": -26.9,
-    "ret_1y": -22.63
+    "ret_1y": -22.63,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "PITTIENG": {
     "ltp": 893.05,
@@ -12618,7 +12775,8 @@
     "ret_1y": 48.02,
     "ret_2y": 48.0,
     "ret_3y": 240.8,
-    "ret_4y": 406.13
+    "ret_4y": 406.13,
+    "ret_5y": null
   },
   "RAYMONDREL": {
     "ltp": 592.9,
@@ -12694,7 +12852,11 @@
     "ret_1w": -8.03,
     "ret_1m": -2.23,
     "ret_6m": -1.99,
-    "ret_1y": 23.28
+    "ret_1y": 23.28,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "SCI": {
     "ltp": 220.53,
@@ -12857,7 +13019,9 @@
     "ret_6m": 4.97,
     "ret_1y": -24.72,
     "ret_2y": -38.76,
-    "ret_3y": 12.47
+    "ret_3y": 12.47,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "SJVN": {
     "ltp": 53.41,
@@ -13023,7 +13187,11 @@
     "ret_1w": -7.92,
     "ret_1m": 3.08,
     "ret_6m": -4.37,
-    "ret_1y": -9.74
+    "ret_1y": -9.74,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "SUZLON": {
     "ltp": 33.75,
@@ -13262,7 +13430,10 @@
     "ret_1m": -2.97,
     "ret_6m": -7.64,
     "ret_1y": -30.13,
-    "ret_2y": -55.98
+    "ret_2y": -55.98,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "VIYASH": {
     "ltp": 229.61,
@@ -13755,7 +13926,8 @@
     "ret_1y": -16.6,
     "ret_2y": -3.01,
     "ret_3y": 15.36,
-    "ret_4y": 42.95
+    "ret_4y": 42.95,
+    "ret_5y": null
   },
   "FRACTAL": {
     "ltp": 841.7,
@@ -13825,7 +13997,12 @@
     "ret_1d": 0.21,
     "ret_1w": -0.45,
     "ret_1m": 5.44,
-    "ret_6m": -16.33
+    "ret_6m": -16.33,
+    "ret_1y": null,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "GAUDIUMIVF": {
     "ltp": 91.79,
@@ -13890,7 +14067,12 @@
     "ret_1d": -2.53,
     "ret_1w": -6.08,
     "ret_1m": -10.11,
-    "ret_6m": -11.37
+    "ret_6m": -11.37,
+    "ret_1y": null,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "JYOTICNC": {
     "ltp": 1132.3,
@@ -13967,7 +14149,10 @@
     "ret_1m": 8.74,
     "ret_6m": 61.54,
     "ret_1y": 21.75,
-    "ret_2y": -14.82
+    "ret_2y": -14.82,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "RKSWAMY": {
     "ltp": 74.52,
@@ -14042,7 +14227,10 @@
     "ret_1m": -5.03,
     "ret_6m": -23.83,
     "ret_1y": -33.3,
-    "ret_2y": -66.58
+    "ret_2y": -66.58,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "SCODATUBES": {
     "ltp": 82.39,
@@ -14122,7 +14310,11 @@
     "ret_1w": -9.14,
     "ret_1m": -15.39,
     "ret_6m": -38.31,
-    "ret_1y": -47.53
+    "ret_1y": -47.53,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "SUNDRMFAST": {
     "ltp": 1049.9,
@@ -15069,7 +15261,12 @@
     "ret_1d": -1.75,
     "ret_1w": -5.07,
     "ret_1m": -9.16,
-    "ret_6m": 8.56
+    "ret_6m": 8.56,
+    "ret_1y": null,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "ERIS": {
     "ltp": 1269.4,
@@ -15431,7 +15628,8 @@
     "ret_1y": -16.81,
     "ret_2y": -22.16,
     "ret_3y": 101.87,
-    "ret_4y": 272.35
+    "ret_4y": 272.35,
+    "ret_5y": null
   },
   "GRAPHITE": {
     "ltp": 774.7,
@@ -15710,7 +15908,13 @@
     "insider_pct": 59.09,
     "ret_1d": -4.83,
     "ret_1w": -9.59,
-    "ret_1m": 22.25
+    "ret_1m": 22.25,
+    "ret_6m": null,
+    "ret_1y": null,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "HINDWAREAP": {
     "ltp": 196.54,
@@ -15926,7 +16130,10 @@
     "ret_1m": -9.5,
     "ret_6m": -20.06,
     "ret_1y": -37.62,
-    "ret_2y": -1.92
+    "ret_2y": -1.92,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "IRIS": {
     "ltp": 203.04,
@@ -16427,7 +16634,9 @@
     "ret_6m": 29.74,
     "ret_1y": 29.55,
     "ret_2y": 8.21,
-    "ret_3y": 92.35
+    "ret_3y": 92.35,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "MAXIND": {
     "ltp": 147.79,
@@ -17052,7 +17261,9 @@
     "ret_6m": -5.01,
     "ret_1y": -29.42,
     "ret_2y": -46.94,
-    "ret_3y": -29.82
+    "ret_3y": -29.82,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "SCHNEIDER": {
     "ltp": 1061.3,
@@ -17405,7 +17616,10 @@
     "ret_1m": -3.63,
     "ret_6m": -19.13,
     "ret_1y": -0.09,
-    "ret_2y": -30.94
+    "ret_2y": -30.94,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "SJS": {
     "ltp": 2189.2,
@@ -17688,7 +17902,11 @@
     "ret_1w": -2.49,
     "ret_1m": 29.28,
     "ret_6m": 90.93,
-    "ret_1y": 135.31
+    "ret_1y": 135.31,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "TRIVENI": {
     "ltp": 252.02,
@@ -17900,7 +18118,9 @@
     "ret_6m": 2.62,
     "ret_1y": 49.96,
     "ret_2y": 81.89,
-    "ret_3y": 45.01
+    "ret_3y": 45.01,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "VIMTALABS": {
     "ltp": 445.95,
@@ -18212,7 +18432,15 @@
         "buy_avg": 82.26,
         "invested": 616975.0
       }
-    ]
+    ],
+    "ret_1w": -3.04,
+    "ret_1m": -6.88,
+    "ret_6m": -17.54,
+    "ret_1y": -3.69,
+    "ret_2y": 59.79,
+    "ret_3y": 96.2,
+    "ret_4y": 125.71,
+    "ret_5y": 146.06
   },
   "GOLDETF": {
     "ltp": 121.86,
@@ -18230,7 +18458,15 @@
         "buy_avg": 92.04,
         "invested": 312288.4
       }
-    ]
+    ],
+    "ret_1w": -2.95,
+    "ret_1m": -6.76,
+    "ret_6m": -17.24,
+    "ret_1y": -3.63,
+    "ret_2y": 60.04,
+    "ret_3y": 97.69,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "HDFC GOLD ETF FUND OF FUND - DIRECT PLAN": {
     "ltp": 39.7562,
@@ -18500,7 +18736,15 @@
         "buy_avg": 222.0,
         "invested": 24864.0
       }
-    ]
+    ],
+    "ret_1w": -6.22,
+    "ret_1m": -13.5,
+    "ret_6m": -40.91,
+    "ret_1y": -18.41,
+    "ret_2y": 59.19,
+    "ret_3y": 95.58,
+    "ret_4y": null,
+    "ret_5y": null
   },
   "SILVERCASE": {
     "ltp": 14.84,
@@ -18524,6 +18768,34 @@
         "buy_avg": 18.76,
         "invested": 49995.4
       }
-    ]
+    ],
+    "ret_1w": -6.33,
+    "ret_1m": -13.67,
+    "ret_6m": -41.54,
+    "ret_1y": -19.09,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
+  },
+  "HEGRAPHITE": {
+    "ret_1w": -0.59,
+    "ret_1m": null,
+    "ret_6m": null,
+    "ret_1y": null,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
+  },
+  "3BBLACKBIO": {
+    "ret_1w": 1.33,
+    "ret_1m": -4.21,
+    "ret_6m": null,
+    "ret_1y": null,
+    "ret_2y": null,
+    "ret_3y": null,
+    "ret_4y": null,
+    "ret_5y": null
   }
 }
