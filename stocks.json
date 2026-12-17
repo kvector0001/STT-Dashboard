@@ -10584,26 +10584,34 @@
   {
     "ticker": "3BBLACKBIO",
     "name": "3B Blackbio Dx Limited",
-    "sector": "Healthcare",
+    "sector": "Healthcare / Molecular Diagnostics",
     "nse_symbol": "3BBLACKBIO",
     "buy_avg": 1269.5,
-    "moat_type": "Pending",
-    "moat_class": "pending",
-    "conviction": 0,
-    "moat": "Analysis pending — add manually or re-run Claude.ai analysis",
-    "leadership": "Pending",
-    "non_rep": "Pending",
+    "moat_type": "Narrow",
+    "moat_class": "narrow",
+    "conviction": 6,
+    "moat": "India's broadest open-platform PCR kit range: 120+ assays, 40+ CE-IVD marked, CDSCO-licensed top sellers, ISO 13485 (BSI). Management claims about 15% of a Rs 500-600 Cr India molecular-diagnostics (MDx) market, with exports to 70+ countries. About 20-25% of India sales sit on reagent-rental contracts. Ex-Coris MDx sales were Rs 95.2 Cr in FY26 versus Rs 50.5 Cr in FY23, at 40-52% operating margin. The moat is portfolio breadth, regulatory files and installed-base lock-in, not technology: single-test kits (TB, HBV, HCV) are undercut by small makers and Chinese suppliers.",
+    "leadership": "Management-claimed top-tier Indian MDx kit maker (~15% share; unverified). Q2 FY27 (reported 13 Nov 2026): consolidated revenue Rs 48.3 Cr (+42% YoY), PBT Rs 24.3 Cr, PAT Rs 18.0 Cr (+20%). H1 FY27 PAT was Rs 27.0 Cr (-2.5% YoY) after Coris losses. FY26: revenue Rs 141.9 Cr, PAT Rs 59.9 Cr.",
+    "non_rep": "Hard to replicate at the portfolio level: 120+ validated assays, 16 years of CDSCO/CE-IVD files, the IVDR notified-body process (BSI QMS audit passed Nov 2025) and rental placements. Easy at the single-analyte level, so the real moat is panels, oncology and AMR, not commodity PCR kits.",
     "tailwinds": [
-      "Pending analysis"
+      "India MDx market growing 8-10% a year; FY27 guidance 15-20% (Jun and Nov 2026)",
+      "Exports +25% in FY26 (Rs 21.4 Cr); new LATAM/SE Asia registrations in progress",
+      "AMR rapid tests: Coris IVDR on 2 products, US FDA path for RESIST-5 (sales FY28+)",
+      "Net cash about Rs 230-270 Cr, debt-free, 50% capacity use; Epistem UK NGS deal (23 Nov 2026)"
     ],
     "risks": [
-      "Pending analysis"
+      "Flu/dengue seasonality: Q2 FY27 had ~Rs 5.5 Cr spike that has subsided; FY26 domestic grew only ~7%",
+      "Coris H1 FY27 EBITDA loss Rs 3.3 Cr; profit relies on one HAT order in Q3",
+      "IVDR certificates pending (legacy sales allowed to 31 Dec 2028); Middle East orders hit by geopolitics",
+      "Family-run board with CFO = promoter WTD; 20-33% of PBT is treasury income; 129 debtor days"
     ],
     "track": [
-      "Add tracking KPIs"
+      "3B India MDx sales growth vs 15-20% guide, and export sales (H1 FY26 base Rs 12.5 Cr)",
+      "Coris EBITDA turn in H2 FY27 and timing of IVDR/US FDA milestones",
+      "Debtor days (129 in FY26), CFO/PAT (~90% over 5 years) and promoter holding/pledge (40.95%, nil)"
     ],
-    "mcap_cr": 1112.83,
-    "pe": 19.311886,
+    "mcap_cr": 1113,
+    "pe": 18.9,
     "roe": 18.0,
     "ocf_cr": 58.64,
     "debt_to_equity": 0.876,
@@ -10612,6 +10620,8 @@
     "div_yield": 39.0,
     "pat_cagr": 19.8,
     "rev_cagr": 42.4,
-    "mcap_3y": null
+    "mcap_3y": null,
+    "sector_group": "Healthcare & Hospitals",
+    "change_remark": "Initial analysis (17 Dec 2026): Q2 FY27 (13 Nov 2026) revenue Rs 48.3 Cr (+42%) and PAT Rs 18.0 Cr (+20%) were flu-spike aided and H1 FY27 PAT is flat (Rs 27.0 Cr vs Rs 27.7 Cr) on Coris losses; promoter 40.95% with no pledge and net cash of ~Rs 230-270 Cr."
   }
 ]

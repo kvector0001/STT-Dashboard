@@ -11230,5 +11230,53 @@
    "name": "Bharat Gears",
    "why": "Lowest indicative score: auto-linked, sub-scale gears (not re-researched on 8 Dec 2026)"
   }
+ },
+ "3BBLACKBIO": {
+  "set": "Listed Indian diagnostics ecosystem (kit makers plus lab-service peers; Screener peer set)",
+  "of": 6,
+  "rank": 3,
+  "action": "HOLD",
+  "peers": [
+   {
+    "name": "Thyrocare Technologies",
+    "score": 6.7,
+    "verdict": "STRONG"
+   },
+   {
+    "name": "Molbio Diagnostics",
+    "score": 6.4,
+    "verdict": "SOLID"
+   },
+   {
+    "name": "3B BlackBio Dx",
+    "score": 6.3,
+    "verdict": "SOLID",
+    "self": true
+   },
+   {
+    "name": "Metropolis Healthcare",
+    "score": 6.2,
+    "verdict": "SOLID"
+   },
+   {
+    "name": "Q-Line Biotech",
+    "score": 5.5,
+    "verdict": "AVERAGE"
+   },
+   {
+    "name": "Avience Biomedicals",
+    "score": 5.0,
+    "verdict": "AVERAGE"
+   }
+  ],
+  "why": "3B has the best valuation-to-quality mix in the set (P/E 19 vs Molbio 227, Thyrocare 46, Metropolis 56) with net cash and 25% ROCE, but a narrower moat and lumpier organic growth than scale leaders. Peer scores other than 3B are indicative only.",
+  "best_own": {
+   "name": "Thyrocare Technologies",
+   "why": "ROCE 35%, asset-light, Q2 FY27 sales +25%, 1.9% yield (Screener, 17 Dec 2026; not independently diligenced)"
+  },
+  "avoid": {
+   "name": "Molbio Diagnostics",
+   "why": "P/E 227 vs Q2 FY27 sales -55% and PAT -86% YoY; government-tender lumpiness, listed only in 2026"
+  }
  }
 }

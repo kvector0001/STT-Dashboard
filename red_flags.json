@@ -7627,5 +7627,39 @@
   ],
   "summary": "No critical flags found. Yahoo's -11.9% OPM is an aggregator artefact: the legal entity had nil revenue in FY26, and audited H1 FY27 operating margin is ~33%. Amber items are one-off income in FY26, related-party concentration, heavy working capital and a Q2 profit decline.",
   "sources": "TPTL IM (6 Oct 2026); Q2 FY27 release and call (23/26 Oct 2026); ICRA rationale (1 Dec 2026); StockWatch Q2 analysis (23 Oct 2026); BSE price page (Dec 2026)"
+ },
+ "3BBLACKBIO": {
+  "score": 6.55,
+  "verdict": "MINOR",
+  "confidence": "Moderate",
+  "updated": "2026-12-17",
+  "categories": {
+   "accounting": {
+    "score": 6.5,
+    "reason": "Unqualified FY26 audit and clean Q2 FY27 limited review, no fraud reports; but 129 debtor days and 5-yr CFO about 90% of PAT (Rs 179 Cr vs Rs 198 Cr, FY22-26)."
+   },
+   "governance": {
+    "score": 6.0,
+    "reason": "No SEBI action found, no pledge, independent directors 3 of 6, none resigned FY26; BSE Reg 17(1A)/19 fines FY25 and CFO-promoter overlap; KMP/relative pay Rs 3.7 Cr standalone (Rs 5.1 Cr consolidated)."
+   },
+   "financial": {
+    "score": 8.0,
+    "reason": "Borrowings ~Rs 3 Cr, consolidated cash plus investments ~Rs 274 Cr at Sep 2026 (Rs 106 Cr cash/FDs + Rs 169 Cr investments), FY26 CFO Rs 52 Cr, FCF Rs 27 Cr; core profit ex-treasury is thinner."
+   },
+   "business": {
+    "score": 6.0,
+    "reason": "COVID base (FY21 revenue Rs 227 Cr) fully normalised, seasonal/tender lumpiness, Chinese and small-player price pressure, IVDR/CDSCO regulatory dependence, Coris single-contract profit, agro ~7% of sales."
+   }
+  },
+  "critical_flags": [],
+  "amber_flags": [
+   "Receivables: 129 debtor days and 187 inventory days in FY26; consolidated receivables Rs 64 Cr at Sep 2026 vs Rs 50 Cr in Mar 2026; management admits a 'liberal credit policy' to hold customers",
+   "Earnings quality: other income Rs 25.6 Cr = ~33% of FY26 PBT (Rs 77.0 Cr) and ~29% in H1 FY27 (Rs 10.9 Cr of Rs 37.5 Cr)",
+   "Q2 FY27 beat aided by a ~Rs 5.5 Cr flu spike (3B MDx +36% reported, ~+14% ex-spike); H1 FY27 PAT -2.5% YoY",
+   "Coris: H1 FY27 EBITDA loss Rs 3.3 Cr; profits depend on a EUR 6.0M Belgian HAT contract (EUR 1.41M due Dec 2026) and an unapproved US FDA path",
+   "Governance: family board, CFO = WTD promoter, BSE penalties FY25, GST show-cause Rs 1.07 Cr (28 Jun 2025, agro micro-nutrients; outcome not found); no credit rating since CARE withdrawal in 2019"
+  ],
+  "summary": "No critical flags found: unqualified audit opinions, no SEBI action, no pledge, near-zero debt. Amber items are high receivables, large treasury income share, a flu-spike-aided Q2 FY27, the loss-making Coris unit and family-dominated governance.",
+  "sources": "Q2 FY27 results and limited review (13 Nov 2026); AR FY26 (Aug 2026); Screener (17 Dec 2026); BSE Reg 30 GST notice (30 Jun 2025); Reg 31(4) disclosure (Apr 2026); Nov 2026 presentation"
  }
 }

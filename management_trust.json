@@ -6992,5 +6992,35 @@
   },
   "summary": "The Sawhney family (Dhruv M. Sawhney, 82, Chairman; Tarun Sawhney, Vice Chairman & MD) runs the group behind Triveni Turbine; promoters plus TEIL hold 72.4%, 0% pledged, with 20% of capital locked for 3 years. Standalone record is only two quarters: Q2 PAT −21% YoY, no formal guidance, and ~25% of FY26 sales go to sister company Triveni Turbine.",
   "sources": "TPTL Information Memorandum (6 Oct 2026); Q2 FY27 press release (23 Oct 2026) and call (26 Oct 2026); ICRA (1 Dec 2026); Trendlyne/StocksSena shareholding (12 Oct 2026); TEIL record-date notice (11 Jul 2026)"
+ },
+ "3BBLACKBIO": {
+  "score": 6.33,
+  "verdict": "MODERATE",
+  "confidence": "Moderate",
+  "updated": "2026-12-17",
+  "pillars": {
+   "promoter_profile": {
+    "score": 6.5,
+    "reason": "Dubey family: Kilpest since 1972, MDx since 2010; CMD Dhirendra Dubey and WTD/CFO Nikhil Dubey are brothers, mother Mithla Dubey is a non-executive director; walked away from overpriced M&A, bought Coris at 29 Aug 2025 for GBP 2.15M upfront."
+   },
+   "ownership_behaviour": {
+    "score": 7.0,
+    "reason": "Promoter 40.95% (Sep 2026) vs 41.28% since Mar 2024; no pledge FY26 (Reg 31(4)); CMD bought 1,000 shares 24 Jun 2026; 400-share promoter-group sale Dec 2025; 85.83 lakh shares unchanged since the merger."
+   },
+   "capital_allocation": {
+    "score": 6.0,
+    "reason": "Debt-free, ROCE 25% / ROE 20%, but ~Rs 230-270 Cr cash/investments (~22% of mcap) with a 7% payout (Rs 5/share FY26); Coris (EBITDA loss Rs 3.3 Cr H1 FY27) unproven; Epistem is a small GBP 723k add-on."
+   },
+   "governance": {
+    "score": 5.5,
+    "reason": "3 of 6 directors are family; CFO is the promoter WTD; BSE fines in FY25 under Reg 17(1A) and Reg 19 (Rs 2.15 lakh paid 24 Mar 2026, Rs 2.0 lakh waived); regional auditor Baheti & Co (2nd term ends 2027); 2023 merger with a promoter-owned entity at 8.33:1."
+   },
+   "execution": {
+    "score": 6.5,
+    "reason": "Ex-Coris MDx sales Rs 50.5 Cr (FY23) to Rs 95.2 Cr (FY26); exports Rs 6.9 Cr to Rs 21.4 Cr; but FY26 guide of 15-20% domestic / 20-25% export gave 3B MDx +10.4%, cut to 10-15% in Feb 2026; FY27 H1 ex-Coris revenue +22%."
+   }
+  },
+  "summary": "Dubey-family promoters have run the business since 1972, with stable holding, zero pledge, no equity dilution since the 2023-24 merger, and regular concalls. Execution is mixed: they guided 15-20% for FY26 and delivered about 10%, cut guidance in Feb 2026, and Coris is loss-making so far. Cash is hoarded at a 7% dividend payout.",
+  "sources": "Screener shareholding (17 Dec 2026); AR FY26 (Aug 2026); Q4 FY26 concall (1 Jun 2026); Aug 2025 and Feb 2026 concalls; Reg 29 filings (Dec 2025, Jun 2026); Q2 FY27 presentation (13 Nov 2026)"
  }
 }
