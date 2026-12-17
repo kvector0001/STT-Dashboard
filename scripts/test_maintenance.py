@@ -12,6 +12,7 @@ import fetch_extended_data
 from portfolio_data import (apply_missing_price_fallback,
                            apply_sheet_price_fallback, extract_cash_rows)
 from score_companies import is_company_holding
+import telegram_alert
 from yahoo_symbols import yahoo_symbol_candidates
 
 
@@ -126,6 +127,33 @@ class MaintenanceTests(unittest.TestCase):
                 self.assertNotIn("Infinity", text)
             with open(prices_path, encoding="utf-8") as f:
                 self.assertEqual(json.load(f), {"X": {"ret_1w": None, "ret_1m": 5.0}})
+
+
+class TelegramMoversTests(unittest.TestCase):
+    def test_price_volume_message_shows_today_and_this_week_not_yesterday(self):
+        held = [
+            ("TODAYUP", {"ret_1d": 6.2, "vol_today_ratio": 2.0, "mv_yest": {"r": 7.0, "v": 4.0},
+                         "movers": "V+P", "movers_w": "No"}),
+            ("YDAYONLY", {"ret_1d": 0.4, "vol_today_ratio": 0.9, "mv_yest": {"r": 10.2, "v": 39.0}, "movers_w": "No"}),
+            ("WEEKUP", {"ret_1d": 1.0, "vol_today_ratio": 1.1, "ret_1w": 12.4, "vol_week_ratio": 1.8,
+                        "movers_w": "\U0001f4c8"}),
+        ]
+        msg = telegram_alert.weekday_messages(held, [], with_news=False)[0][1]
+        self.assertIn("<b>TODAY \u2014 1</b>", msg)
+        self.assertIn("<b>TODAYUP</b>  \U0001f7e2 +6.2% on 2.0\u00d7 vol  V+P", msg)
+        self.assertNotIn("YDAYONLY", msg)
+        self.assertNotIn("yday", msg)
+        self.assertIn("<b>THIS WEEK \u2014 1</b>", msg)
+        self.assertIn("<b>WEEKUP</b>  \U0001f7e2 +12.4% on 1.8\u00d7 weekly vol  \U0001f4c8", msg)
+        self.assertIn("\U0001f4c8 trending up", msg)
+        self.assertLess(msg.index("TODAY \u2014"), msg.index("THIS WEEK \u2014"))
+
+    def test_weekly_movers_still_listed_when_nothing_moved_today(self):
+        held = [("WEEKDN", {"ret_1d": -0.5, "vol_today_ratio": 0.8, "ret_1w": -9.1, "vol_week_ratio": 1.6,
+                            "movers_w": "\U0001f4c9"})]
+        msg = telegram_alert.weekday_messages(held, [], with_news=False)[0][1]
+        self.assertIn("No price + volume movers yet today.", msg)
+        self.assertIn("<b>WEEKDN</b>  \U0001f534 -9.1% on 1.6\u00d7 weekly vol  \U0001f4c9", msg)
 
 
 if __name__ == "__main__":

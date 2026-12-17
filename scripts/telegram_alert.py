@@ -3,7 +3,7 @@
 
 What is sent depends on the IST time of the run (or --slot):
   morning / midday / close (9:30, 12:30, 2:30) : two messages, each with unsent key news per stock
-      1. Price moves ±5% (any volume)   2. Price + volume moves (today or yesterday)
+      1. Price moves ±5% (any volume)   2. Price + volume moves (today, plus this week's Mov(Wk) movers)
   after   (>=15:00)   : nothing (post-close price/action-log refresh only)
   --weekend           : top 5 gainers/losers of the week and month + the news behind them
 News already sent (telegram_sent.json) is never sent again.
@@ -212,15 +212,26 @@ def is_vp_move(ret, vol):
 
 
 def vp_movers(held):
-    """{ticker: [(label, ret %, vol x), ...]} for held stocks that were volume+price movers today or yesterday."""
-    out = {}
-    for tk, s in held:
-        y = s.get("mv_yest") or {}
-        hits = [(lbl, r, v) for lbl, r, v in (("today", s.get("ret_1d"), s.get("vol_today_ratio")),
-                                              ("yday", y.get("r"), y.get("v"))) if is_vp_move(r, v)]
-        if hits:
-            out[tk] = hits
-    return out
+    """[(ticker, ret %, vol x)] for held stocks that are volume + price movers today, biggest move first."""
+    rows = [(tk, s.get("ret_1d"), s.get("vol_today_ratio")) for tk, s in held
+            if is_vp_move(s.get("ret_1d"), s.get("vol_today_ratio"))]
+    return sorted(rows, key=lambda r: -abs(r[1]))
+
+
+# Weekly tags (dashboard Mov(Wk) column) with a plain-language meaning for the Telegram legend.
+WEEK_TAG_MEANING = {
+    "\U0001f525": "lifetime-high breakout", "\U0001f680": "52-week-high breakout",
+    "\U0001f4c8": "trending up", "\U0001f53c": "buying at the lows",
+    "\U0001f9ca": "lifetime-low breakdown", "\u2744\ufe0f": "52-week-low breakdown",
+    "\U0001f4c9": "trending down", "\U0001f53b": "selling at the highs", "V": "heavy volume",
+}
+
+
+def weekly_movers(held):
+    """[(ticker, 1W ret %, weekly vol x, tag)] for held stocks with a dashboard Mov(Wk) signal, biggest move first."""
+    rows = [(tk, s.get("ret_1w"), s.get("vol_week_ratio"), s.get("movers_w")) for tk, s in held
+            if s.get("movers_w") not in BLANK]
+    return sorted(rows, key=lambda r: -abs(r[1]) if isinstance(r[1], (int, float)) else 0)
 
 
 def load_sent():
@@ -275,13 +286,17 @@ def _pick(it, tk, sent, since):
 
 def moves_message(title, note, rows, by_tk, sent, empty):
     """One weekday message: each stock's line, then its unsent key news (today/yesterday, up to 3).
-    rows = [(ticker, header line)] in display order. Returns (text, new sent-entries)."""
+    rows = [(ticker, header line)] in display order; ticker None = a plain line with no news.
+    Returns (text, new sent-entries)."""
     yday = (datetime.now(IST) - timedelta(days=1)).strftime("%Y-%m-%d")
     lines, new = [f"<b>{title}</b>", f"<i>{note}</i>", ""], []
     if not rows:
         lines.append(empty)
         return "\n".join(lines), new
     for tk, head in rows:
+        if tk is None:
+            lines.append(head)
+            continue
         picked = []
         if by_tk is not None:
             try:
@@ -298,15 +313,17 @@ def moves_message(title, note, rows, by_tk, sent, empty):
 
 
 def weekday_messages(held, sent, with_news=True):
-    """The two weekday messages (9:30, 12:30, 2:30): price-only moves, then price + volume moves, each with news."""
+    """The two weekday messages (9:30, 12:30, 2:30): price-only moves, then price + volume moves
+    (today's movers with news, then this week's Mov(Wk) movers), each with news."""
     now = datetime.now(IST)
     big = sorted(((tk, s["ret_1d"]) for tk, s in held
                   if isinstance(s.get("ret_1d"), (int, float)) and abs(s["ret_1d"]) >= BIG_MOVE), key=lambda x: -abs(x[1]))
-    vp = sorted(vp_movers(held).items(), key=lambda kv: -max(abs(r) for _, r, _ in kv[1]))
+    vp = vp_movers(held)
+    wk = weekly_movers(held)
     by_tk = None
     if with_news:
         try:
-            by_tk = _collect({tk for tk, _ in big} | {tk for tk, _ in vp}, 2)
+            by_tk = _collect({tk for tk, _ in big} | {tk for tk, _, _ in vp}, 2)
         except Exception as e:
             print(f"  news fetch failed ({type(e).__name__}: {e}) - sending prices only")
     tags = dict(held)
@@ -314,14 +331,26 @@ def weekday_messages(held, sent, with_news=True):
         f"\u26a1 Price moves \u00b1{BIG_MOVE:.0f}% \u2014 {now:%a %d %b, %H:%M}", "Any holding moving 5%+ today, whatever the volume",
         [(tk, f"<b>{_h(tk)}</b>  {_pct(r)}") for tk, r in big], by_tk, sent, "No holding has moved \u00b15% today.")
     vp_rows = []
-    for tk, hits in vp:
-        tag = tags[tk].get("movers")
-        head = " \u00b7 ".join(f"{lbl} {_pct(r)} on {v:.1f}\u00d7 vol" for lbl, r, v in hits)
-        vp_rows.append((tk, f"<b>{_h(tk)}</b>  {head}" + (f"  {_h(tag)}" if tag not in BLANK else "")))
+    if vp or wk:
+        vp_rows.append((None, f"<b>TODAY \u2014 {len(vp)}</b>"))
+        for tk, r, v in vp:
+            tag = tags[tk].get("movers")
+            vp_rows.append((tk, f"<b>{_h(tk)}</b>  {_pct(r)} on {v:.1f}\u00d7 vol" + (f"  {_h(tag)}" if tag not in BLANK else "")))
+        if not vp:
+            vp_rows.append((None, "No price + volume movers yet today."))
+        vp_rows += [(None, ""), (None, f"<b>THIS WEEK \u2014 {len(wk)}</b>")]
+        for tk, r, v, tag in wk:
+            vol = f" on {v:.1f}\u00d7 weekly vol" if isinstance(v, (int, float)) else ""
+            vp_rows.append((None, f"<b>{_h(tk)}</b>  {_pct(r)}{vol}  {_h(tag)}"))
+        if not wk:
+            vp_rows.append((None, "No weekly movers."))
+        seen = [t for t in WEEK_TAG_MEANING if any(row[3] == t for row in wk)]
+        if seen:
+            vp_rows.append((None, "<i>" + " \u00b7 ".join(f"{_h(t)} {WEEK_TAG_MEANING[t]}" for t in seen) + "</i>"))
     msg2, new2 = moves_message(
         f"\U0001f4ca Price + volume moves \u2014 {now:%a %d %b, %H:%M}",
-        "5%+ on 1.5\u00d7 normal volume, or 3%+ on 3\u00d7 \u2014 today or yesterday",
-        vp_rows, by_tk, sent + new1, "No price + volume movers.")
+        "Today: 5%+ on 1.5\u00d7 normal volume, or 3%+ on 3\u00d7 \u00b7 This week: the dashboard's Mov(Wk) signal (5-day move + volume)",
+        vp_rows, by_tk, sent + new1, "No price + volume movers today or this week.")
     return [msg1, msg2], new1 + new2
 
 
