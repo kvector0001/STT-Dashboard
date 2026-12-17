@@ -107,6 +107,26 @@ class MaintenanceTests(unittest.TestCase):
             with open(prices_path, encoding="utf-8") as f:
                 self.assertEqual(json.load(f), {})
 
+    def test_premarket_blank_bar_still_gives_valid_returns_and_json(self):
+        # Pre-market, Yahoo appends today's bar with no close; returns must use the last real close.
+        closes = [100.0] * 4 + [110.0, 121.0, float("nan")]
+        hist = pd.DataFrame({"Close": closes})
+        self.assertEqual(fetch_extended_data.get_return(hist, 6), 21.0)
+        with tempfile.TemporaryDirectory() as temp_dir:
+            stocks_path = os.path.join(temp_dir, "stocks.json")
+            prices_path = os.path.join(temp_dir, "prices.json")
+            with patch.object(fetch_extended_data, "STOCKS_PATH", stocks_path), \
+                    patch.object(fetch_extended_data, "PRICES_PATH", prices_path):
+                fetch_extended_data.save_data([{"ticker": "X", "mcap_3y": float("nan")}],
+                                              {"X": {"ret_1w": float("inf"), "ret_1m": 5.0}})
+            for path in (stocks_path, prices_path):
+                with open(path, encoding="utf-8") as f:
+                    text = f.read()
+                self.assertNotIn("NaN", text)
+                self.assertNotIn("Infinity", text)
+            with open(prices_path, encoding="utf-8") as f:
+                self.assertEqual(json.load(f), {"X": {"ret_1w": None, "ret_1m": 5.0}})
+
 
 if __name__ == "__main__":
     unittest.main()

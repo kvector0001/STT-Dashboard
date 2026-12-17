@@ -4,6 +4,7 @@ Updates stocks.json with fundamental data and prices.json with returns.
 """
 
 import json
+import math
 import os
 import time
 from datetime import datetime, timezone, timedelta
@@ -17,17 +18,30 @@ STOCKS_PATH = "stocks.json"
 PRICES_PATH = "prices.json"
 
 
+def _finite(obj):
+    """Replace float NaN/Inf with None: browsers reject them in JSON (the dashboard then fails to load)."""
+    if isinstance(obj, dict):
+        return {k: _finite(v) for k, v in obj.items()}
+    if isinstance(obj, list):
+        return [_finite(v) for v in obj]
+    if isinstance(obj, float) and not math.isfinite(obj):
+        return None
+    return obj
+
+
 def save_data(stocks, prices):
     with open(STOCKS_PATH, "w", encoding="utf-8") as f:
-        json.dump(stocks, f, indent=2, ensure_ascii=False)
+        json.dump(_finite(stocks), f, indent=2, ensure_ascii=False, allow_nan=False)
     with open(PRICES_PATH, "w", encoding="utf-8") as f:
-        json.dump(prices, f, indent=2, ensure_ascii=False)
+        json.dump(_finite(prices), f, indent=2, ensure_ascii=False, allow_nan=False)
 
 def get_return(hist, days):
-    if len(hist) < days: return None
-    current = hist['Close'].iloc[-1]
-    past = hist['Close'].iloc[-days]
-    if past == 0 or pd.isna(past): return None
+    # Before the market opens Yahoo adds today's bar with no close yet; use the last real closes.
+    close = hist['Close'].dropna()
+    if len(close) < days: return None
+    current = close.iloc[-1]
+    past = close.iloc[-days]
+    if past == 0: return None
     return round(((current / past) - 1) * 100, 2)
 
 def fetch_all():

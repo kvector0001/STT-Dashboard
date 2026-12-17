@@ -1523,7 +1523,7 @@ except Exception as e:
 
 # ── Save updated stocks.json (names populated for placeholders) ───────────────
 with open(stocks_path, "w", encoding="utf-8") as f:
-    json.dump(stocks, f, indent=2, ensure_ascii=False)
+    json.dump(sanitise(stocks), f, indent=2, ensure_ascii=False)
 
 print(f"\n{'='*55}")
 print(f"[SUCCESS] prices.json updated — {success}/{len(portfolio)} stocks fetched")
