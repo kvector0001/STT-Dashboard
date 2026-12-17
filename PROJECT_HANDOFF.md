@@ -18,7 +18,7 @@ The momentum framework is a portfolio monitor, not a screener. Do not introduce 
 - `scripts/score_companies.py`: Management Trust and Red Flags datasets and reports.
 - `scripts/build_quality_score.py`, `scripts/build_peer_rank.py`, and `scripts/build_peer_verdict.py`: Qualitative quality and peer datasets.
 - `.github/workflows/refresh-prices.yml`: Scheduled and manual GitHub Actions refresh.
-- `manifest.json` and `sw.js`: Installable PWA with network-first caching.
+- `manifest.json` and `sw.js`: Installable PWA. The app page is served cache-first (refreshed in the background); data requests stay network-first and are cached as one entry per file, so the installed app draws the last downloaded data instantly and works offline.
 
 ## Running Locally
 

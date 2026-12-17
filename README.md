@@ -5,7 +5,11 @@ A self-hosted Indian stock portfolio fundamental analysis dashboard deployed on 
 ## Features
 - 📊 Real-time price refresh via GitHub Actions + yfinance (free, zero cost)
 - 🏛️ Moat analysis, tailwinds, risks, and tracking KPIs per stock
-- 📱 Mobile-first PWA — works as a bookmarked app on your phone
+- 📱 Mobile-first PWA — works as a bookmarked app on your phone. Once installed, it
+  opens instantly with the last downloaded data, refreshes from GitHub in the
+  background and redraws only if the data changed. Page-code updates apply on the
+  second launch after a deploy. Deep Analysis cards are built when that tab opens,
+  and the Excel library loads after the first paint.
 - 🔍 Filter by moat type, conviction, profit/loss; search by ticker or name
 - 🌙 Dark mode dashboard
 - News/filings: headline-based positive (green), neutral (yellow), and negative

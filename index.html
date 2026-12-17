@@ -10,7 +10,6 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Portfolio" />
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
   <script>
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', () => {
@@ -1551,8 +1550,19 @@ Example:
 <script>
 console.log('Script starting...');
 // ── Utilities ──────────────────────────────────────────────────────────────
+// Number#toLocaleString builds a new Intl.NumberFormat on every call, which dominated table
+// rendering on phones. Reusing one formatter per option set gives byte-identical output.
+const _nfCache = new Map();
+function locNum(n, minFD, maxFD) {
+  const opts = minFD === undefined ? undefined : { minimumFractionDigits: minFD, maximumFractionDigits: maxFD };
+  if (typeof n !== 'number') return n.toLocaleString('en-IN', opts);
+  const key = opts ? minFD + ',' + maxFD : '';
+  let nf = _nfCache.get(key);
+  if (!nf) { nf = new Intl.NumberFormat('en-IN', opts); _nfCache.set(key, nf); }
+  return nf.format(n);
+}
 const fmt = (n, digits=2) =>
-  n == null ? '—' : n.toLocaleString('en-IN', {minimumFractionDigits: digits, maximumFractionDigits: digits});
+  n == null ? '—' : locNum(n, digits, digits);
 const fmtRs = (n) =>
   n == null ? '—' : '₹' + fmt(Math.abs(n), 0);
 const fmtPct = (n) =>
@@ -1630,7 +1640,7 @@ function renderCard(s) {
   const pnlAbs  = s.pnl_abs != null
     ? (s.pnl_abs >= 0 ? '+' : '-') + '₹' + fmt(Math.abs(s.pnl_abs), 0)
     : '—';
-  const qty     = priv(s.quantity != null ? s.quantity.toLocaleString('en-IN') : '—');
+  const qty     = priv(s.quantity != null ? locNum(s.quantity) : '—');
   const invested = (s.buy_avg && s.quantity) ? s.buy_avg * s.quantity : 0;
   const currentVal = (s.ltp && s.quantity) ? s.ltp * s.quantity : 0;
 
@@ -1813,7 +1823,7 @@ function renderCard(s) {
             const inv = (a.invested != null) ? a.invested : ((a.buy_avg||0)*(a.qty||0));
             const pres = (s.ltp||0)*(a.qty||0);
             const pl = inv > 0 ? ((pres-inv)/inv*100) : 0;
-            return `<tr><td>${esc(a.name)}</td><td>${priv((a.qty||0).toLocaleString('en-IN'))}</td><td>${priv('₹'+fmt(a.buy_avg))}</td><td>${priv('₹'+fmt(inv,0))}</td><td>${priv('₹'+fmt(pres,0))}</td><td class="${pl>=0?'pos':'neg'}">${priv(fmtPct(pl))}</td></tr>`;
+            return `<tr><td>${esc(a.name)}</td><td>${priv(locNum(a.qty||0))}</td><td>${priv('₹'+fmt(a.buy_avg))}</td><td>${priv('₹'+fmt(inv,0))}</td><td>${priv('₹'+fmt(pres,0))}</td><td class="${pl>=0?'pos':'neg'}">${priv(fmtPct(pl))}</td></tr>`;
           }).join('')}
         </tbody>
       </table>
@@ -4235,7 +4245,7 @@ function renderCallsHistory() {
     }
     return `<th style="text-align:${left ? 'left' : 'right'}"><span class="ia-sort" onclick="callsSort=(callsSort.by==='${k}'?{by:'${k}',dir:(callsSort.dir==='asc'?'desc':'asc')}:{by:'${k}',dir:'asc'});renderCallsHistory()">${label}${arrow}</span>${funnel}${menu}</th>`;
   };
-  const fmt = (v, d = 0) => v == null ? '—' : (typeof v === 'number' ? v.toLocaleString('en-IN', { minimumFractionDigits: d, maximumFractionDigits: d }) : v);
+  const fmt = (v, d = 0) => v == null ? '—' : (typeof v === 'number' ? locNum(v, d, d) : v);
   const pct = v => v == null ? '<span style="color:var(--text3)">—</span>' : `<span style="color:${iaColor(v)};font-weight:600">${v >= 0 ? '+' : ''}${v.toFixed(0)}%</span>`;
   const mbBadge = m => m === 'MUSTBUY' ? '<span style="color:var(--green);font-weight:700">⭐ MB</span>' : m === 'BULLISH' ? '<span style="color:var(--blue-text);font-weight:600">🔼 Bullish</span>' : '';
   const nF = Object.values(callsF).reduce((n, s) => n + s.size, 0);
@@ -5345,6 +5355,7 @@ function renderAnalysisTable() {
   if (activeArr) activeArr.textContent = analysisSortDir === 'desc' ? '↓' : '↑';
 
   visibleStocks.length = 0;
+  const totalPortfolio = allStocks.reduce((sum, st) => sum + (st.ltp || 0) * (st.quantity || 0), 0);
 
   stocks.forEach(s => {
     if (!rowPassesAnalysisFilters(s)) return;
@@ -5352,7 +5363,7 @@ function renderAnalysisTable() {
     const pnlAbs = (s.pnl_abs || 0);
     const pnlPct = (s.pnl_pct || 0);
 
-    const f = (val, dec=0) => val != null ? val.toLocaleString('en-IN', {minimumFractionDigits: dec, maximumFractionDigits: dec}) : '—';
+    const f = (val, dec=0) => val != null ? locNum(val, dec, dec) : '—';
     const pc = (val) => val != null ? (val >= 0 ? 'pos' : 'neg') : '';
     const fp = (val, dec=1) => val != null ? f(val, dec) + '%' : '—';
     const fVol = (v) => v != null ? v.toFixed(1) + 'x' : '—';
@@ -5368,7 +5379,6 @@ function renderAnalysisTable() {
     const pbClass = (v) => v == null ? '' : v <= 1 ? 'pos' : v <= 3 ? 'amber' : 'neg';
     const evClass = (v) => v == null ? '' : v <= 10 ? 'pos' : v <= 20 ? 'amber' : 'neg';
     const deClass = (v) => v == null ? '' : v <= 30 ? 'pos' : v <= 100 ? 'amber' : 'neg';
-    const totalPortfolio = allStocks.reduce((sum, st) => sum + (st.ltp || 0) * (st.quantity || 0), 0);
     const portPct = (totalPortfolio > 0 && s.pres_value > 0) ? (s.pres_value / totalPortfolio * 100).toFixed(1) + '%' : '';
 
     const tr = document.createElement('tr');
@@ -5443,14 +5453,14 @@ function renderAnalysisTable() {
         const inv = (a.invested != null) ? a.invested : ((a.buy_avg || 0) * (a.qty || 0));
         const pres = (s.ltp || 0) * (a.qty || 0);
         const pl = inv > 0 ? ((pres - inv) / inv * 100) : 0;
-        return `<tr><td>${esc(a.name)}</td><td style="text-align:right">${prv((a.qty||0).toLocaleString('en-IN'))}</td><td style="text-align:right">${prv('\u20b9'+f(a.buy_avg))}</td><td style="text-align:right">${s.ltp!=null?'\u20b9'+f(s.ltp,2):'\u2014'}</td><td style="text-align:right">${prv('\u20b9'+f(inv,0))}</td><td style="text-align:right">${prv('\u20b9'+f(pres,0))}</td><td style="text-align:right;color:${pl>=0?'var(--green-text)':'var(--red-text)'}">${prv((pl>=0?'+':'')+pl.toFixed(1)+'%')}</td></tr>`;
+        return `<tr><td>${esc(a.name)}</td><td style="text-align:right">${prv(locNum(a.qty||0))}</td><td style="text-align:right">${prv('\u20b9'+f(a.buy_avg))}</td><td style="text-align:right">${s.ltp!=null?'\u20b9'+f(s.ltp,2):'\u2014'}</td><td style="text-align:right">${prv('\u20b9'+f(inv,0))}</td><td style="text-align:right">${prv('\u20b9'+f(pres,0))}</td><td style="text-align:right;color:${pl>=0?'var(--green-text)':'var(--red-text)'}">${prv((pl>=0?'+':'')+pl.toFixed(1)+'%')}</td></tr>`;
       }).join('');
       const tQty = s.accounts.reduce((n, a) => n + (a.qty || 0), 0);
       const tInv = s.accounts.reduce((n, a) => n + ((a.invested != null) ? a.invested : ((a.buy_avg || 0) * (a.qty || 0))), 0);
       const tPres = (s.ltp || 0) * tQty;
       const tPl = tInv > 0 ? ((tPres - tInv) / tInv * 100) : 0;
       const tBuyAvg = tQty > 0 ? tInv / tQty : 0;
-      const totalRow = `<tr style="font-weight:700;border-top:1px solid var(--border);"><td style="padding-top:3px;">Total</td><td style="text-align:right;padding-top:3px;">${prv(tQty.toLocaleString('en-IN'))}</td><td style="text-align:right;padding-top:3px;">${prv('\u20b9'+f(tBuyAvg))}</td><td style="text-align:right;padding-top:3px;">${s.ltp!=null?'\u20b9'+f(s.ltp,2):'\u2014'}</td><td style="text-align:right;padding-top:3px;">${prv('\u20b9'+f(tInv,0))}</td><td style="text-align:right;padding-top:3px;">${prv('\u20b9'+f(tPres,0))}</td><td style="text-align:right;padding-top:3px;color:${tPl>=0?'var(--green-text)':'var(--red-text)'}">${prv((tPl>=0?'+':'')+tPl.toFixed(1)+'%')}</td></tr>`;
+      const totalRow = `<tr style="font-weight:700;border-top:1px solid var(--border);"><td style="padding-top:3px;">Total</td><td style="text-align:right;padding-top:3px;">${prv(locNum(tQty))}</td><td style="text-align:right;padding-top:3px;">${prv('\u20b9'+f(tBuyAvg))}</td><td style="text-align:right;padding-top:3px;">${s.ltp!=null?'\u20b9'+f(s.ltp,2):'\u2014'}</td><td style="text-align:right;padding-top:3px;">${prv('\u20b9'+f(tInv,0))}</td><td style="text-align:right;padding-top:3px;">${prv('\u20b9'+f(tPres,0))}</td><td style="text-align:right;padding-top:3px;color:${tPl>=0?'var(--green-text)':'var(--red-text)'}">${prv((tPl>=0?'+':'')+tPl.toFixed(1)+'%')}</td></tr>`;
       dr.innerHTML = `<td colspan="99" style="padding:0;background:var(--bg2);"><div style="padding:6px 16px;"><div style="font-size:0.66rem;color:var(--text3);margin-bottom:3px;">\ud83d\udcc2 Held across ${s.accounts.length} account${s.accounts.length>1?'s':''}</div><table class="acct-inline-table" style="border-collapse:collapse;font-size:0.7rem;"><thead><tr style="color:var(--text3)"><th style="text-align:left;padding:2px 12px 2px 0">Account</th><th style="text-align:right;padding:2px 12px">Qty</th><th style="text-align:right;padding:2px 12px">Buy Avg</th><th style="text-align:right;padding:2px 12px">CMP</th><th style="text-align:right;padding:2px 12px">Invested</th><th style="text-align:right;padding:2px 12px">Present</th><th style="text-align:right;padding:2px 12px">P&L%</th></tr></thead><tbody>${accRows}${totalRow}</tbody></table></div></td>`;
       tbody.appendChild(dr);
     }
@@ -5758,7 +5768,7 @@ function updateSummary(stocks, scope = 'all') {
   const y3Pct  = y3Base > 0 ? (y3ChgVal / y3Base * 100) : 0;
   const y5Pct  = y5Base > 0 ? (y5ChgVal / y5Base * 100) : 0;
 
-  const fmtLacs = (v) => (v / 100000).toLocaleString('en-IN', {minimumFractionDigits:2, maximumFractionDigits:2}) + ' L';
+  const fmtLacs = (v) => locNum(v / 100000, 2, 2) + ' L';
   const locked = (typeof privacyUnlocked !== 'undefined' && !privacyUnlocked);
   const pvt = (val) => locked ? '●●●' : val;
 
@@ -5934,6 +5944,10 @@ function renderAll() {
   const _nExited = visible.filter(s => s._exited).length, _nHeld = visible.length - _nExited;
   document.getElementById('results-count').textContent = _nExited ? `Showing ${visible.length} · ${_nHeld} held · ${_nExited} exited` : `Showing ${visible.length} of ${allStocks.length} holdings`;
 
+  // The cards (~48k DOM nodes) live only on the Deep Analysis tab. While it is hidden, skip
+  // building them — every path that shows the tab (switchTab, navBack, goToCard) calls renderAll().
+  if (!document.getElementById('view-dashboard')?.classList.contains('active')) return;
+
   if (visible.length === 0) {
     container.innerHTML = `<div id="no-results">No stocks match your filters.</div>`;
   } else {
@@ -5942,13 +5956,21 @@ function renderAll() {
 }
 
 // ── Load data ──────────────────────────────────────────────────────────────
-async function loadData() {
+// fromCache = installed-app instant open: read the copies the service worker saved on the last
+// online load (sw.js keeps one per file) instead of the network. window._dataSig fingerprints the
+// raw files so init() can skip re-rendering when a network refresh brings nothing new.
+async function loadData(fromCache) {
   const ts_qs = `?t=${Date.now()}`;
+  const get = fromCache
+    ? (file => caches.match(file).then(r => r || Promise.reject(new Error('Not cached: ' + file))))
+    : (file => fetch(file + ts_qs));
+  const raw = {};
+  const readJson = (file, r) => r.text().then(t => { raw[file] = t; return JSON.parse(t); });
   let manifest;
   try {
-    const manifestRes = await fetch('stock_manifest.json' + ts_qs);
+    const manifestRes = await get('stock_manifest.json');
     if (manifestRes.ok) {
-      manifest = await manifestRes.json();
+      manifest = await readJson('stock_manifest.json', manifestRes);
     }
   } catch(e) {}
 
@@ -5957,12 +5979,12 @@ async function loadData() {
     stockFiles = manifest.stock_files;
   }
 
-  const stockFetches = stockFiles.map(file => fetch(file + ts_qs).then(r => r.ok ? r.json() : []));
-  const pricesFetch  = fetch('prices.json' + ts_qs).then(r => r.ok ? r.json() : {});
-  const mgmtFetch    = fetch('management_trust.json' + ts_qs).then(r => r.ok ? r.json() : {}).catch(() => ({}));
-  const rfFetch      = fetch('red_flags.json' + ts_qs).then(r => r.ok ? r.json() : {}).catch(() => ({}));
-  const peerFetch    = fetch('peer_comparison.json' + ts_qs).then(r => r.ok ? r.json() : {}).catch(() => ({}));
-  const peerRankFetch = fetch('peer_rank.json' + ts_qs).then(r => r.ok ? r.json() : {}).catch(() => ({}));
+  const stockFetches = stockFiles.map(file => get(file).then(r => r.ok ? readJson(file, r) : []));
+  const pricesFetch  = get('prices.json').then(r => r.ok ? readJson('prices.json', r) : {});
+  const mgmtFetch    = get('management_trust.json').then(r => r.ok ? readJson('management_trust.json', r) : {}).catch(() => ({}));
+  const rfFetch      = get('red_flags.json').then(r => r.ok ? readJson('red_flags.json', r) : {}).catch(() => ({}));
+  const peerFetch    = get('peer_comparison.json').then(r => r.ok ? readJson('peer_comparison.json', r) : {}).catch(() => ({}));
+  const peerRankFetch = get('peer_rank.json').then(r => r.ok ? readJson('peer_rank.json', r) : {}).catch(() => ({}));
 
   const [stockDataArrays, prices, mgmtTrust, redFlags, peerCmp, peerRank] = await Promise.all([
     Promise.all(stockFetches),
@@ -5976,6 +5998,7 @@ async function loadData() {
   window._mgmtTrust = mgmtTrust || {};
   window._redFlags = redFlags || {};
   window._peerCmp = peerCmp || {};
+  window._dataSig = Object.keys(raw).sort().map(k => k + '\u0000' + raw[k]).join('\u0001');
 
   // Merge all stocks.json / Stocks_Fundamentals*.json files
   // We use a Map to ensure unique records by ticker
@@ -6017,7 +6040,7 @@ async function loadData() {
 
   // Check for sync error written by fetch_prices.py
   if (prices._sync_error) {
-    showToast('⚠️ ' + prices._sync_error.split('\n')[0], 'red');
+    if (!fromCache) showToast('⚠️ ' + prices._sync_error.split('\n')[0], 'red');
     document.getElementById('last-updated').textContent = '❌ Sync failed — check sheet columns';
     document.getElementById('last-updated-analysis') && (document.getElementById('last-updated-analysis').textContent = '❌ Sync failed — check sheet columns');
     // Still try to use valid price data from prices.json if any exists
@@ -6087,9 +6110,60 @@ async function loadData() {
 }
 
 // ── Init ───────────────────────────────────────────────────────────────────
+// Draw everything from allStocks (shared by the instant-open and network paths).
+function showLoadedData() {
+  updateSummary(allStocks);
+  document.getElementById('loading').style.display = 'none';
+  document.getElementById('cards').style.display   = 'grid';
+  renderAll();
+  renderAnalysisTable();
+  // Safety net for the old first-load blank-table issue: re-render only if the table came out empty
+  setTimeout(() => { if (!document.querySelector('#analysis-tbody tr')) renderAnalysisTable(); }, 100);
+
+  // Reflect the current lock state on the buttons
+  document.querySelectorAll('#lock-btn, #lock-btn-2, #lock-btn-3').forEach(b => b && (b.textContent = privacyUnlocked ? '🔓 Unlock' : '🔒 Lock'));
+  // On first load, if still locked, auto-prompt for the PIN (Esc / Cancel keeps it locked)
+  if (!privacyUnlocked && !window._promptedUnlockOnce) {
+    window._promptedUnlockOnce = true;
+    setTimeout(openPinModal, 400);
+  }
+
+  // Auto-refresh every 15 minutes (one timer — init() re-runs on every refresh)
+  if (!window._autoRefreshTimer) window._autoRefreshTimer = setInterval(init, 15 * 60 * 1000);
+  // Warm the Excel library once the page has loaded and is idle so exports stay instant
+  if (!window._xlsxWarm) {
+    window._xlsxWarm = true;
+    const warm = () => (window.requestIdleCallback || setTimeout)(() => loadXlsx().catch(() => {}), { timeout: 10000 });
+    if (document.readyState === 'complete') warm(); else window.addEventListener('load', warm, { once: true });
+  }
+}
+
+// True when the service worker holds every data file from a previous online load.
+async function dataCached() {
+  if (!('caches' in window) || !navigator.serviceWorker || !navigator.serviceWorker.controller) return false;
+  const m = await caches.match('stock_manifest.json');
+  if (!m) return false;
+  let files = ['stocks.json'];
+  try { const j = await m.json(); if (j.stock_files && j.stock_files.length) files = j.stock_files; } catch (e) { return false; }
+  const all = [...files, 'prices.json', 'management_trust.json', 'red_flags.json', 'peer_comparison.json', 'peer_rank.json'];
+  return (await Promise.all(all.map(f => caches.match(f)))).every(Boolean);
+}
+
 async function init() {
+  // Installed app: on launch, draw the data saved on the last online load at once, then refresh
+  // from the network below and re-render only if something changed (like the 15-minute refresh).
+  let shownFromCache = false;
+  if (!window._bootDone) {
+    window._bootDone = true;
+    try {
+      if (await dataCached()) { allStocks = await loadData(true); showLoadedData(); shownFromCache = true; }
+    } catch (e) {}
+  }
+  const cachedSig = shownFromCache ? window._dataSig : null;
   try {
-    allStocks = await loadData();
+    const fresh = await loadData();
+    allStocks = fresh;
+    if (shownFromCache && window._dataSig === cachedSig) return;   // nothing new since last time
 
     // Cache in localStorage for offline use
     try {
@@ -6097,25 +6171,9 @@ async function init() {
       localStorage.setItem('portfolio_ts', Date.now().toString());
     } catch (e) {}
 
-    updateSummary(allStocks);
-    document.getElementById('loading').style.display = 'none';
-    document.getElementById('cards').style.display   = 'grid';
-    renderAll();
-    renderAnalysisTable();
-    // Safety net: re-render table after browser settles (fixes first-load blank issue)
-    setTimeout(renderAnalysisTable, 100);
-
-    // Reflect the current lock state on the buttons
-    document.querySelectorAll('#lock-btn, #lock-btn-2, #lock-btn-3').forEach(b => b && (b.textContent = privacyUnlocked ? '🔓 Unlock' : '🔒 Lock'));
-    // On first load, if still locked, auto-prompt for the PIN (Esc / Cancel keeps it locked)
-    if (!privacyUnlocked && !window._promptedUnlockOnce) {
-      window._promptedUnlockOnce = true;
-      setTimeout(openPinModal, 400);
-    }
-
-    // Auto-refresh every 15 minutes
-    setInterval(init, 15 * 60 * 1000);
+    showLoadedData();
   } catch (err) {
+    if (shownFromCache) return;   // offline: keep showing the saved data
     // Try to load from localStorage cache
     const cached = localStorage.getItem('portfolio_stocks');
     if (cached) {
@@ -6128,7 +6186,7 @@ async function init() {
       document.getElementById('cards').style.display   = 'grid';
       renderAll();
       renderAnalysisTable();
-      setTimeout(renderAnalysisTable, 100);
+      setTimeout(() => { if (!document.querySelector('#analysis-tbody tr')) renderAnalysisTable(); }, 100);
     } else {
       document.getElementById('loading').innerHTML =
         `<div style="color:var(--red-text);padding:2rem;text-align:center;">
@@ -6485,11 +6543,30 @@ function unmaskPrivateData() {
 }
 
 // ── Excel Export ─────────────────────────────────────────────────────────
-function exportToExcel() {
+// SheetJS (~900 KB) is only needed for exports, so it is fetched after the first paint instead of
+// blocking it; an export clicked before it has arrived waits for it.
+let _xlsxPromise = null;
+function loadXlsx() {
+  if (typeof XLSX !== 'undefined') return Promise.resolve();
+  if (!_xlsxPromise) _xlsxPromise = new Promise((resolve, reject) => {
+    const s = document.createElement('script');
+    s.src = 'https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js';
+    s.onload = resolve;
+    s.onerror = () => { _xlsxPromise = null; s.remove(); reject(new Error('Excel library not loaded')); };
+    document.head.appendChild(s);
+  });
+  return _xlsxPromise;
+}
+async function ensureXlsx() {
+  try { await loadXlsx(); return true; } catch (e) { showToast('❌ Excel library not loaded', 'red'); return false; }
+}
+
+async function exportToExcel() {
   if (!privacyUnlocked) {
     showToast('🔒 Unlock data first', 'amber');
     return;
   }
+  if (!(await ensureXlsx())) return;
   const src = visibleStocks.length > 0 ? visibleStocks : allStocks;
   const rows = src.map((s, i) => ({
     '#':                i + 1,
@@ -6562,11 +6639,12 @@ function exportToExcel() {
 }
 
 // ── Fundamentals Excel Export (Deep Analysis tab) ─────────────────────────
-function exportFundamentalsExcel() {
+async function exportFundamentalsExcel() {
   if (!privacyUnlocked) {
     showToast('🔒 Unlock data first', 'amber');
     return;
   }
+  if (!(await ensureXlsx())) return;
   const rows = allStocks.map((s, i) => ({
     '#':               i + 1,
     'Symbol':          s.ticker || '',
@@ -6677,7 +6755,7 @@ const MX_FUND_COLS = [
 function _mxCell(s, get) { return typeof get === 'function' ? get(s) : s[get]; }
 async function masterExtract() {
   if (!privacyUnlocked) { showToast('🔒 Unlock data first', 'amber'); return; }
-  if (typeof XLSX === 'undefined') { showToast('❌ Excel library not loaded', 'red'); return; }
+  if (!(await ensureXlsx())) return;
   const wb = XLSX.utils.book_new();
   const today = new Date().toISOString().slice(0, 10);
 
