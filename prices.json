@@ -5,7 +5,7 @@
     "quantity": 1.0,
     "pnl_pct": 40.47,
     "pnl_abs": 20.99,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -73,11 +73,7 @@
     "ret_1w": 1.32,
     "ret_1m": -8.13,
     "ret_6m": -27.11,
-    "ret_1y": -42.44,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_1y": -42.44
   },
   "ASTERDM": {
     "ltp": 875.05,
@@ -85,7 +81,7 @@
     "quantity": 183.0,
     "pnl_pct": 208.36,
     "pnl_abs": 108202.65,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -178,7 +174,7 @@
     "quantity": 101.0,
     "pnl_pct": 742.12,
     "pnl_abs": 168444.8,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -265,7 +261,7 @@
     "quantity": 31.0,
     "pnl_pct": 35.66,
     "pnl_abs": 19358.1,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -354,9 +350,7 @@
     "ret_6m": 35.87,
     "ret_1y": 179.36,
     "ret_2y": 173.05,
-    "ret_3y": 366.84,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_3y": 366.84
   },
   "AVANTEL": {
     "ltp": 144.44,
@@ -364,7 +358,7 @@
     "quantity": 540.0,
     "pnl_pct": 978.87,
     "pnl_abs": 70768.03,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -430,10 +424,7 @@
     "ret_1m": -3.53,
     "ret_6m": -15.1,
     "ret_1y": -1.39,
-    "ret_2y": -11.56,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_2y": -11.56
   },
   "BBOX": {
     "ltp": 1021.9,
@@ -441,7 +432,7 @@
     "quantity": 80.0,
     "pnl_pct": 27.07,
     "pnl_abs": 17416.0,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -541,7 +532,7 @@
     "quantity": 12.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -575,7 +566,7 @@
       "h": -10.33,
       "l": 19.57,
       "ath": -9.38,
-      "atl": 43162.32,
+      "atl": 43162.33,
       "d": "2026-12-23"
     },
     "movers": "No",
@@ -584,7 +575,7 @@
     "vol_week_ratio": 1.0,
     "vol_month_ratio": 1.13,
     "ath_pct": -11.85,
-    "atl_pct": 41983.69,
+    "atl_pct": 41983.7,
     "trend_score": 70,
     "trend_signal": "Bullish",
     "price_to_200dma_pct": 0.32,
@@ -622,7 +613,7 @@
     "quantity": 1.0,
     "pnl_pct": 185.0,
     "pnl_abs": 205.87,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -703,7 +694,7 @@
     "quantity": 51.0,
     "pnl_pct": -17.95,
     "pnl_abs": -4526.8,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -787,7 +778,7 @@
     "quantity": 128.0,
     "pnl_pct": 21.12,
     "pnl_abs": 5208.93,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -846,13 +837,7 @@
     "insider_pct": 0.0,
     "ret_1d": -0.32,
     "ret_1w": -9.01,
-    "ret_1m": 49.44,
-    "ret_6m": null,
-    "ret_1y": null,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_1m": 49.44
   },
   "FINCABLES": {
     "ltp": 1000.7,
@@ -860,7 +845,7 @@
     "quantity": 216.0,
     "pnl_pct": -14.64,
     "pnl_abs": -37073.89,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -924,7 +909,7 @@
       "h": -31.97,
       "l": 46.56,
       "ath": -37.43,
-      "atl": 9436.7,
+      "atl": 9436.69,
       "d": "2026-12-23"
     },
     "movers": "No",
@@ -970,7 +955,7 @@
     "quantity": 148.0,
     "pnl_pct": 69.85,
     "pnl_abs": 44195.2,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -995,11 +980,11 @@
     ],
     "mb_status": "others",
     "mcap_cr": 20128.51,
-    "pe": 35.0,
+    "pe": 34.32,
     "roe": 26.19,
     "ocf_cr": 586.14,
     "debt_to_equity": 2.343,
-    "eps": 20.75,
+    "eps": 21.16,
     "book_value": 89.83,
     "div_yield": 41.0,
     "pat_cagr": -50.2,
@@ -1023,7 +1008,7 @@
     "vol_week_ratio": 0.59,
     "vol_month_ratio": 0.35,
     "ath_pct": -33.65,
-    "atl_pct": 12497.74,
+    "atl_pct": 12497.73,
     "trend_score": 32,
     "price_to_200dma_pct": -2.94,
     "dma200_slope_30d_pct": 0.23,
@@ -1060,7 +1045,7 @@
     "quantity": 449.0,
     "pnl_pct": 180.07,
     "pnl_abs": 189535.56,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -1147,7 +1132,7 @@
     "quantity": 298.0,
     "pnl_pct": 21.82,
     "pnl_abs": 2717.13,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -1166,11 +1151,11 @@
     ],
     "mb_status": "others",
     "mcap_cr": 26.13,
-    "pe": 66.99,
+    "pe": 67.88,
     "roe": 0.37,
     "ocf_cr": 2.3,
     "debt_to_equity": 20.476,
-    "eps": 0.76,
+    "eps": 0.75,
     "book_value": 31.28,
     "div_yield": 196.0,
     "rev_cagr": 59.9,
@@ -1232,7 +1217,7 @@
     "quantity": 1.0,
     "pnl_pct": 62.8,
     "pnl_abs": 139.7,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -1313,7 +1298,7 @@
     "quantity": 123.0,
     "pnl_pct": 72.46,
     "pnl_abs": 138856.3,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": true,
     "holding_type": "Stocks",
     "accounts": [
@@ -1412,10 +1397,7 @@
     "ret_1m": 24.23,
     "ret_6m": 35.13,
     "ret_1y": 137.64,
-    "ret_2y": 126.89,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_2y": 126.89
   },
   "INTELLECT": {
     "ltp": 480.5,
@@ -1423,7 +1405,7 @@
     "quantity": 128.0,
     "pnl_pct": -20.4,
     "pnl_abs": -15763.0,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -1510,7 +1492,7 @@
     "quantity": 1.0,
     "pnl_pct": 52.26,
     "pnl_abs": 307.75,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -1589,7 +1571,7 @@
     "quantity": 2.0,
     "pnl_pct": -59.41,
     "pnl_abs": -529.45,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": true,
     "holding_type": "Stocks",
     "accounts": [
@@ -1671,12 +1653,12 @@
     "ret_5y": -62.91
   },
   "MAFANG": {
-    "ltp": 231.57,
+    "ltp": 231.49,
     "buy_avg": 46.7494,
     "quantity": 823.0,
-    "pnl_pct": 395.34,
-    "pnl_abs": 152107.35,
-    "updated": "2026-12-25 09:00 UTC",
+    "pnl_pct": 395.17,
+    "pnl_abs": 152041.51,
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -1694,29 +1676,54 @@
       }
     ],
     "mb_status": "others",
-    "mcap_3y": null,
-    "vol_30m_ratio": 3.07,
-    "ath_pct": null,
-    "atl_pct": null,
-    "week52_high": 235.97,
-    "week52_low": 230.19,
+    "pe": 20.71,
+    "mcap_3y": 234.57,
+    "vol_yest_ratio": 0.32,
+    "vol_30m_ratio": 3.42,
+    "vol_today_ratio": 0.31,
+    "mv_yest": {
+      "v": 0.31,
+      "r": -1.32,
+      "h": -24.37,
+      "l": 55.31,
+      "ath": -21.96,
+      "atl": 579.4,
+      "d": "2026-12-23"
+    },
+    "movers": "No",
+    "movers_w": "No",
+    "movers_m": "📈",
+    "movers_alloc": "🏆",
+    "vol_week_ratio": 0.39,
+    "vol_month_ratio": 1.22,
+    "ath_pct": -22.32,
+    "atl_pct": 576.28,
+    "trend_score": 88,
+    "trend_signal": "Extended",
+    "price_to_200dma_pct": 11.84,
+    "dma200_slope_30d_pct": 5.85,
+    "days_above_200dma_10d": 10,
+    "rsi14": 29.9,
+    "price_to_50dma_pct": -4.81,
+    "week52_high": 307.49,
+    "week52_low": 149.74,
     "ret_1d": -0.46,
-    "ret_1w": -4.85,
-    "ret_1m": 5.82,
-    "ret_6m": 22.34,
-    "ret_1y": 31.75,
-    "ret_2y": 91.2,
-    "ret_3y": 236.31,
-    "ret_4y": 506.57,
-    "ret_5y": 364.19
+    "ret_1w": -4.44,
+    "ret_1m": 9.29,
+    "ret_6m": 18.36,
+    "ret_1y": 31.16,
+    "ret_2y": 81.69,
+    "ret_3y": 234.57,
+    "ret_4y": 503.15,
+    "ret_5y": 366.81
   },
   "MON100": {
-    "ltp": 283.54,
+    "ltp": 283.5,
     "buy_avg": 119.7,
     "quantity": 1.0,
-    "pnl_pct": 136.88,
-    "pnl_abs": 163.84,
-    "updated": "2026-12-25 09:00 UTC",
+    "pnl_pct": 136.84,
+    "pnl_abs": 163.8,
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -1728,21 +1735,44 @@
       }
     ],
     "mb_status": "others",
-    "mcap_3y": null,
-    "vol_30m_ratio": 2.41,
-    "ath_pct": null,
-    "atl_pct": null,
-    "week52_high": 287.5,
-    "week52_low": 280.66,
+    "pe": 22.92,
+    "mcap_3y": 118.73,
+    "vol_yest_ratio": 1.35,
+    "vol_30m_ratio": 1.49,
+    "vol_today_ratio": 0.59,
+    "mv_yest": {
+      "v": 1.28,
+      "r": -1.87,
+      "h": -20.43,
+      "l": 32.58,
+      "ath": -18.07,
+      "atl": 2996.94,
+      "d": "2026-12-23"
+    },
+    "movers": "No",
+    "movers_w": "No",
+    "movers_m": "No",
+    "vol_week_ratio": 0.66,
+    "vol_month_ratio": 0.92,
+    "ath_pct": -17.75,
+    "atl_pct": 3008.89,
+    "trend_score": 40,
+    "price_to_200dma_pct": -6.97,
+    "dma200_slope_30d_pct": 3.33,
+    "days_above_200dma_10d": 0,
+    "rsi14": 42.4,
+    "price_to_50dma_pct": -4.78,
+    "week52_high": 354.9,
+    "week52_low": 213.01,
     "ret_1d": 0.44,
-    "ret_1w": -3.96,
-    "ret_1m": -4.91,
-    "ret_6m": -15.93,
-    "ret_1y": 20.41,
-    "ret_2y": 49.77,
-    "ret_3y": 117.49,
-    "ret_4y": 202.63,
-    "ret_5y": 159.66
+    "ret_1w": -2.84,
+    "ret_1m": -3.58,
+    "ret_6m": -14.99,
+    "ret_1y": 20.95,
+    "ret_2y": 47.3,
+    "ret_3y": 118.73,
+    "ret_4y": 200.92,
+    "ret_5y": 165.75
   },
   "MTARTECH": {
     "ltp": 7366.5,
@@ -1750,7 +1780,7 @@
     "quantity": 18.0,
     "pnl_pct": 359.33,
     "pnl_abs": 103729.65,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -1837,7 +1867,7 @@
     "quantity": 369.0,
     "pnl_pct": 295.81,
     "pnl_abs": 542500.04,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -1931,7 +1961,7 @@
     "quantity": 1.0,
     "pnl_pct": 588.99,
     "pnl_abs": 148.72,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -2010,7 +2040,7 @@
     "quantity": 4.0,
     "pnl_pct": 1298.05,
     "pnl_abs": 114016.35,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -2097,7 +2127,7 @@
     "quantity": 1.0,
     "pnl_pct": 117.77,
     "pnl_abs": 168.0,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -2178,7 +2208,7 @@
     "quantity": 271.0,
     "pnl_pct": 144.64,
     "pnl_abs": 19419.24,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -2226,7 +2256,7 @@
     "vol_week_ratio": 2.93,
     "vol_month_ratio": 0.33,
     "ath_pct": -73.88,
-    "atl_pct": 35818.37,
+    "atl_pct": 35818.36,
     "trend_score": 0,
     "price_to_200dma_pct": -25.09,
     "dma200_slope_30d_pct": -4.23,
@@ -2263,7 +2293,7 @@
     "quantity": 107.0,
     "pnl_pct": -6.29,
     "pnl_abs": -3763.9,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -2345,9 +2375,7 @@
     "ret_6m": -10.21,
     "ret_1y": 33.04,
     "ret_2y": 41.44,
-    "ret_3y": -0.55,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_3y": -0.55
   },
   "RSYSTEMS": {
     "ltp": 253.19,
@@ -2355,7 +2383,7 @@
     "quantity": 1240.0,
     "pnl_pct": -5.08,
     "pnl_abs": -16817.38,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -2456,7 +2484,7 @@
     "quantity": 72.0,
     "pnl_pct": 67.95,
     "pnl_abs": 27827.1,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -2549,7 +2577,7 @@
     "quantity": 289.0,
     "pnl_pct": 290.67,
     "pnl_abs": 361885.19,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -2633,8 +2661,7 @@
     "ret_1y": 134.82,
     "ret_2y": 181.4,
     "ret_3y": 195.04,
-    "ret_4y": 501.15,
-    "ret_5y": null
+    "ret_4y": 501.15
   },
   "TATACOMM": {
     "ltp": 1715.2,
@@ -2642,7 +2669,7 @@
     "quantity": 30.0,
     "pnl_pct": -3.34,
     "pnl_abs": -1780.4,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -2682,7 +2709,7 @@
       "h": -19.43,
       "l": 29.71,
       "ath": -19.35,
-      "atl": 6261.37,
+      "atl": 6261.36,
       "d": "2026-12-23"
     },
     "movers": "No",
@@ -2729,7 +2756,7 @@
     "quantity": 1.0,
     "pnl_pct": 691.98,
     "pnl_abs": 370.9,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -2810,7 +2837,7 @@
     "quantity": 1.0,
     "pnl_pct": 449.36,
     "pnl_abs": 1868.9,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -2889,7 +2916,7 @@
     "quantity": 97.0,
     "pnl_pct": 13.16,
     "pnl_abs": 12146.7,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -2978,9 +3005,7 @@
     "ret_6m": 25.76,
     "ret_1y": 60.58,
     "ret_2y": 73.17,
-    "ret_3y": 175.42,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_3y": 175.42
   },
   "ZENSARTECH": {
     "ltp": 548.85,
@@ -2988,7 +3013,7 @@
     "quantity": 214.0,
     "pnl_pct": 7.89,
     "pnl_abs": 8590.6,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -3081,7 +3106,7 @@
     "quantity": 991.0,
     "pnl_pct": 170.73,
     "pnl_abs": 331910.77,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": true,
     "holding_type": "Stocks",
     "accounts": [
@@ -3177,9 +3202,7 @@
     "ret_6m": 10.83,
     "ret_1y": 192.03,
     "ret_2y": 130.86,
-    "ret_3y": 237.38,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_3y": 237.38
   },
   "ANURAS": {
     "ltp": 1331.3,
@@ -3187,7 +3210,7 @@
     "quantity": 20.0,
     "pnl_pct": 21.09,
     "pnl_abs": 4638.0,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -3268,7 +3291,7 @@
     "quantity": 138.0,
     "pnl_pct": -25.36,
     "pnl_abs": -32720.6,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -3308,7 +3331,7 @@
       "h": -31.43,
       "l": 4.73,
       "ath": -58.32,
-      "atl": 28377.27,
+      "atl": 28377.26,
       "d": "2026-12-23"
     },
     "movers": "No",
@@ -3318,7 +3341,7 @@
     "vol_week_ratio": 1.13,
     "vol_month_ratio": 0.31,
     "ath_pct": -58.05,
-    "atl_pct": 28562.07,
+    "atl_pct": 28562.06,
     "trend_score": 0,
     "price_to_200dma_pct": -13.07,
     "dma200_slope_30d_pct": -2.17,
@@ -3355,7 +3378,7 @@
     "quantity": 180.0,
     "pnl_pct": 15.47,
     "pnl_abs": 27566.41,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -3380,13 +3403,13 @@
     ],
     "mb_status": "others",
     "mcap_cr": 29138.18,
-    "pe": 51.93,
+    "pe": 53.14,
     "forward_pe": 37.6,
     "forward_eps": 30.4,
     "roe": 13.88,
     "ocf_cr": 658.0,
     "debt_to_equity": 54.403,
-    "eps": 22.01,
+    "eps": 21.51,
     "book_value": 164.62,
     "div_yield": 18.0,
     "pat_cagr": 195.5,
@@ -3401,7 +3424,7 @@
       "h": -6.4,
       "l": 51.23,
       "ath": -5.64,
-      "atl": 86209.33,
+      "atl": 86209.32,
       "d": "2026-12-23"
     },
     "movers": "No",
@@ -3448,7 +3471,7 @@
     "quantity": 1243.0,
     "pnl_pct": 30.59,
     "pnl_abs": 30659.59,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -3529,7 +3552,7 @@
     "quantity": 95.0,
     "pnl_pct": -5.39,
     "pnl_abs": -3722.25,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -3567,7 +3590,7 @@
       "h": -16.77,
       "l": 40.06,
       "ath": -17.78,
-      "atl": 190789.47,
+      "atl": 190789.44,
       "d": "2026-12-23"
     },
     "movers": "No",
@@ -3576,7 +3599,7 @@
     "vol_week_ratio": 0.14,
     "vol_month_ratio": 6.29,
     "ath_pct": -18.51,
-    "atl_pct": 189098.23,
+    "atl_pct": 189098.2,
     "trend_score": 88,
     "trend_signal": "Extended",
     "price_to_200dma_pct": 10.1,
@@ -3614,7 +3637,7 @@
     "quantity": 1457.0,
     "pnl_pct": -16.3,
     "pnl_abs": -28496.44,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -3711,7 +3734,7 @@
     "quantity": 132.0,
     "pnl_pct": -10.81,
     "pnl_abs": -7727.4,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -3730,13 +3753,13 @@
     ],
     "mb_status": "others",
     "mcap_cr": 8379.25,
-    "pe": 30.3,
+    "pe": 30.13,
     "forward_pe": 24.77,
     "forward_eps": 19.5,
     "roe": 16.05,
     "ocf_cr": 101.35,
     "debt_to_equity": 1.677,
-    "eps": 15.94,
+    "eps": 16.03,
     "book_value": 122.42,
     "div_yield": 25.0,
     "pat_cagr": 81.4,
@@ -3787,9 +3810,7 @@
     "ret_6m": -6.33,
     "ret_1y": -8.86,
     "ret_2y": -3.08,
-    "ret_3y": 36.7,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_3y": 36.7
   },
   "BOROSCI": {
     "ltp": 114.85,
@@ -3797,7 +3818,7 @@
     "quantity": 222.0,
     "pnl_pct": -16.21,
     "pnl_abs": -4934.22,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -3816,11 +3837,11 @@
     ],
     "mb_status": "others",
     "mcap_cr": 1021.61,
-    "pe": 21.75,
+    "pe": 22.39,
     "roe": 10.65,
     "ocf_cr": 52.82,
     "debt_to_equity": 1.283,
-    "eps": 5.28,
+    "eps": 5.13,
     "book_value": 51.01,
     "div_yield": 0.0,
     "pat_cagr": 87.5,
@@ -3869,10 +3890,7 @@
     "ret_1m": 7.65,
     "ret_6m": -26.53,
     "ret_1y": -5.75,
-    "ret_2y": -36.93,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_2y": -36.93
   },
   "CARBORUNIV": {
     "ltp": 1014.2,
@@ -3880,7 +3898,7 @@
     "quantity": 77.0,
     "pnl_pct": -13.44,
     "pnl_abs": -12126.8,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": true,
     "holding_type": "Stocks",
     "accounts": [
@@ -3932,7 +3950,7 @@
       "h": -25.09,
       "l": 39.82,
       "ath": -42.49,
-      "atl": 300870.64,
+      "atl": 300870.78,
       "d": "2026-12-23"
     },
     "movers": "No",
@@ -3941,7 +3959,7 @@
     "vol_week_ratio": 0.17,
     "vol_month_ratio": 3.49,
     "ath_pct": -43.12,
-    "atl_pct": 297554.25,
+    "atl_pct": 297554.38,
     "trend_score": 70,
     "trend_signal": "Extended",
     "price_to_200dma_pct": -2.81,
@@ -3979,7 +3997,7 @@
     "quantity": 160.0,
     "pnl_pct": -25.72,
     "pnl_abs": -25567.9,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -4063,7 +4081,7 @@
     "quantity": 229.0,
     "pnl_pct": 44.63,
     "pnl_abs": 104175.44,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -4162,7 +4180,7 @@
     "quantity": 438.0,
     "pnl_pct": 74.99,
     "pnl_abs": 174789.64,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -4258,9 +4276,7 @@
     "ret_6m": 99.4,
     "ret_1y": 121.45,
     "ret_2y": 40.9,
-    "ret_3y": 41.44,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_3y": 41.44
   },
   "DEEDEV": {
     "ltp": 530.15,
@@ -4268,7 +4284,7 @@
     "quantity": 255.0,
     "pnl_pct": 102.46,
     "pnl_abs": 68414.31,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -4344,10 +4360,7 @@
     "ret_1m": 20.58,
     "ret_6m": -20.58,
     "ret_1y": 138.13,
-    "ret_2y": 50.03,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_2y": 50.03
   },
   "DIFFNKG": {
     "ltp": 494.15,
@@ -4355,7 +4368,7 @@
     "quantity": 413.0,
     "pnl_pct": 18.4,
     "pnl_abs": 31715.55,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -4440,10 +4453,7 @@
     "ret_1m": 16.83,
     "ret_6m": 27.64,
     "ret_1y": 58.57,
-    "ret_2y": 46.5,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_2y": 46.5
   },
   "ECOSMOBLTY": {
     "ltp": 109.94,
@@ -4451,7 +4461,7 @@
     "quantity": 51.0,
     "pnl_pct": -2.28,
     "pnl_abs": -130.82,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -4522,10 +4532,7 @@
     "ret_1m": -5.26,
     "ret_6m": -16.79,
     "ret_1y": -47.83,
-    "ret_2y": -65.24,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_2y": -65.24
   },
   "EIHOTEL": {
     "ltp": 347.7,
@@ -4533,7 +4540,7 @@
     "quantity": 1.0,
     "pnl_pct": -11.76,
     "pnl_abs": -46.35,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -4614,7 +4621,7 @@
     "quantity": 43.0,
     "pnl_pct": 31.22,
     "pnl_abs": 29729.2,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -4701,7 +4708,7 @@
     "quantity": 427.0,
     "pnl_pct": -9.09,
     "pnl_abs": -17472.2,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -4799,7 +4806,7 @@
     "quantity": 445.0,
     "pnl_pct": -5.68,
     "pnl_abs": -14384.0,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": true,
     "holding_type": "Stocks",
     "accounts": [
@@ -4866,7 +4873,7 @@
     "vol_week_ratio": 0.58,
     "vol_month_ratio": 0.44,
     "ath_pct": -29.4,
-    "atl_pct": 18386.25,
+    "atl_pct": 18386.24,
     "trend_score": 47,
     "price_to_200dma_pct": -5.05,
     "dma200_slope_30d_pct": 2.14,
@@ -4903,7 +4910,7 @@
     "quantity": 250.0,
     "pnl_pct": -8.14,
     "pnl_abs": -12840.3,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -4998,8 +5005,7 @@
     "ret_1y": -3.1,
     "ret_2y": -37.34,
     "ret_3y": 27.81,
-    "ret_4y": 87.97,
-    "ret_5y": null
+    "ret_4y": 87.97
   },
   "ENRIN": {
     "ltp": 3320.2,
@@ -5007,7 +5013,7 @@
     "quantity": 41.0,
     "pnl_pct": -5.96,
     "pnl_abs": -8634.4,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -5088,11 +5094,7 @@
     "ret_1w": -3.59,
     "ret_1m": 8.57,
     "ret_6m": -10.87,
-    "ret_1y": 11.91,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_1y": 11.91
   },
   "ENTERO": {
     "ltp": 1746.2,
@@ -5100,7 +5102,7 @@
     "quantity": 130.0,
     "pnl_pct": 16.87,
     "pnl_abs": 32764.9,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -5187,10 +5189,7 @@
     "ret_1m": -4.69,
     "ret_6m": 50.11,
     "ret_1y": 77.46,
-    "ret_2y": 19.49,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_2y": 19.49
   },
   "EPIGRAL": {
     "ltp": 994.4,
@@ -5198,7 +5197,7 @@
     "quantity": 155.0,
     "pnl_pct": -11.1,
     "pnl_abs": -19240.3,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -5296,7 +5295,7 @@
     "quantity": 35.0,
     "pnl_pct": 137.82,
     "pnl_abs": 34501.7,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -5334,7 +5333,7 @@
       "h": -3.62,
       "l": 282.41,
       "ath": -3.05,
-      "atl": 44504.97,
+      "atl": 44504.95,
       "d": "2026-12-23"
     },
     "movers": "No",
@@ -5343,7 +5342,7 @@
     "vol_week_ratio": 0.98,
     "vol_month_ratio": 0.27,
     "ath_pct": -4.99,
-    "atl_pct": 43609.45,
+    "atl_pct": 43609.44,
     "trend_score": 75,
     "trend_signal": "Extended",
     "price_to_200dma_pct": 51.64,
@@ -5381,7 +5380,7 @@
     "quantity": 166.0,
     "pnl_pct": 56.87,
     "pnl_abs": 84832.31,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -5461,10 +5460,7 @@
     "ret_1m": 25.03,
     "ret_6m": 24.51,
     "ret_1y": 90.82,
-    "ret_2y": 24.82,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_2y": 24.82
   },
   "GESHIP": {
     "ltp": 1555.9,
@@ -5472,7 +5468,7 @@
     "quantity": 65.0,
     "pnl_pct": 27.37,
     "pnl_abs": 21730.3,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": true,
     "holding_type": "Stocks",
     "accounts": [
@@ -5527,7 +5523,7 @@
     "vol_week_ratio": 0.57,
     "vol_month_ratio": 0.64,
     "ath_pct": -9.85,
-    "atl_pct": 15601.61,
+    "atl_pct": 15601.6,
     "trend_score": 100,
     "trend_signal": "Strong Bullish",
     "price_to_200dma_pct": 7.75,
@@ -5565,7 +5561,7 @@
     "quantity": 519.0,
     "pnl_pct": -17.72,
     "pnl_abs": -15900.08,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -5651,7 +5647,7 @@
     "quantity": 1289.0,
     "pnl_pct": -4.91,
     "pnl_abs": -10584.37,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -5750,7 +5746,7 @@
     "quantity": 453.0,
     "pnl_pct": 76.24,
     "pnl_abs": 72732.82,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -5790,7 +5786,7 @@
       "h": -7.19,
       "l": 211.68,
       "ath": -2.38,
-      "atl": 40207.09,
+      "atl": 40207.08,
       "d": "2026-12-23"
     },
     "movers": "No",
@@ -5800,7 +5796,7 @@
     "vol_week_ratio": 0.38,
     "vol_month_ratio": 1.88,
     "ath_pct": -2.33,
-    "atl_pct": 40228.82,
+    "atl_pct": 40228.81,
     "trend_score": 75,
     "trend_signal": "Extended",
     "price_to_200dma_pct": 77.24,
@@ -5838,7 +5834,7 @@
     "quantity": 66.0,
     "pnl_pct": -14.33,
     "pnl_abs": -18843.45,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": true,
     "holding_type": "Stocks",
     "accounts": [
@@ -5899,7 +5895,7 @@
     "vol_week_ratio": 1.4,
     "vol_month_ratio": 0.83,
     "ath_pct": -40.67,
-    "atl_pct": 6186.9,
+    "atl_pct": 6186.89,
     "trend_score": 40,
     "price_to_200dma_pct": -7.76,
     "dma200_slope_30d_pct": 1.41,
@@ -5936,7 +5932,7 @@
     "quantity": 59.0,
     "pnl_pct": 69.45,
     "pnl_abs": 43274.55,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -5955,13 +5951,13 @@
     ],
     "mb_status": "others",
     "mcap_cr": 16897.67,
-    "pe": 47.46,
+    "pe": 48.2,
     "forward_pe": 34.4,
     "forward_eps": 52.02,
     "roe": 16.56,
     "ocf_cr": 351.66,
     "debt_to_equity": 23.781,
-    "eps": 37.71,
+    "eps": 37.13,
     "book_value": 242.1,
     "div_yield": 22.0,
     "pat_cagr": 32.6,
@@ -6011,10 +6007,7 @@
     "ret_1m": -0.03,
     "ret_6m": 17.35,
     "ret_1y": 65.26,
-    "ret_2y": 66.8,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_2y": 66.8
   },
   "HEGAM": {
     "ltp": 323.25,
@@ -6022,7 +6015,7 @@
     "quantity": 223.0,
     "pnl_pct": 121.46,
     "pnl_abs": 39535.05,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -6109,7 +6102,7 @@
     "quantity": 73.0,
     "pnl_pct": 30.12,
     "pnl_abs": 8719.9,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -6194,7 +6187,7 @@
     "quantity": 56.0,
     "pnl_pct": -23.36,
     "pnl_abs": -24706.4,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -6219,13 +6212,13 @@
     ],
     "mb_status": "others",
     "mcap_cr": 24287.93,
-    "pe": 30.69,
+    "pe": 30.92,
     "forward_pe": 22.19,
     "forward_eps": 65.24,
     "roe": 28.18,
     "ocf_cr": 497.64,
     "debt_to_equity": 174.619,
-    "eps": 47.18,
+    "eps": 46.83,
     "book_value": 199.22,
     "div_yield": 0.0,
     "pat_cagr": 20.2,
@@ -6273,11 +6266,7 @@
     "ret_1w": -4.89,
     "ret_1m": -8.1,
     "ret_6m": -15.71,
-    "ret_1y": -13.82,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_1y": -13.82
   },
   "INDGN": {
     "ltp": 706.15,
@@ -6285,7 +6274,7 @@
     "quantity": 197.0,
     "pnl_pct": 31.71,
     "pnl_abs": 33490.3,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -6316,13 +6305,13 @@
     ],
     "mb_status": "others",
     "mcap_cr": 17010.24,
-    "pe": 40.47,
+    "pe": 41.54,
     "forward_pe": 25.21,
     "forward_eps": 28.02,
     "roe": 13.21,
     "ocf_cr": 434.7,
     "debt_to_equity": 4.684,
-    "eps": 17.45,
+    "eps": 17.0,
     "book_value": 139.66,
     "div_yield": 32.0,
     "pat_cagr": 9.7,
@@ -6372,10 +6361,7 @@
     "ret_1m": 7.38,
     "ret_6m": 34.53,
     "ret_1y": 33.62,
-    "ret_2y": 18.48,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_2y": 18.48
   },
   "INVPRECQ": {
     "ltp": 1508.9,
@@ -6383,7 +6369,7 @@
     "quantity": 157.0,
     "pnl_pct": 20.56,
     "pnl_abs": 40401.75,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -6429,7 +6415,7 @@
       "h": -8.01,
       "l": 241.49,
       "ath": -3.89,
-      "atl": 50889.3,
+      "atl": 50889.31,
       "d": "2026-12-23"
     },
     "movers": "No",
@@ -6438,7 +6424,7 @@
     "vol_week_ratio": 0.73,
     "vol_month_ratio": 0.56,
     "ath_pct": -5.54,
-    "atl_pct": 50010.89,
+    "atl_pct": 50010.91,
     "trend_score": 75,
     "trend_signal": "Extended",
     "price_to_200dma_pct": 48.34,
@@ -6476,7 +6462,7 @@
     "quantity": 329.0,
     "pnl_pct": -9.34,
     "pnl_abs": -10660.62,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": true,
     "holding_type": "Stocks",
     "accounts": [
@@ -6507,13 +6493,13 @@
     ],
     "mb_status": "mustbuy",
     "mcap_cr": 1759.19,
-    "pe": 23.07,
+    "pe": 23.29,
     "forward_pe": 17.27,
     "forward_eps": 18.2,
     "roe": 13.25,
     "ocf_cr": -9.73,
     "debt_to_equity": 17.435,
-    "eps": 13.63,
+    "eps": 13.5,
     "book_value": 105.51,
     "div_yield": 10.0,
     "pat_cagr": -2.5,
@@ -6562,10 +6548,7 @@
     "ret_1m": -8.54,
     "ret_6m": -35.7,
     "ret_1y": 38.96,
-    "ret_2y": -49.11,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_2y": -49.11
   },
   "KENNAMET": {
     "ltp": 3260.9,
@@ -6573,7 +6556,7 @@
     "quantity": 36.0,
     "pnl_pct": 26.68,
     "pnl_abs": 24725.55,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": true,
     "holding_type": "Stocks",
     "accounts": [
@@ -6674,7 +6657,7 @@
     "quantity": 249.0,
     "pnl_pct": -0.43,
     "pnl_abs": -439.31,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -6747,13 +6730,7 @@
     "insider_pct": 63.41,
     "ret_1d": -0.48,
     "ret_1w": 6.69,
-    "ret_1m": 9.03,
-    "ret_6m": null,
-    "ret_1y": null,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_1m": 9.03
   },
   "KPIGREEN": {
     "ltp": 281.75,
@@ -6761,7 +6738,7 @@
     "quantity": 191.0,
     "pnl_pct": -16.6,
     "pnl_abs": -10709.85,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -6786,11 +6763,11 @@
     ],
     "mb_status": "others",
     "mcap_cr": 5853.98,
-    "pe": 13.01,
+    "pe": 12.95,
     "roe": 14.63,
     "ocf_cr": 617.97,
     "debt_to_equity": 188.114,
-    "eps": 21.65,
+    "eps": 21.75,
     "book_value": 163.7,
     "div_yield": 35.0,
     "pat_cagr": -24.5,
@@ -6852,7 +6829,7 @@
     "quantity": 24.0,
     "pnl_pct": -26.9,
     "pnl_abs": -5354.4,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -6884,7 +6861,7 @@
       "h": -39.73,
       "l": 2.6,
       "ath": -38.13,
-      "atl": 16763.97,
+      "atl": 16763.98,
       "d": "2026-12-23"
     },
     "movers": "No",
@@ -6929,7 +6906,7 @@
     "quantity": 120.0,
     "pnl_pct": -22.11,
     "pnl_abs": -14166.05,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -7011,9 +6988,7 @@
     "ret_6m": -6.22,
     "ret_1y": -18.98,
     "ret_2y": -39.55,
-    "ret_3y": -46.17,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_3y": -46.17
   },
   "LOKESHMACH": {
     "ltp": 359.95,
@@ -7021,7 +6996,7 @@
     "quantity": 751.0,
     "pnl_pct": 4.41,
     "pnl_abs": 11414.0,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -7058,11 +7033,11 @@
     ],
     "mb_status": "bullish",
     "mcap_cr": 784.57,
-    "pe": 140.61,
+    "pe": 144.56,
     "roe": 2.04,
     "ocf_cr": -26.37,
     "debt_to_equity": 64.741,
-    "eps": 2.56,
+    "eps": 2.49,
     "book_value": 125.56,
     "div_yield": 0.0,
     "pat_cagr": 93.5,
@@ -7124,7 +7099,7 @@
     "quantity": 33.0,
     "pnl_pct": -25.89,
     "pnl_abs": -9156.7,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -7217,7 +7192,7 @@
     "quantity": 730.0,
     "pnl_pct": 110.3,
     "pnl_abs": 142241.3,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": true,
     "holding_type": "Stocks",
     "accounts": [
@@ -7311,7 +7286,7 @@
     "quantity": 148.0,
     "pnl_pct": 9.83,
     "pnl_abs": 9166.6,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -7398,7 +7373,7 @@
     "quantity": 72.0,
     "pnl_pct": 57.68,
     "pnl_abs": 11451.95,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -7411,11 +7386,11 @@
     ],
     "mb_status": "others",
     "mcap_cr": 1104.51,
-    "pe": 20.13,
+    "pe": 20.0,
     "roe": 15.89,
     "ocf_cr": 50.65,
     "debt_to_equity": 63.031,
-    "eps": 21.6,
+    "eps": 21.74,
     "book_value": 147.57,
     "div_yield": 46.0,
     "pat_cagr": 72.8,
@@ -7477,7 +7452,7 @@
     "quantity": 445.0,
     "pnl_pct": 12.49,
     "pnl_abs": 13448.39,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -7508,11 +7483,11 @@
     ],
     "mb_status": "bullish",
     "mcap_cr": 883.29,
-    "pe": 8.89,
+    "pe": 8.7,
     "roe": 41.27,
     "ocf_cr": -97.09,
     "debt_to_equity": 69.071,
-    "eps": 30.62,
+    "eps": 31.29,
     "book_value": 99.31,
     "div_yield": 294.0,
     "pat_cagr": 100.0,
@@ -7573,7 +7548,7 @@
     "quantity": 599.0,
     "pnl_pct": -14.5,
     "pnl_abs": -13703.98,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -7663,7 +7638,7 @@
     "quantity": 204.0,
     "pnl_pct": 9.57,
     "pnl_abs": 12369.7,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -7732,11 +7707,7 @@
     "ret_1w": 1.83,
     "ret_1m": 5.32,
     "ret_6m": 2.16,
-    "ret_1y": 47.35,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_1y": 47.35
   },
   "NETWEB": {
     "ltp": 4275.6,
@@ -7744,7 +7715,7 @@
     "quantity": 28.0,
     "pnl_pct": 1.5,
     "pnl_abs": 1766.35,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -7827,9 +7798,7 @@
     "ret_6m": -15.68,
     "ret_1y": 33.52,
     "ret_2y": 51.15,
-    "ret_3y": 377.77,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_3y": 377.77
   },
   "NLCINDIA": {
     "ltp": 219.59,
@@ -7837,7 +7806,7 @@
     "quantity": 402.0,
     "pnl_pct": -22.94,
     "pnl_abs": -26278.46,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": true,
     "holding_type": "Stocks",
     "accounts": [
@@ -7930,7 +7899,7 @@
     "quantity": 896.0,
     "pnl_pct": 45.86,
     "pnl_abs": 65262.85,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": true,
     "holding_type": "Stocks",
     "accounts": [
@@ -8015,12 +7984,7 @@
     "ret_1w": -1.4,
     "ret_1m": -1.53,
     "ret_6m": -19.4,
-    "name": "Park Medi World Limited",
-    "ret_1y": null,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "name": "Park Medi World Limited"
   },
   "POWERICA": {
     "ltp": 471.9,
@@ -8028,7 +7992,7 @@
     "quantity": 362.0,
     "pnl_pct": -13.57,
     "pnl_abs": -26820.0,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": true,
     "holding_type": "Stocks",
     "accounts": [
@@ -8111,12 +8075,7 @@
     "ret_1d": 1.68,
     "ret_1w": 3.18,
     "ret_1m": -1.67,
-    "ret_6m": -28.7,
-    "ret_1y": null,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_6m": -28.7
   },
   "PROTEAN": {
     "ltp": 710.35,
@@ -8124,7 +8083,7 @@
     "quantity": 52.0,
     "pnl_pct": 6.09,
     "pnl_abs": 2121.6,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -8193,11 +8152,7 @@
     "ret_1w": 5.77,
     "ret_1m": 2.47,
     "ret_6m": 19.11,
-    "ret_1y": -7.73,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_1y": -7.73
   },
   "RAMCOSYS": {
     "ltp": 569.0,
@@ -8205,7 +8160,7 @@
     "quantity": 86.0,
     "pnl_pct": 24.02,
     "pnl_abs": 9477.15,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -8292,7 +8247,7 @@
     "quantity": 63.0,
     "pnl_pct": -30.53,
     "pnl_abs": -13927.85,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -8379,7 +8334,7 @@
     "quantity": 73.0,
     "pnl_pct": -22.14,
     "pnl_abs": -43715.95,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -8440,7 +8395,7 @@
     "vol_week_ratio": 0.82,
     "vol_month_ratio": 0.57,
     "ath_pct": -44.88,
-    "atl_pct": 11483.8,
+    "atl_pct": 11483.79,
     "trend_score": 22,
     "price_to_200dma_pct": -15.08,
     "dma200_slope_30d_pct": 0.54,
@@ -8477,7 +8432,7 @@
     "quantity": 859.0,
     "pnl_pct": 171.89,
     "pnl_abs": 278699.2,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -8541,18 +8496,16 @@
     "week52_low": null,
     "insider_pct": 55.57,
     "ret_1d": null,
-    "ret_1w": -42.36,
-    "ret_1m": -26.8,
-    "ret_6m": 62.53,
-    "ret_1y": 82.89,
-    "ret_2y": 40.93,
-    "ret_3y": 152.08,
+    "ret_1w": null,
+    "ret_1m": null,
+    "ret_6m": null,
+    "ret_1y": null,
+    "ret_2y": null,
+    "ret_3y": null,
     "price_source": "sheet",
     "price_suspect": true,
     "price_ts_fresh": false,
-    "yf_ltp": 296.45,
-    "ret_4y": null,
-    "ret_5y": null
+    "yf_ltp": 296.45
   },
   "RAYMOND": {
     "ltp": 1084.8,
@@ -8560,7 +8513,7 @@
     "quantity": 248.0,
     "pnl_pct": 77.4,
     "pnl_abs": 117376.09,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -8621,7 +8574,7 @@
     "vol_week_ratio": 0.21,
     "vol_month_ratio": 0.31,
     "ath_pct": -66.41,
-    "atl_pct": 3186.03,
+    "atl_pct": 3186.02,
     "trend_score": 75,
     "trend_signal": "Extended",
     "price_to_200dma_pct": 43.72,
@@ -8659,7 +8612,7 @@
     "quantity": 97.0,
     "pnl_pct": 41.78,
     "pnl_abs": 17742.2,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -8733,10 +8686,7 @@
     "ret_1m": -2.36,
     "ret_6m": -18.35,
     "ret_1y": 80.6,
-    "ret_2y": 55.25,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_2y": 55.25
   },
   "RUBICON": {
     "ltp": 2098.7,
@@ -8744,7 +8694,7 @@
     "quantity": 43.0,
     "pnl_pct": 190.47,
     "pnl_abs": 59175.8,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -8818,11 +8768,7 @@
     "ret_1w": -2.75,
     "ret_1m": 13.34,
     "ret_6m": 50.89,
-    "ret_1y": 227.3,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_1y": 227.3
   },
   "SALZERELEC": {
     "ltp": 494.4,
@@ -8830,7 +8776,7 @@
     "quantity": 74.0,
     "pnl_pct": -42.18,
     "pnl_abs": -26694.1,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -8849,11 +8795,11 @@
     ],
     "mb_status": "others",
     "mcap_cr": 874.23,
-    "pe": 19.54,
+    "pe": 19.37,
     "roe": 7.73,
     "ocf_cr": 27.68,
     "debt_to_equity": 97.501,
-    "eps": 25.3,
+    "eps": 25.52,
     "book_value": 344.91,
     "div_yield": 51.0,
     "pat_cagr": 10.9,
@@ -8915,7 +8861,7 @@
     "quantity": 62.0,
     "pnl_pct": 224.48,
     "pnl_abs": 231328.4,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": true,
     "holding_type": "Stocks",
     "accounts": [
@@ -9008,7 +8954,7 @@
     "quantity": 109.0,
     "pnl_pct": 14.84,
     "pnl_abs": 30557.4,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -9045,13 +8991,13 @@
     ],
     "mb_status": "bullish",
     "mcap_cr": 3295.79,
-    "pe": 39.3,
+    "pe": 39.28,
     "forward_pe": 37.29,
     "forward_eps": 58.18,
     "roe": 10.14,
     "ocf_cr": -2.68,
     "debt_to_equity": 12.939,
-    "eps": 55.21,
+    "eps": 55.23,
     "book_value": 581.16,
     "div_yield": 115.0,
     "pat_cagr": 151.2,
@@ -9113,7 +9059,7 @@
     "quantity": 94.0,
     "pnl_pct": 250.14,
     "pnl_abs": 63010.08,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -9179,11 +9125,7 @@
     "ret_1w": 2.35,
     "ret_1m": 3.04,
     "ret_6m": 92.2,
-    "ret_1y": 180.96,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_1y": 180.96
   },
   "SIMPLEXCAS": {
     "ltp": 113.95,
@@ -9191,7 +9133,7 @@
     "quantity": 2135.0,
     "pnl_pct": -5.56,
     "pnl_abs": -14325.42,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -9228,11 +9170,11 @@
     ],
     "mb_status": "bullish",
     "mcap_cr": 515.53,
-    "pe": 17.61,
+    "pe": 17.69,
     "roe": 24.54,
     "ocf_cr": 17.41,
     "debt_to_equity": 51.046,
-    "eps": 6.47,
+    "eps": 6.44,
     "book_value": 30.78,
     "div_yield": 0.0,
     "pat_cagr": 25.3,
@@ -9247,7 +9189,7 @@
       "h": -21.95,
       "l": 42.79,
       "ath": -18.55,
-      "atl": 67628.35,
+      "atl": 67628.36,
       "d": "2026-12-23"
     },
     "movers": "No",
@@ -9256,7 +9198,7 @@
     "vol_week_ratio": 0.95,
     "vol_month_ratio": 0.54,
     "ath_pct": -18.84,
-    "atl_pct": 67391.43,
+    "atl_pct": 67391.44,
     "trend_score": 100,
     "trend_signal": "Strong Bullish",
     "price_to_200dma_pct": 4.82,
@@ -9294,7 +9236,7 @@
     "quantity": 40.0,
     "pnl_pct": 12.75,
     "pnl_abs": 12356.9,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": true,
     "holding_type": "Stocks",
     "accounts": [
@@ -9365,11 +9307,7 @@
     "ret_1w": -0.87,
     "ret_1m": 11.53,
     "ret_6m": -2.66,
-    "ret_1y": 11.29,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_1y": 11.29
   },
   "SOFTTECH": {
     "ltp": 424.15,
@@ -9377,7 +9315,7 @@
     "quantity": 58.0,
     "pnl_pct": 0.08,
     "pnl_abs": 19.7,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -9462,7 +9400,7 @@
     "quantity": 445.0,
     "pnl_pct": 69.19,
     "pnl_abs": 177248.84,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": true,
     "holding_type": "Stocks",
     "accounts": [
@@ -9561,7 +9499,7 @@
     "quantity": 350.0,
     "pnl_pct": -14.76,
     "pnl_abs": -8577.38,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -9646,7 +9584,7 @@
     "quantity": 127.0,
     "pnl_pct": 16.49,
     "pnl_abs": 32688.61,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -9721,13 +9659,7 @@
     "insider_pct": 53.28,
     "ret_1d": 7.61,
     "ret_1w": 4.94,
-    "ret_1m": 19.43,
-    "ret_6m": null,
-    "ret_1y": null,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_1m": 19.43
   },
   "THERMAX": {
     "ltp": 2677.7,
@@ -9735,7 +9667,7 @@
     "quantity": 57.0,
     "pnl_pct": -30.3,
     "pnl_abs": -66337.0,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": true,
     "holding_type": "Stocks",
     "accounts": [
@@ -9793,7 +9725,7 @@
       "h": -48.6,
       "l": 2.33,
       "ath": -51.94,
-      "atl": 381731.32,
+      "atl": 381731.22,
       "d": "2026-12-23"
     },
     "movers": "No",
@@ -9802,7 +9734,7 @@
     "vol_week_ratio": 0.27,
     "vol_month_ratio": 1.47,
     "ath_pct": -52.36,
-    "atl_pct": 378353.38,
+    "atl_pct": 378353.29,
     "trend_score": 0,
     "price_to_200dma_pct": -28.67,
     "dma200_slope_30d_pct": -0.96,
@@ -9839,7 +9771,7 @@
     "quantity": 110.0,
     "pnl_pct": -11.42,
     "pnl_abs": -5687.0,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -9908,11 +9840,7 @@
     "ret_1w": -4.42,
     "ret_1m": -6.94,
     "ret_6m": -2.5,
-    "ret_1y": 4.84,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_1y": 4.84
   },
   "TREL": {
     "ltp": 27.4,
@@ -9920,7 +9848,7 @@
     "quantity": 1891.0,
     "pnl_pct": 3.66,
     "pnl_abs": 1828.41,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -9996,9 +9924,7 @@
     "ret_6m": 1.14,
     "ret_1y": -3.56,
     "ret_2y": -36.54,
-    "ret_3y": -39.81,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_3y": -39.81
   },
   "TRITURBINE": {
     "ltp": 495.25,
@@ -10006,7 +9932,7 @@
     "quantity": 329.0,
     "pnl_pct": -14.53,
     "pnl_abs": -27695.94,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": true,
     "holding_type": "Stocks",
     "accounts": [
@@ -10105,7 +10031,7 @@
     "quantity": 28.0,
     "pnl_pct": 43.02,
     "pnl_abs": 8463.6,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -10185,7 +10111,7 @@
     "quantity": 533.0,
     "pnl_pct": 36.61,
     "pnl_abs": 28661.44,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -10275,11 +10201,7 @@
     "ret_1w": 4.87,
     "ret_1m": 17.54,
     "ret_6m": 50.78,
-    "ret_1y": 63.83,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_1y": 63.83
   },
   "VIPULORG": {
     "ltp": 205.0,
@@ -10287,7 +10209,7 @@
     "quantity": 188.0,
     "pnl_pct": -22.6,
     "pnl_abs": -11255.99,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -10319,7 +10241,7 @@
       "h": -32.06,
       "l": 33.89,
       "ath": -34.19,
-      "atl": 29904.69,
+      "atl": 29904.7,
       "d": "2026-12-23"
     },
     "movers": "No",
@@ -10328,7 +10250,7 @@
     "vol_week_ratio": 0.64,
     "vol_month_ratio": 0.39,
     "ath_pct": -35.54,
-    "atl_pct": 29288.25,
+    "atl_pct": 29288.26,
     "trend_score": 18,
     "price_to_200dma_pct": -9.58,
     "dma200_slope_30d_pct": -0.11,
@@ -10365,7 +10287,7 @@
     "quantity": 1.0,
     "pnl_pct": -40.65,
     "pnl_abs": -2227.8,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -10446,7 +10368,7 @@
     "quantity": 10.0,
     "pnl_pct": -16.76,
     "pnl_abs": -13047.5,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -10491,7 +10413,7 @@
       "h": -28.33,
       "l": 11.79,
       "ath": -61.89,
-      "atl": 2196.69,
+      "atl": 2196.7,
       "d": "2026-12-23"
     },
     "movers": "No",
@@ -10537,7 +10459,7 @@
     "quantity": 145.0,
     "pnl_pct": -4.41,
     "pnl_abs": -2314.69,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": true,
     "holding_type": "Stocks",
     "accounts": [
@@ -10630,7 +10552,7 @@
     "quantity": 307.0,
     "pnl_pct": -5.0,
     "pnl_abs": -1491.93,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -10713,7 +10635,7 @@
     "quantity": 2.0,
     "pnl_pct": -29.0,
     "pnl_abs": -22710.0,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -10800,7 +10722,7 @@
     "quantity": 24.0,
     "pnl_pct": 2.11,
     "pnl_abs": 1850.2,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -10838,7 +10760,7 @@
       "h": -8.97,
       "l": 34.32,
       "ath": -18.74,
-      "atl": 53895.38,
+      "atl": 53895.37,
       "d": "2026-12-23"
     },
     "movers": "No",
@@ -10847,7 +10769,7 @@
     "vol_week_ratio": 0.85,
     "vol_month_ratio": 1.05,
     "ath_pct": -19.87,
-    "atl_pct": 53146.36,
+    "atl_pct": 53146.35,
     "trend_score": 100,
     "trend_signal": "Strong Bullish",
     "price_to_200dma_pct": 2.48,
@@ -10883,7 +10805,7 @@
     "quantity": 81.0,
     "pnl_pct": 213.17,
     "pnl_abs": 26677.43,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -10951,13 +10873,7 @@
     "insider_pct": 74.84,
     "ret_1d": -2.33,
     "ret_1w": 4.33,
-    "ret_1m": -1.11,
-    "ret_6m": null,
-    "ret_1y": null,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_1m": -1.11
   },
   "WELCORP": {
     "ltp": 2286.8,
@@ -10965,7 +10881,7 @@
     "quantity": 72.0,
     "pnl_pct": 82.28,
     "pnl_abs": 74322.0,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": true,
     "holding_type": "Stocks",
     "accounts": [
@@ -11052,7 +10968,7 @@
     "quantity": 198.0,
     "pnl_pct": -39.1,
     "pnl_abs": -32533.89,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -11124,8 +11040,7 @@
     "ret_1y": -35.23,
     "ret_2y": -64.5,
     "ret_3y": -53.9,
-    "ret_4y": 0.72,
-    "ret_5y": null
+    "ret_4y": 0.72
   },
   "KIRLPNU": {
     "ltp": 743.8,
@@ -11133,7 +11048,7 @@
     "quantity": 261.0,
     "pnl_pct": 2.35,
     "pnl_abs": 4456.81,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -11216,9 +11131,7 @@
     "ret_6m": -21.73,
     "ret_1y": 41.24,
     "ret_2y": -13.99,
-    "ret_3y": 163.12,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_3y": 163.12
   },
   "LCL": {
     "ltp": 469.85,
@@ -11226,7 +11139,7 @@
     "quantity": 191.0,
     "pnl_pct": -13.93,
     "pnl_abs": -14520.51,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -11302,13 +11215,7 @@
     "insider_pct": 68.66,
     "ret_1d": -1.07,
     "ret_1w": -1.65,
-    "ret_1m": 5.44,
-    "ret_6m": null,
-    "ret_1y": null,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_1m": 5.44
   },
   "MSTCLTD": {
     "ltp": 610.4,
@@ -11316,7 +11223,7 @@
     "quantity": 1.0,
     "pnl_pct": 132.98,
     "pnl_abs": 348.4,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -11395,7 +11302,7 @@
     "quantity": 6.0,
     "pnl_pct": 2194.42,
     "pnl_abs": 135858.9,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -11476,7 +11383,7 @@
     "quantity": 11.0,
     "pnl_pct": 263.44,
     "pnl_abs": 2333.8,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -11545,7 +11452,7 @@
     "quantity": 245.0,
     "pnl_pct": 0.24,
     "pnl_abs": 117.6,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -11579,7 +11486,7 @@
       "h": -9.44,
       "l": 29.62,
       "ath": -19.93,
-      "atl": 2299.83,
+      "atl": 2299.82,
       "d": "2026-12-23"
     },
     "movers": "No",
@@ -11626,7 +11533,7 @@
     "quantity": 2.0,
     "pnl_pct": -44.46,
     "pnl_abs": -1201.2,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -11639,13 +11546,13 @@
     ],
     "mb_status": "others",
     "mcap_cr": 9524.1,
-    "pe": 40.61,
+    "pe": 40.56,
     "forward_pe": 22.07,
     "forward_eps": 34.0,
     "roe": 5.64,
     "ocf_cr": 564.07,
     "debt_to_equity": 7.748,
-    "eps": 18.48,
+    "eps": 18.5,
     "book_value": 333.47,
     "div_yield": 67.0,
     "pat_cagr": -39.3,
@@ -11706,7 +11613,7 @@
     "quantity": 3.0,
     "pnl_pct": 3.91,
     "pnl_abs": 47.25,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -11794,7 +11701,7 @@
     "quantity": 68.0,
     "pnl_pct": -12.41,
     "pnl_abs": -12117.6,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -11862,12 +11769,7 @@
     "ret_1d": -2.9,
     "ret_1w": -2.51,
     "ret_1m": 0.26,
-    "ret_6m": -9.37,
-    "ret_1y": null,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_6m": -9.37
   },
   "DATAPATTNS": {
     "ltp": 5225.6,
@@ -11875,7 +11777,7 @@
     "quantity": 5.0,
     "pnl_pct": 144.8,
     "pnl_abs": 15455.0,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -11957,7 +11859,7 @@
     "quantity": 148.0,
     "pnl_pct": -27.76,
     "pnl_abs": -2776.72,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -12033,7 +11935,7 @@
     "quantity": 70.0,
     "pnl_pct": -11.98,
     "pnl_abs": -4399.75,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -12077,7 +11979,7 @@
     "vol_week_ratio": 15.21,
     "vol_month_ratio": 1.88,
     "ath_pct": -37.09,
-    "atl_pct": 11542.86,
+    "atl_pct": 11542.87,
     "trend_score": 0,
     "price_to_200dma_pct": -16.43,
     "dma200_slope_30d_pct": -2.89,
@@ -12114,7 +12016,7 @@
     "quantity": 149.0,
     "pnl_pct": -41.96,
     "pnl_abs": -5691.8,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -12195,7 +12097,7 @@
     "quantity": 4980.0,
     "pnl_pct": 26.04,
     "pnl_abs": 37996.4,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -12282,7 +12184,7 @@
     "quantity": 118.0,
     "pnl_pct": -1.65,
     "pnl_abs": -406.84,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -12350,11 +12252,7 @@
     "ret_1w": -6.36,
     "ret_1m": 7.3,
     "ret_6m": -8.4,
-    "ret_1y": -20.69,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_1y": -20.69
   },
   "MAZDA": {
     "ltp": 269.9,
@@ -12362,7 +12260,7 @@
     "quantity": 188.0,
     "pnl_pct": -7.0,
     "pnl_abs": -3819.56,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -12446,7 +12344,7 @@
     "quantity": 91.0,
     "pnl_pct": -9.61,
     "pnl_abs": -1517.19,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -12509,11 +12407,7 @@
     "ret_1w": -3.27,
     "ret_1m": -1.75,
     "ret_6m": -24.84,
-    "ret_1y": -20.4,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_1y": -20.4
   },
   "PITTIENG": {
     "ltp": 925.75,
@@ -12521,7 +12415,7 @@
     "quantity": 20.0,
     "pnl_pct": -6.31,
     "pnl_abs": -1247.5,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -12601,7 +12495,7 @@
     "quantity": 50.0,
     "pnl_pct": 32.85,
     "pnl_abs": 3921.9,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -12682,7 +12576,7 @@
     "quantity": 50.0,
     "pnl_pct": -19.71,
     "pnl_abs": -2884.5,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -12763,7 +12657,7 @@
     "quantity": 125.0,
     "pnl_pct": -11.25,
     "pnl_abs": -6656.05,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -12782,11 +12676,11 @@
     ],
     "mb_status": "others",
     "mcap_cr": 3923.85,
-    "pe": 27.58,
+    "pe": 27.93,
     "roe": 24.74,
     "ocf_cr": 170.61,
     "debt_to_equity": 122.626,
-    "eps": 15.23,
+    "eps": 15.04,
     "book_value": 67.15,
     "div_yield": 60.0,
     "pat_cagr": 64.5,
@@ -12838,8 +12732,7 @@
     "ret_1y": 37.42,
     "ret_2y": 43.64,
     "ret_3y": 199.39,
-    "ret_4y": 396.02,
-    "ret_5y": null
+    "ret_4y": 396.02
   },
   "RAYMONDREL": {
     "ltp": 550.55,
@@ -12847,7 +12740,7 @@
     "quantity": 32.0,
     "pnl_pct": -11.13,
     "pnl_abs": -2206.4,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -12915,11 +12808,7 @@
     "ret_1w": -8.59,
     "ret_1m": -11.07,
     "ret_6m": -14.12,
-    "ret_1y": 17.82,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_1y": 17.82
   },
   "SCI": {
     "ltp": 217.72,
@@ -12927,7 +12816,7 @@
     "quantity": 172.0,
     "pnl_pct": -27.91,
     "pnl_abs": -14499.7,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": true,
     "holding_type": "Stocks",
     "accounts": [
@@ -13014,7 +12903,7 @@
     "quantity": 25.0,
     "pnl_pct": 2.3,
     "pnl_abs": 457.6,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -13083,9 +12972,7 @@
     "ret_6m": 4.43,
     "ret_1y": -27.31,
     "ret_2y": -33.31,
-    "ret_3y": 4.57,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_3y": 4.57
   },
   "SJVN": {
     "ltp": 62.2,
@@ -13093,7 +12980,7 @@
     "quantity": 2562.0,
     "pnl_pct": 0.46,
     "pnl_abs": 724.79,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": true,
     "holding_type": "Stocks",
     "accounts": [
@@ -13186,7 +13073,7 @@
     "quantity": 218.0,
     "pnl_pct": 0.67,
     "pnl_abs": 266.94,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -13252,11 +13139,7 @@
     "ret_1w": 1.21,
     "ret_1m": 8.09,
     "ret_6m": -2.6,
-    "ret_1y": -13.85,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_1y": -13.85
   },
   "SUZLON": {
     "ltp": 31.0,
@@ -13264,7 +13147,7 @@
     "quantity": 1011.0,
     "pnl_pct": -44.96,
     "pnl_abs": -25597.0,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -13345,7 +13228,7 @@
     "quantity": 67.0,
     "pnl_pct": -24.09,
     "pnl_abs": -8324.65,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -13426,7 +13309,7 @@
     "quantity": 39.0,
     "pnl_pct": -36.68,
     "pnl_abs": -1803.36,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -13495,10 +13378,7 @@
     "ret_1m": -3.31,
     "ret_6m": -11.55,
     "ret_1y": -31.75,
-    "ret_2y": -55.63,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_2y": -55.63
   },
   "VIYASH": {
     "ltp": 222.89,
@@ -13506,7 +13386,7 @@
     "quantity": 1.0,
     "pnl_pct": 34.39,
     "pnl_abs": 57.04,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -13586,7 +13466,7 @@
     "quantity": 59.0,
     "pnl_pct": 11.68,
     "pnl_abs": 8166.6,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -13629,7 +13509,7 @@
     "vol_week_ratio": 1.37,
     "vol_month_ratio": 1.23,
     "ath_pct": -17.17,
-    "atl_pct": 17563.54,
+    "atl_pct": 17563.55,
     "trend_score": 75,
     "trend_signal": "Extended",
     "price_to_200dma_pct": 26.26,
@@ -13667,7 +13547,7 @@
     "quantity": 64.0,
     "pnl_pct": -16.17,
     "pnl_abs": -8028.55,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -13680,13 +13560,13 @@
     ],
     "mb_status": "others",
     "mcap_cr": 4206.3,
-    "pe": 12.24,
+    "pe": 11.93,
     "forward_pe": 6.74,
     "forward_eps": 96.4,
     "roe": 14.87,
     "ocf_cr": 779.14,
     "debt_to_equity": 17.005,
-    "eps": 53.11,
+    "eps": 54.51,
     "book_value": 390.76,
     "div_yield": 108.0,
     "pat_cagr": -12.5,
@@ -13701,7 +13581,7 @@
       "h": -25.56,
       "l": 37.5,
       "ath": -49.85,
-      "atl": 1112674.91,
+      "atl": 1112674.84,
       "d": "2026-12-23"
     },
     "movers": "No",
@@ -13710,7 +13590,7 @@
     "vol_week_ratio": 1.01,
     "vol_month_ratio": 0.38,
     "ath_pct": -48.53,
-    "atl_pct": 1141921.52,
+    "atl_pct": 1141921.45,
     "trend_score": 40,
     "price_to_200dma_pct": -0.84,
     "dma200_slope_30d_pct": 0.96,
@@ -13747,7 +13627,7 @@
     "quantity": 110.0,
     "pnl_pct": -29.71,
     "pnl_abs": -5915.8,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -13791,7 +13671,7 @@
     "vol_week_ratio": 1.02,
     "vol_month_ratio": 1.35,
     "ath_pct": -33.59,
-    "atl_pct": 18544.47,
+    "atl_pct": 18544.46,
     "trend_score": 0,
     "price_to_200dma_pct": -15.36,
     "dma200_slope_30d_pct": -1.85,
@@ -13828,7 +13708,7 @@
     "quantity": 35.0,
     "pnl_pct": -0.59,
     "pnl_abs": -159.4,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -13847,11 +13727,11 @@
     ],
     "mb_status": "others",
     "mcap_cr": 754.98,
-    "pe": 17.89,
+    "pe": 18.41,
     "roe": 10.1,
     "ocf_cr": -4.81,
     "debt_to_equity": 28.628,
-    "eps": 42.91,
+    "eps": 41.7,
     "book_value": 429.29,
     "div_yield": 117.0,
     "pat_cagr": 180.2,
@@ -13904,8 +13784,7 @@
     "ret_1y": -13.4,
     "ret_2y": -11.47,
     "ret_3y": 12.21,
-    "ret_4y": 34.48,
-    "ret_5y": null
+    "ret_4y": 34.48
   },
   "FRACTAL": {
     "ltp": 821.45,
@@ -13913,7 +13792,7 @@
     "quantity": 32.0,
     "pnl_pct": -12.09,
     "pnl_abs": -3616.0,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -13978,12 +13857,7 @@
     "ret_1d": -1.67,
     "ret_1w": -2.32,
     "ret_1m": 2.6,
-    "ret_6m": -13.21,
-    "ret_1y": null,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_6m": -13.21
   },
   "GAUDIUMIVF": {
     "ltp": 86.65,
@@ -13991,7 +13865,7 @@
     "quantity": 1.0,
     "pnl_pct": -25.3,
     "pnl_abs": -29.35,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -14048,12 +13922,7 @@
     "ret_1d": -1.01,
     "ret_1w": -5.89,
     "ret_1m": -9.13,
-    "ret_6m": -21.82,
-    "ret_1y": null,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_6m": -21.82
   },
   "JYOTICNC": {
     "ltp": 1162.2,
@@ -14061,7 +13930,7 @@
     "quantity": 14.0,
     "pnl_pct": 62.86,
     "pnl_abs": 6280.4,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -14130,10 +13999,7 @@
     "ret_1m": 10.65,
     "ret_6m": 49.41,
     "ret_1y": 24.19,
-    "ret_2y": -8.07,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_2y": -8.07
   },
   "RKSWAMY": {
     "ltp": 70.19,
@@ -14141,7 +14007,7 @@
     "quantity": 1.0,
     "pnl_pct": -27.99,
     "pnl_abs": -27.28,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -14208,10 +14074,7 @@
     "ret_1m": -3.31,
     "ret_6m": -28.3,
     "ret_1y": -36.08,
-    "ret_2y": -72.36,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_2y": -72.36
   },
   "SCODATUBES": {
     "ltp": 78.21,
@@ -14219,7 +14082,7 @@
     "quantity": 221.0,
     "pnl_pct": -36.41,
     "pnl_abs": -9895.61,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -14291,11 +14154,7 @@
     "ret_1w": -3.41,
     "ret_1m": -11.7,
     "ret_6m": -46.93,
-    "ret_1y": -49.73,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_1y": -49.73
   },
   "SUNDRMFAST": {
     "ltp": 1008.2,
@@ -14303,7 +14162,7 @@
     "quantity": 82.0,
     "pnl_pct": -16.54,
     "pnl_abs": -16385.6,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -14384,7 +14243,7 @@
     "quantity": 200.0,
     "pnl_pct": 1.98,
     "pnl_abs": 1671.66,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -14470,7 +14329,7 @@
     "quantity": 65.0,
     "pnl_pct": -11.68,
     "pnl_abs": -1746.55,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "accounts": [
@@ -14548,7 +14407,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -14581,7 +14440,7 @@
     "vol_week_ratio": 0.63,
     "vol_month_ratio": 0.73,
     "ath_pct": -76.11,
-    "atl_pct": 6760.01,
+    "atl_pct": 6760.02,
     "trend_score": 25,
     "price_to_200dma_pct": -0.99,
     "dma200_slope_30d_pct": -0.82,
@@ -14617,7 +14476,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -14690,7 +14549,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -14761,7 +14620,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -14835,7 +14694,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -14909,7 +14768,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -14982,7 +14841,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -15008,7 +14867,7 @@
       "h": -31.29,
       "l": 9.09,
       "ath": -37.62,
-      "atl": 65056.21,
+      "atl": 65056.23,
       "d": "2026-12-23"
     },
     "movers": "No",
@@ -15018,7 +14877,7 @@
     "vol_week_ratio": 0.76,
     "vol_month_ratio": 0.54,
     "ath_pct": -37.52,
-    "atl_pct": 65167.29,
+    "atl_pct": 65167.31,
     "trend_score": 0,
     "price_to_200dma_pct": -10.36,
     "dma200_slope_30d_pct": -2.74,
@@ -15053,7 +14912,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -15127,7 +14986,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -15195,7 +15054,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -15242,12 +15101,7 @@
     "ret_1d": 2.59,
     "ret_1w": 5.38,
     "ret_1m": -4.6,
-    "ret_6m": 6.95,
-    "ret_1y": null,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_6m": 6.95
   },
   "ERIS": {
     "ltp": 1313.2,
@@ -15255,18 +15109,18 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
     "mcap_cr": 18219.15,
-    "pe": 25.16,
+    "pe": 25.54,
     "forward_pe": 23.53,
     "forward_eps": 55.81,
     "roe": 18.79,
     "ocf_cr": 936.07,
     "debt_to_equity": 58.661,
-    "eps": 52.19,
+    "eps": 51.42,
     "book_value": 298.95,
     "div_yield": 110.0,
     "pat_cagr": 50.4,
@@ -15327,7 +15181,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -15400,17 +15254,17 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
     "mcap_cr": 34950.03,
-    "pe": 29.03,
+    "pe": 29.25,
     "forward_pe": 22.69,
     "forward_eps": 1168.8,
     "roe": 29.33,
     "ocf_cr": 1787.09,
-    "eps": 913.64,
+    "eps": 906.97,
     "book_value": 3519.72,
     "div_yield": 19.0,
     "pat_cagr": -16.2,
@@ -15473,7 +15327,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -15499,7 +15353,7 @@
       "h": -0.77,
       "l": 80.92,
       "ath": -0.05,
-      "atl": 1367279.67,
+      "atl": 1367279.58,
       "d": "2026-12-23"
     },
     "movers": "No",
@@ -15509,7 +15363,7 @@
     "vol_week_ratio": 1.49,
     "vol_month_ratio": 1.6,
     "ath_pct": -1.14,
-    "atl_pct": 1352288.72,
+    "atl_pct": 1352288.64,
     "trend_score": 75,
     "trend_signal": "Extended",
     "price_to_200dma_pct": 38.45,
@@ -15547,7 +15401,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -15610,8 +15464,7 @@
     "ret_1y": -25.42,
     "ret_2y": -24.89,
     "ret_3y": 99.7,
-    "ret_4y": 265.97,
-    "ret_5y": null
+    "ret_4y": 265.97
   },
   "GRAPHITE": {
     "ltp": 783.55,
@@ -15619,7 +15472,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -15693,7 +15546,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -15767,7 +15620,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -15841,7 +15694,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": true,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -15891,13 +15744,7 @@
     "insider_pct": 59.09,
     "ret_1d": -2.08,
     "ret_1w": -6.84,
-    "ret_1m": 15.04,
-    "ret_6m": null,
-    "ret_1y": null,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_1m": 15.04
   },
   "HINDWAREAP": {
     "ltp": 196.54,
@@ -15905,7 +15752,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -15976,19 +15823,19 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": true,
     "holding_type": "Stocks",
     "watchlist": true,
     "mb_status": "mustbuy",
     "mcap_cr": 12692.86,
-    "pe": 45.61,
+    "pe": 46.49,
     "forward_pe": 33.59,
     "forward_eps": 119.7,
     "roe": 40.71,
     "ocf_cr": 220.42,
     "debt_to_equity": 1.191,
-    "eps": 88.16,
+    "eps": 86.48,
     "book_value": 218.95,
     "div_yield": 99.0,
     "pat_cagr": 9.1,
@@ -16050,7 +15897,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -16112,10 +15959,7 @@
     "ret_1m": -3.61,
     "ret_6m": -22.29,
     "ret_1y": -36.77,
-    "ret_2y": -7.76,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_2y": -7.76
   },
   "IRIS": {
     "ltp": 195.99,
@@ -16123,7 +15967,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -16194,7 +16038,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -16264,7 +16108,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -16336,7 +16180,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -16371,7 +16215,7 @@
     "vol_week_ratio": 1.13,
     "vol_month_ratio": 0.99,
     "ath_pct": 0.0,
-    "atl_pct": 4730.45,
+    "atl_pct": 4730.44,
     "trend_score": 75,
     "trend_signal": "Extended",
     "price_to_200dma_pct": 68.45,
@@ -16409,7 +16253,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -16435,7 +16279,7 @@
       "h": -7.77,
       "l": 27.7,
       "ath": -6.86,
-      "atl": 79364.98,
+      "atl": 79364.99,
       "d": "2026-12-23"
     },
     "movers": "No",
@@ -16444,7 +16288,7 @@
     "vol_week_ratio": 0.65,
     "vol_month_ratio": 0.68,
     "ath_pct": -8.53,
-    "atl_pct": 77945.56,
+    "atl_pct": 77945.57,
     "trend_score": 78,
     "trend_signal": "Bullish",
     "price_to_200dma_pct": 8.86,
@@ -16482,7 +16326,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -16553,7 +16397,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -16616,9 +16460,7 @@
     "ret_6m": 33.16,
     "ret_1y": 30.32,
     "ret_2y": -1.25,
-    "ret_3y": 97.34,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_3y": 97.34
   },
   "MAXIND": {
     "ltp": 144.26,
@@ -16626,7 +16468,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -16694,7 +16536,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -16719,7 +16561,7 @@
       "h": -4.4,
       "l": 101.25,
       "ath": -3.66,
-      "atl": 9755.38,
+      "atl": 9755.37,
       "d": "2026-12-23"
     },
     "movers": "No",
@@ -16728,7 +16570,7 @@
     "vol_week_ratio": 0.8,
     "vol_month_ratio": 0.86,
     "ath_pct": -4.99,
-    "atl_pct": 9619.7,
+    "atl_pct": 9619.69,
     "trend_score": 75,
     "trend_signal": "Extended",
     "price_to_200dma_pct": 26.86,
@@ -16761,28 +16603,55 @@
     "ret_5y": 1369.37
   },
   "NIFTYBEES": {
-    "ltp": null,
+    "ltp": 288.53,
     "buy_avg": 0.0,
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
     "mb_status": "others",
-    "mcap_3y": null,
-    "ath_pct": null,
-    "atl_pct": null,
-    "ret_1d": -0.71,
-    "ret_1w": -1.53,
-    "ret_1m": -1.31,
-    "ret_6m": 6.39,
-    "ret_1y": -1.46,
-    "ret_2y": 5.26,
-    "ret_3y": 32.26,
-    "ret_4y": 46.25,
-    "ret_5y": 53.62
+    "pe": 21.44,
+    "mcap_3y": 30.17,
+    "vol_yest_ratio": 0.77,
+    "vol_30m_ratio": 1.98,
+    "vol_today_ratio": 0.73,
+    "mv_yest": {
+      "v": 0.73,
+      "r": -0.02,
+      "h": -2.88,
+      "l": 15.37,
+      "ath": -2.41,
+      "atl": 2130.26,
+      "d": "2026-12-23"
+    },
+    "movers": "No",
+    "movers_w": "No",
+    "movers_m": "No",
+    "vol_week_ratio": 0.73,
+    "vol_month_ratio": 1.02,
+    "ath_pct": -3.03,
+    "atl_pct": 2116.05,
+    "trend_score": 84,
+    "trend_signal": "Bullish",
+    "price_to_200dma_pct": 5.67,
+    "dma200_slope_30d_pct": 0.16,
+    "days_above_200dma_10d": 10,
+    "rsi14": 37.9,
+    "price_to_50dma_pct": 2.83,
+    "week52_high": 298.99,
+    "week52_low": 251.7,
+    "ret_1d": -0.64,
+    "ret_1w": -2.46,
+    "ret_1m": -0.31,
+    "ret_6m": 5.43,
+    "ret_1y": -2.04,
+    "ret_2y": 4.87,
+    "ret_3y": 30.17,
+    "ret_4y": 44.82,
+    "ret_5y": 51.77
   },
   "OBEROIRLTY": {
     "ltp": 1760.0,
@@ -16790,7 +16659,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -16863,7 +16732,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -16936,7 +16805,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": true,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -16963,7 +16832,7 @@
       "h": -35.25,
       "l": 1.99,
       "ath": -40.31,
-      "atl": 1944.53,
+      "atl": 1944.52,
       "d": "2026-12-23"
     },
     "movers": "No",
@@ -17008,7 +16877,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -17081,7 +16950,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -17152,19 +17021,19 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
     "mb_status": "others",
     "mcap_cr": 5253.79,
-    "pe": 24.91,
+    "pe": 25.29,
     "forward_pe": 13.59,
     "forward_eps": 30.6,
     "roe": 7.55,
     "ocf_cr": -496.8,
     "debt_to_equity": 51.102,
-    "eps": 16.69,
+    "eps": 16.44,
     "book_value": 240.1,
     "div_yield": 0.0,
     "pat_cagr": 1074.6,
@@ -17216,8 +17085,7 @@
     "ret_1y": -22.08,
     "ret_2y": -40.02,
     "ret_3y": -27.67,
-    "ret_4y": -25.11,
-    "ret_5y": null
+    "ret_4y": -25.11
   },
   "SCHNEIDER": {
     "ltp": 1044.1,
@@ -17225,7 +17093,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -17297,7 +17165,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": true,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -17366,7 +17234,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -17437,7 +17305,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -17510,7 +17378,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -17569,10 +17437,7 @@
     "ret_1m": -4.34,
     "ret_6m": -19.59,
     "ret_1y": -6.92,
-    "ret_2y": -43.35,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_2y": -43.35
   },
   "SJS": {
     "ltp": 2166.5,
@@ -17580,7 +17445,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -17653,7 +17518,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -17723,7 +17588,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -17795,7 +17660,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -17855,11 +17720,7 @@
     "ret_1w": -6.2,
     "ret_1m": 14.43,
     "ret_6m": 75.48,
-    "ret_1y": 126.63,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_1y": 126.63
   },
   "TRIVENI": {
     "ltp": 246.11,
@@ -17867,7 +17728,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -17894,7 +17755,7 @@
       "h": -48.82,
       "l": 13.99,
       "ath": -50.02,
-      "atl": 2413.03,
+      "atl": 2413.02,
       "d": "2026-12-23"
     },
     "movers": "No",
@@ -17941,7 +17802,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -18010,16 +17871,16 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
     "mcap_cr": 2934.92,
-    "pe": 14.9,
+    "pe": 15.03,
     "roe": 20.99,
     "ocf_cr": 165.83,
     "debt_to_equity": 17.166,
-    "eps": 43.62,
+    "eps": 43.22,
     "book_value": 209.12,
     "div_yield": 246.0,
     "pat_cagr": 37.8,
@@ -18071,9 +17932,7 @@
     "ret_6m": -1.93,
     "ret_1y": 33.67,
     "ret_2y": 70.57,
-    "ret_3y": 38.23,
-    "ret_4y": null,
-    "ret_5y": null
+    "ret_3y": 38.23
   },
   "VIMTALABS": {
     "ltp": 438.05,
@@ -18081,7 +17940,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -18151,7 +18010,7 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
@@ -18224,16 +18083,16 @@
     "quantity": 0.0,
     "pnl_pct": null,
     "pnl_abs": null,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Stocks",
     "watchlist": true,
     "mcap_cr": 1907.51,
-    "pe": 29.5,
+    "pe": 29.46,
     "roe": 12.09,
     "ocf_cr": 102.49,
     "debt_to_equity": 9.388,
-    "eps": 31.33,
+    "eps": 31.38,
     "book_value": 275.78,
     "div_yield": 68.0,
     "pat_cagr": 1.9,
@@ -18339,7 +18198,7 @@
     "quantity": 3272.077,
     "pnl_pct": 2.83,
     "pnl_abs": 2826.09,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "MF",
     "accounts": [
@@ -18357,7 +18216,7 @@
     "quantity": 11266.534,
     "pnl_pct": 2.76,
     "pnl_abs": 6893.99,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "MF",
     "accounts": [
@@ -18375,7 +18234,7 @@
     "quantity": 7500.0,
     "pnl_pct": 24.47,
     "pnl_abs": 150950.0,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Gold",
     "accounts": [
@@ -18385,15 +18244,7 @@
         "buy_avg": 82.26,
         "invested": 616975.0
       }
-    ],
-    "ret_1w": -1.46,
-    "ret_1m": -0.54,
-    "ret_6m": -15.13,
-    "ret_1y": -7.25,
-    "ret_2y": 58.87,
-    "ret_3y": 94.38,
-    "ret_4y": 126.92,
-    "ret_5y": 142.11
+    ]
   },
   "GOLDETF": {
     "ltp": 120.69,
@@ -18401,7 +18252,7 @@
     "quantity": 3393.0,
     "pnl_pct": 31.13,
     "pnl_abs": 97212.77,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Gold",
     "accounts": [
@@ -18411,15 +18262,7 @@
         "buy_avg": 92.04,
         "invested": 312288.4
       }
-    ],
-    "ret_1w": -1.49,
-    "ret_1m": -0.24,
-    "ret_6m": -14.82,
-    "ret_1y": -3.92,
-    "ret_2y": 59.61,
-    "ret_3y": 95.25,
-    "ret_4y": null,
-    "ret_5y": null
+    ]
   },
   "HDFC GOLD ETF FUND OF FUND - DIRECT PLAN": {
     "ltp": 38.5879,
@@ -18427,7 +18270,7 @@
     "quantity": 3973.047,
     "pnl_pct": 206.62,
     "pnl_abs": 103311.54,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Gold",
     "accounts": [
@@ -18445,7 +18288,7 @@
     "quantity": 10106.785,
     "pnl_pct": 166.75,
     "pnl_abs": 250123.53,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Gold",
     "accounts": [
@@ -18469,7 +18312,7 @@
     "quantity": 2713.804,
     "pnl_pct": 2.95,
     "pnl_abs": 2945.02,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "MF",
     "accounts": [
@@ -18487,7 +18330,7 @@
     "quantity": 74916.47,
     "pnl_pct": 7.72,
     "pnl_abs": 79566.94,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "MF",
     "accounts": [
@@ -18511,7 +18354,7 @@
     "quantity": 15.0,
     "pnl_pct": 36.06,
     "pnl_abs": 49550.1,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Gold",
     "accounts": [
@@ -18529,7 +18372,7 @@
     "quantity": 50.0,
     "pnl_pct": 114.71,
     "pnl_abs": 331970.5,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Gold",
     "accounts": [
@@ -18553,7 +18396,7 @@
     "quantity": 6.0,
     "pnl_pct": 41.33,
     "pnl_abs": 21893.6,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Gold",
     "accounts": [
@@ -18571,7 +18414,7 @@
     "quantity": 2.0,
     "pnl_pct": 38.07,
     "pnl_abs": 6888.0,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Gold",
     "accounts": [
@@ -18589,7 +18432,7 @@
     "quantity": 3.0,
     "pnl_pct": 37.97,
     "pnl_abs": 10344.0,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Gold",
     "accounts": [
@@ -18607,7 +18450,7 @@
     "quantity": 1.0,
     "pnl_pct": 38.18,
     "pnl_abs": 3466.02,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Gold",
     "accounts": [
@@ -18625,7 +18468,7 @@
     "quantity": 19.0,
     "pnl_pct": -2.56,
     "pnl_abs": -6217.0,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Gold",
     "accounts": [
@@ -18643,7 +18486,7 @@
     "quantity": 1.0,
     "pnl_pct": 37.79,
     "pnl_abs": 3428.1,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Gold",
     "accounts": [
@@ -18661,7 +18504,7 @@
     "quantity": 3.0,
     "pnl_pct": 35.51,
     "pnl_abs": 9827.0,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Gold",
     "accounts": [
@@ -18679,7 +18522,7 @@
     "quantity": 112.0,
     "pnl_pct": -35.44,
     "pnl_abs": -8812.16,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Silver",
     "accounts": [
@@ -18689,15 +18532,7 @@
         "buy_avg": 222.0,
         "invested": 24864.0
       }
-    ],
-    "ret_1w": -0.92,
-    "ret_1m": -1.84,
-    "ret_6m": -33.6,
-    "ret_1y": -23.51,
-    "ret_2y": 57.35,
-    "ret_3y": 97.33,
-    "ret_4y": null,
-    "ret_5y": null
+    ]
   },
   "SILVERCASE": {
     "ltp": 14.8,
@@ -18705,7 +18540,7 @@
     "quantity": 9307.0,
     "pnl_pct": -36.93,
     "pnl_abs": -80641.52,
-    "updated": "2026-12-25 09:00 UTC",
+    "updated": "2026-12-25 10:30 UTC",
     "must_buy": false,
     "holding_type": "Silver",
     "accounts": [
@@ -18721,34 +18556,6 @@
         "buy_avg": 18.76,
         "invested": 49995.4
       }
-    ],
-    "ret_1w": -2.43,
-    "ret_1m": -5.91,
-    "ret_6m": -39.29,
-    "ret_1y": -26.11,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
-  },
-  "HEGRAPHITE": {
-    "ret_1w": -2.78,
-    "ret_1m": null,
-    "ret_6m": null,
-    "ret_1y": null,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
-  },
-  "3BBLACKBIO": {
-    "ret_1w": -4.4,
-    "ret_1m": -3.43,
-    "ret_6m": null,
-    "ret_1y": null,
-    "ret_2y": null,
-    "ret_3y": null,
-    "ret_4y": null,
-    "ret_5y": null
+    ]
   }
 }
