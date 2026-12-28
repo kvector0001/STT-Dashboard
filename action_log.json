@@ -1,6 +1,6 @@
 {
  "state": {
-  "ABLBL": "⏬",
+  "ABLBL": "",
   "ASTERDM": "",
   "ASTRAMICRO": "",
   "AVALON": "",
@@ -25,7 +25,7 @@
   "ORIENTHOT": "",
   "POWERINDIA": "",
   "REDINGTON": "",
-  "RIR": "",
+  "RIR": "🔎",
   "RSYSTEMS": "",
   "SHILPAMED": "",
   "SYRMA": "",
@@ -131,7 +131,7 @@
   "DATAPATTNS": "",
   "ELDEHSG": "",
   "EMBDL": "",
-  "GMDCLTD": "🔎",
+  "GMDCLTD": "",
   "INOXWIND": "",
   "KAMDHENU": "",
   "LAXMIDENTL": "",
@@ -163,7 +163,7 @@
   "ANANTRAJ": "",
   "ASHAPURMIN": "",
   "BBL": "🔎",
-  "BEML": "⏫",
+  "BEML": "",
   "BIRLACABLE": "",
   "CHOLAHLDNG": "",
   "CMSINFO": "",
@@ -198,7 +198,7 @@
   "RUSTOMJEE": "",
   "SCHNEIDER": "",
   "SGIL": "",
-  "SHRIPISTON": "",
+  "SHRIPISTON": "⏫",
   "SIGNPOST": "",
   "SJS": "",
   "SMLMAH": "",
@@ -222,7 +222,7 @@
   "MAZDA": "",
   "KLBRENG": ""
  },
- "last_eval": "2026-12-25",
+ "last_eval": "2026-12-28",
  "events": [
   {
    "date": "2026-10-15",
@@ -5417,6 +5417,76 @@
    "ret_1d": 0.56,
    "ret_1w": 7.25,
    "ret_1m": 6.11
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "ABLBL",
+   "name": "ABLBL",
+   "from": "EXIT",
+   "to": "—",
+   "reversal_tf": "",
+   "setup": "EXIT",
+   "alloc": "🚨",
+   "ltp": 73.18,
+   "ret_1d": 0.32,
+   "ret_1w": 0.83,
+   "ret_1m": -7.13
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "RIR",
+   "name": "RIR",
+   "from": "—",
+   "to": "REVERSAL",
+   "reversal_tf": "DW",
+   "setup": "BOUNCE",
+   "alloc": "🚨",
+   "ltp": 139.8,
+   "ret_1d": 15.35,
+   "ret_1w": 12.29,
+   "ret_1m": 1.3
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "GMDCLTD",
+   "name": "GMDCLTD",
+   "from": "REVERSAL",
+   "to": "—",
+   "reversal_tf": "",
+   "setup": "EXIT",
+   "alloc": "🚨",
+   "ltp": 444.8,
+   "ret_1d": -3.69,
+   "ret_1w": 2.92,
+   "ret_1m": -4.55
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "BEML",
+   "name": "BEML",
+   "from": "ADD",
+   "to": "—",
+   "reversal_tf": "",
+   "setup": "HOLD",
+   "alloc": "",
+   "ltp": 2411.7,
+   "ret_1d": 1.18,
+   "ret_1w": -0.24,
+   "ret_1m": 2.8
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "SHRIPISTON",
+   "name": "SHRIPISTON",
+   "from": "—",
+   "to": "ADD",
+   "reversal_tf": "",
+   "setup": "BUY",
+   "alloc": "🏆",
+   "ltp": 4624.4,
+   "ret_1d": 2.08,
+   "ret_1w": 0.84,
+   "ret_1m": 13.79
   }
  ]
 }
