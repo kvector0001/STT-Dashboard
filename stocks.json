@@ -10623,5 +10623,27 @@
     "mcap_3y": null,
     "sector_group": "Healthcare & Hospitals",
     "change_remark": "Initial analysis (17 Dec 2026): Q2 FY27 (13 Nov 2026) revenue Rs 48.3 Cr (+42%) and PAT Rs 18.0 Cr (+20%) were flu-spike aided and H1 FY27 PAT is flat (Rs 27.0 Cr vs Rs 27.7 Cr) on Coris losses; promoter 40.95% with no pledge and net cash of ~Rs 230-270 Cr."
+  },
+  {
+    "ticker": "HORIZONIND",
+    "name": "Horizon Industrial Parks Limited",
+    "sector": "Real Estate",
+    "nse_symbol": "HORIZONIND",
+    "buy_avg": 44.02,
+    "moat_type": "Pending",
+    "moat_class": "pending",
+    "conviction": 0,
+    "moat": "Analysis pending — add manually or re-run Claude.ai analysis",
+    "leadership": "Pending",
+    "non_rep": "Pending",
+    "tailwinds": [
+      "Pending analysis"
+    ],
+    "risks": [
+      "Pending analysis"
+    ],
+    "track": [
+      "Add tracking KPIs"
+    ]
   }
 ]
