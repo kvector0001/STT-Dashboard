@@ -34,8 +34,9 @@ SENT = ROOT / "telegram_sent.json"
 SENT_KEEP_DAYS = 14
 IST = timezone(timedelta(hours=5, minutes=30))
 TOP_N = 5
-PRICE_COOLDOWN = timedelta(hours=24)
 PRIORITY_RISK_MIN_VALUE = 100_000
+PRIORITY_RISK_DAILY_DROP = -3.0
+PRIORITY_RISK_WEEKLY_DROP = -8.0
 
 # Daily mover tags, ordered strongest-signal first, with a plain-language meaning.
 TAG_MEANING = {
@@ -239,9 +240,10 @@ def position_size_text(stock):
 
 def priority_risk(stock):
     value = position_value(stock)
-    returns = (stock.get("ret_1d"), stock.get("ret_1w"), stock.get("ret_1m"))
+    daily, weekly = stock.get("ret_1d"), stock.get("ret_1w")
     return (value is not None and value >= PRIORITY_RISK_MIN_VALUE
-            and all(isinstance(ret, (int, float)) and ret < 0 for ret in returns))
+            and isinstance(daily, (int, float)) and daily <= PRIORITY_RISK_DAILY_DROP
+            and isinstance(weekly, (int, float)) and weekly <= PRIORITY_RISK_WEEKLY_DROP)
 
 
 # Weekly tags (dashboard Mov(Wk) column) with a plain-language meaning for the Telegram legend.
@@ -281,29 +283,13 @@ def _was_sent(sent, tk, url, text):
                ) for e in sent)
 
 
-def _price_was_recently_sent(sent, ticker, now):
-    for entry in sent:
-        if entry.get("kind") != "price" or entry.get("tk") != ticker:
-            continue
-        try:
-            sent_at = datetime.fromisoformat(entry["at"])
-        except (KeyError, TypeError, ValueError):
-            continue
-        if timedelta(0) <= now - sent_at < PRICE_COOLDOWN:
-            return True
-    return False
-
-
 def _weekly_was_sent_today(sent, ticker, today):
     return any(entry.get("kind") == "weekly" and entry.get("tk") == ticker
                and entry.get("d") == today for entry in sent)
 
 
 def _alert_record(kind, ticker, now):
-    entry = {"kind": kind, "tk": ticker, "d": now.strftime("%Y-%m-%d")}
-    if kind == "price":
-        entry["at"] = now.isoformat(timespec="seconds")
-    return entry
+    return {"kind": kind, "tk": ticker, "d": now.strftime("%Y-%m-%d")}
 
 
 def _news_priority(icon, text, ticker, company):
@@ -377,38 +363,51 @@ def moves_message(title, note, rows, by_tk, sent, empty):
 
 
 def weekday_messages(held, sent, with_news=True):
-    """Build size-aware weekday alerts with per-ticker cooldowns and daily weekly-signal dedupe."""
+    """Build size-aware alerts for every qualifying price move; dedupe weekly tags within the day."""
     now = datetime.now(IST)
     today = now.strftime("%Y-%m-%d")
     by_stock = dict(held)
-    risk = [(tk, stock) for tk, stock in held
-            if priority_risk(stock) and not _price_was_recently_sent(sent, tk, now)]
+    risk = [(tk, stock) for tk, stock in held if priority_risk(stock)]
     risk.sort(key=lambda row: -(position_value(row[1]) or 0))
     risk_tickers = {tk for tk, _ in risk}
+    small_gain = [(tk, stock) for tk, stock in held
+            if position_value(stock) is not None
+            and position_value(stock) < PRIORITY_RISK_MIN_VALUE
+            and isinstance(stock.get("ret_1d"), (int, float))
+            and stock["ret_1d"] > 0
+            and is_vp_move(stock.get("ret_1d"), stock.get("vol_today_ratio"))]
+    small_gain.sort(key=lambda row: -row[1]["ret_1d"])
+    small_gain_tickers = {tk for tk, _ in small_gain}
     big = sorted(((tk, stock["ret_1d"]) for tk, stock in held
                   if isinstance(stock.get("ret_1d"), (int, float))
                   and abs(stock["ret_1d"]) >= BIG_MOVE
                   and tk not in risk_tickers
-                  and not _price_was_recently_sent(sent, tk, now)),
+            and tk not in small_gain_tickers),
                  key=lambda row: -abs(row[1]))
     big_tickers = {tk for tk, _ in big}
     vp = [(tk, ret, vol) for tk, ret, vol in vp_movers(held)
-          if tk not in risk_tickers and tk not in big_tickers
-          and not _price_was_recently_sent(sent, tk, now)]
+        if tk not in risk_tickers and tk not in small_gain_tickers and tk not in big_tickers]
     wk = [(tk, ret, vol, tag) for tk, ret, vol, tag in weekly_movers(held)
           if not _weekly_was_sent_today(sent, tk, today)]
     by_tk = None
     if with_news:
         try:
             by_tk = _collect({tk for tk, _ in big} | {tk for tk, _ in risk}
+                             | {tk for tk, _ in small_gain}
                              | {tk for tk, _, _ in vp}, 2)
         except Exception as e:
             print(f"  news fetch failed ({type(e).__name__}: {e}) - sending prices only")
     price_rows = []
     if risk:
-        price_rows.append((None, "\U0001f6a8 <b>PRIORITY RISK: position \u2265\u20b91L; down over 1D / 1W / 1M</b>"))
+        price_rows.append((None, "\U0001f6a8 <b>PRIORITY RISK: position \u2265\u20b91L; down at least 3% today and 8% this week</b>"))
         price_rows.extend((tk, f"<b>{_h(tk)}</b>  {position_size_text(stock)}  \u00b7  1D {_pct(stock.get('ret_1d'))}  \u00b7  1W {_pct(stock.get('ret_1w'))}  \u00b7  1M {_pct(stock.get('ret_1m'))}")
                            for tk, stock in risk)
+    if small_gain:
+        if price_rows:
+            price_rows.append((None, ""))
+        price_rows.append((None, "\U0001f4a1 <b>SMALL POSITION + HIGH-VOLUME GAIN: position &lt; \u20b91L</b>"))
+        price_rows.extend((tk, f"<b>{_h(tk)}</b>  {position_size_text(stock)}  \u00b7  {_pct(stock.get('ret_1d'))} on {stock.get('vol_today_ratio'):.1f}\u00d7 vol")
+                           for tk, stock in small_gain)
     if big:
         if price_rows:
             price_rows.append((None, ""))
@@ -419,7 +418,7 @@ def weekday_messages(held, sent, with_news=True):
     if price_rows:
         msg1, new1 = moves_message(
             f"\u26a1 Portfolio price alerts \u2014 {now:%a %d %b, %H:%M}",
-            "Current market value per position; priority risk requires at least \u20b91L",
+            "Current market value per position; all qualifying price moves repeat at each refresh",
             price_rows, by_tk, sent, "")
     vp_rows = []
     if vp or wk:
@@ -447,9 +446,7 @@ def weekday_messages(held, sent, with_news=True):
             "Today: 5%+ on 1.5\u00d7 normal volume, or 3%+ on 3\u00d7 \u00b7 Weekly signals repeat at most once per day",
             vp_rows, by_tk, sent + new1, "")
         messages.append(msg2)
-    sent_tickers = risk_tickers | big_tickers | {tk for tk, _, _ in vp}
-    state = [_alert_record("price", tk, now) for tk in sent_tickers]
-    state += [_alert_record("weekly", tk, now) for tk, _, _, _ in wk]
+    state = [_alert_record("weekly", tk, now) for tk, _, _, _ in wk]
     return messages, new1 + new2 + state
 
 

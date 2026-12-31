@@ -149,7 +149,9 @@ class TelegramMoversTests(unittest.TestCase):
         self.assertIn("\U0001f4c8 trending up", msg)
         self.assertLess(msg.index("TODAY \u2014"), msg.index("THIS WEEK \u2014"))
         self.assertTrue(any(entry.get("kind") == "weekly" and entry.get("tk") == "WEEKUP" for entry in state))
-        self.assertEqual(telegram_alert.weekday_messages(held, state, with_news=False)[0], [])
+        repeated, _ = telegram_alert.weekday_messages(held, state, with_news=False)
+        self.assertIn("TODAYUP", "\n".join(repeated))
+        self.assertNotIn("WEEKUP", "\n".join(repeated))
 
     def test_weekly_movers_still_listed_when_nothing_moved_today(self):
         held = [("WEEKDN", {"ret_1d": -0.5, "vol_today_ratio": 0.8, "ret_1w": -9.1, "vol_week_ratio": 1.6,
@@ -164,15 +166,24 @@ class TelegramMoversTests(unittest.TestCase):
         messages, state = telegram_alert.weekday_messages(held, [], with_news=False)
         self.assertIn("PRIORITY RISK", messages[0])
         self.assertIn("LARGEDOWN</b>  \u20b92.0L", messages[0])
-        self.assertTrue(any(entry.get("kind") == "price" and entry.get("tk") == "LARGEDOWN" for entry in state))
-        self.assertEqual(telegram_alert.weekday_messages(held, state, with_news=False)[0], [])
+        self.assertFalse(any(entry.get("kind") == "price" for entry in state))
+        self.assertIn("LARGEDOWN", "\n".join(telegram_alert.weekday_messages(held, state, with_news=False)[0]))
 
-    def test_price_cooldown_expires_after_24_hours(self):
-        now = telegram_alert.datetime(2026, 12, 31, 10, 0, tzinfo=telegram_alert.IST)
-        sent = [{"kind": "price", "tk": "X", "at": "2026-12-31T09:30:00+05:30"}]
-        self.assertTrue(telegram_alert._price_was_recently_sent(sent, "X", now))
-        later = now + telegram_alert.timedelta(hours=25)
-        self.assertFalse(telegram_alert._price_was_recently_sent(sent, "X", later))
+    def test_price_move_is_included_on_each_refresh(self):
+        held = [("REPEATER", {"ltp": 200, "quantity": 500, "ret_1d": 6.0,
+                               "vol_today_ratio": 1.0, "movers_w": "No"})]
+        first, _ = telegram_alert.weekday_messages(held, [], with_news=False)
+        second, _ = telegram_alert.weekday_messages(held, [{"kind": "price", "tk": "REPEATER",
+                                                            "d": "2026-12-31"}], with_news=False)
+        self.assertIn("REPEATER", "\n".join(first))
+        self.assertIn("REPEATER", "\n".join(second))
+
+    def test_small_position_positive_volume_move_is_highlighted(self):
+        held = [("SMALLGAIN", {"ltp": 100, "quantity": 250, "ret_1d": 6.2,
+                               "vol_today_ratio": 2.0, "movers": "V+P", "movers_w": "No"})]
+        messages, _ = telegram_alert.weekday_messages(held, [], with_news=False)
+        self.assertIn("SMALL POSITION + HIGH-VOLUME GAIN", messages[0])
+        self.assertIn("SMALLGAIN</b>  \u20b90.2L", messages[0])
 
     def test_company_specific_adverse_results_rank_ahead_of_generic_news(self):
         urgent = telegram_alert._news_priority("\U0001f3db", "ABC Ltd reports Q2 loss", "ABC", "ABC Ltd")
