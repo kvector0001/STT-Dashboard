@@ -133,27 +133,51 @@ class TelegramMoversTests(unittest.TestCase):
     def test_price_volume_message_shows_today_and_this_week_not_yesterday(self):
         held = [
             ("TODAYUP", {"ret_1d": 6.2, "vol_today_ratio": 2.0, "mv_yest": {"r": 7.0, "v": 4.0},
-                         "movers": "V+P", "movers_w": "No"}),
+                         "movers": "V+P", "movers_w": "No", "ltp": 100, "quantity": 250}),
             ("YDAYONLY", {"ret_1d": 0.4, "vol_today_ratio": 0.9, "mv_yest": {"r": 10.2, "v": 39.0}, "movers_w": "No"}),
             ("WEEKUP", {"ret_1d": 1.0, "vol_today_ratio": 1.1, "ret_1w": 12.4, "vol_week_ratio": 1.8,
-                        "movers_w": "\U0001f4c8"}),
+                        "movers_w": "\U0001f4c8", "ltp": 200, "quantity": 500}),
         ]
-        msg = telegram_alert.weekday_messages(held, [], with_news=False)[0][1]
-        self.assertIn("<b>TODAY \u2014 1</b>", msg)
-        self.assertIn("<b>TODAYUP</b>  \U0001f7e2 +6.2% on 2.0\u00d7 vol  V+P", msg)
-        self.assertNotIn("YDAYONLY", msg)
-        self.assertNotIn("yday", msg)
+        messages, state = telegram_alert.weekday_messages(held, [], with_news=False)
+        msg = messages[-1]
+        self.assertIn("<b>TODAYUP</b>  \u20b90.2L  \u00b7  \U0001f7e2 +6.2%", messages[0])
+        self.assertIn("<b>TODAY \u2014 0</b>", msg)
+        self.assertNotIn("YDAYONLY", "\n".join(messages))
+        self.assertNotIn("yday", "\n".join(messages))
         self.assertIn("<b>THIS WEEK \u2014 1</b>", msg)
-        self.assertIn("<b>WEEKUP</b>  \U0001f7e2 +12.4% on 1.8\u00d7 weekly vol  \U0001f4c8", msg)
+        self.assertIn("<b>WEEKUP</b>  \u20b91.0L  \u00b7  \U0001f7e2 +12.4% on 1.8\u00d7 weekly vol  \U0001f4c8", msg)
         self.assertIn("\U0001f4c8 trending up", msg)
         self.assertLess(msg.index("TODAY \u2014"), msg.index("THIS WEEK \u2014"))
+        self.assertTrue(any(entry.get("kind") == "weekly" and entry.get("tk") == "WEEKUP" for entry in state))
+        self.assertEqual(telegram_alert.weekday_messages(held, state, with_news=False)[0], [])
 
     def test_weekly_movers_still_listed_when_nothing_moved_today(self):
         held = [("WEEKDN", {"ret_1d": -0.5, "vol_today_ratio": 0.8, "ret_1w": -9.1, "vol_week_ratio": 1.6,
-                            "movers_w": "\U0001f4c9"})]
-        msg = telegram_alert.weekday_messages(held, [], with_news=False)[0][1]
+                            "movers_w": "\U0001f4c9", "ltp": 100, "quantity": 200})]
+        msg = telegram_alert.weekday_messages(held, [], with_news=False)[0][0]
         self.assertIn("No price + volume movers yet today.", msg)
-        self.assertIn("<b>WEEKDN</b>  \U0001f534 -9.1% on 1.6\u00d7 weekly vol  \U0001f4c9", msg)
+        self.assertIn("<b>WEEKDN</b>  \u20b90.2L  \u00b7  \U0001f534 -9.1% on 1.6\u00d7 weekly vol  \U0001f4c9", msg)
+
+    def test_large_position_down_across_periods_gets_priority_risk_row(self):
+        held = [("LARGEDOWN", {"ltp": 200, "quantity": 1000, "ret_1d": -3.0, "ret_1w": -8.0,
+                               "ret_1m": -12.0, "movers_w": "No"})]
+        messages, state = telegram_alert.weekday_messages(held, [], with_news=False)
+        self.assertIn("PRIORITY RISK", messages[0])
+        self.assertIn("LARGEDOWN</b>  \u20b92.0L", messages[0])
+        self.assertTrue(any(entry.get("kind") == "price" and entry.get("tk") == "LARGEDOWN" for entry in state))
+        self.assertEqual(telegram_alert.weekday_messages(held, state, with_news=False)[0], [])
+
+    def test_price_cooldown_expires_after_24_hours(self):
+        now = telegram_alert.datetime(2026, 12, 31, 10, 0, tzinfo=telegram_alert.IST)
+        sent = [{"kind": "price", "tk": "X", "at": "2026-12-31T09:30:00+05:30"}]
+        self.assertTrue(telegram_alert._price_was_recently_sent(sent, "X", now))
+        later = now + telegram_alert.timedelta(hours=25)
+        self.assertFalse(telegram_alert._price_was_recently_sent(sent, "X", later))
+
+    def test_company_specific_adverse_results_rank_ahead_of_generic_news(self):
+        urgent = telegram_alert._news_priority("\U0001f3db", "ABC Ltd reports Q2 loss", "ABC", "ABC Ltd")
+        generic = telegram_alert._news_priority("\U0001f5de", "Industry outlook and results update", "ABC", "ABC Ltd")
+        self.assertGreater(urgent, generic)
 
 
 if __name__ == "__main__":
