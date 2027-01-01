@@ -1,17 +1,5 @@
 [
  {
-  "tk": "INOXINDIA",
-  "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZ0ZuWXVKWEJOSk5uNTFxc2Rjbjg2V0dzRVdxamNsM3g0Uy1ScVJqSW1ubTJkZkR6b1IzVUl0Rl9YNG9PdGhFSUNySGJLeTRZLXJNWll2T2FIXzlManFqRTd1bFRxV2ZrNWVwQlRWT2s0ZWlGMzJpSXZBeTZPemlMeWw5UnRrQmctUFJnWjE2NUhSQjdqNWpUUzh6djVsMjUxNnI2MkNFYy1kRERVR1VJemw0UDFrZ0p5S1JpMTRrNUpoajdjWG1KSGphSHR6Wm50azhwWlpFR2g3emFQWVE?oc=5",
-  "t": "'Avengers: Doomsday', 'Dune: Part Three' create history, cross Rs 100 crore in advance bookings at PVR INOX",
-  "d": "2026-12-17"
- },
- {
-  "tk": "GREAVESCOT",
-  "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcFNFVjJtQl92OGRRb2M3QU1TUVp5aGN1Mk52UDVDQ0I1dERTYl9aZVY5X1JVWUQ0NGM5eFAtMlZuY0lTTkFyVXNaMjF4Y2l5TU4tQkFLTXY4elA5MXotMVFkSkNCRXNZNlVXcWZuWnBfSTJub2tCZm5CZHZ6Ump0Y3pHUlpnREhCQloxd3JnNDMyOG94b2llSlpR?oc=5",
-  "t": "Greaves Cotton gains on making investment in wholly owned subsidiary",
-  "d": "2026-12-17"
- },
- {
   "tk": "BBOX",
   "u": "https://nsearchives.nseindia.in/corporate/BBOX_18122026074552_SE_PR_Signed.pdf",
   "t": "Press Release on receipt of large customer order",
@@ -874,5 +862,50 @@
   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY0VJdkM5bnRiZHRuZlhMVFhyYzhEVGlaZG5qREM4TGZncGIwQlhnQ3lkX3N3LW5KZHV2YTBpOC1sWDVkMTNhcENtaWh4SjlJQmdjU2JIRHAtb05ZV2ZrZXNZN3hPUmNqUjFZLUg2TDkxNmtHUHdWeTBacGpQRkFnMmMtMF9Tbm1oeG9pNFpIODFtZFVTa1FNWl91Z0VVblFPNmlMVEhlYzZzM241MEZGemF2WU8yMS1xSDNLUTdzTTJIcDNQRHhveXptNVBwUE1Z?oc=5",
   "t": "In conversation with Sanjeev Verma, Whole-time Director and CEO, Black Box Limited",
   "d": "2026-12-31"
+ },
+ {
+  "kind": "weekly",
+  "tk": "CYIENTDLM",
+  "d": "2027-01-01"
+ },
+ {
+  "kind": "weekly",
+  "tk": "SHREEJISPG",
+  "d": "2027-01-01"
+ },
+ {
+  "kind": "weekly",
+  "tk": "DIFFNKG",
+  "d": "2027-01-01"
+ },
+ {
+  "kind": "weekly",
+  "tk": "INOXWIND",
+  "d": "2027-01-01"
+ },
+ {
+  "kind": "weekly",
+  "tk": "RAILTEL",
+  "d": "2027-01-01"
+ },
+ {
+  "kind": "weekly",
+  "tk": "INVPRECQ",
+  "d": "2027-01-01"
+ },
+ {
+  "kind": "weekly",
+  "tk": "ELDEHSG",
+  "d": "2027-01-01"
+ },
+ {
+  "kind": "weekly",
+  "tk": "KLBRENG",
+  "d": "2027-01-01"
+ },
+ {
+  "kind": "weekly",
+  "tk": "MUKANDLTD",
+  "d": "2027-01-01"
  }
 ]
